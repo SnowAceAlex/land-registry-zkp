@@ -51,7 +51,7 @@ src/
 │   │   ├── changes/                 UC-4   "Chốt sổ": one round for issuance + transfers + revocations (D84), alert gate, queue with hold / release
 │   │   └── archives/                D88    one archive per branch per round; a branch downloads its own, the central office any
 │   └── resident/                    logged-out, no wallet, no provider (D61)
-│       ├── shell/                   portal infra: nav, /public/config cache + hook, error wording
+│       ├── shell/                   portal infra: nav, pinned chain config cache + hook, error wording
 │       ├── lookup/                  D48/D90 public land history across re-issued certificates (lineage timeline)
 │       ├── proof/                   UC-5   client-side proof generation
 │       └── verify/                  UC-6   four ordered checks + D30 issuer chain + revocation
@@ -60,7 +60,7 @@ src/
 └── lib/                             cross-portal infra (D66): api-client (transport + ApiError), api-error-code,
                                      bundle (receipt + secret reader), proof-file (proof.json reader), disclosure
                                      (what a proof reveals / never reveals), contracts (both ABIs + root codec),
-                                     chain-config (/public/config + RPC choice + viem client), registry-reads,
+                                     chain-config (build-time pinned addresses + RPC choice + viem client), registry-reads,
                                      revocation-reason, term, download, zkp + zkp.worker (prove AND verify in a worker)
 ```
 
