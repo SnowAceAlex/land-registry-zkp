@@ -7,8 +7,8 @@
  *    verdicts are its own snarkjs, in the worker, and LandRegistryVerifier's
  *    eth_call. `POST /api/proof/verify` still exists for machine-to-machine
  *    callers, but a verifier that consults the registry has put back the
- *    trusted third party this design removes. The only backend call on this
- *    screen is GET /api/public/config, for the contract addresses.
+ *    trusted third party this design removes. This screen makes no backend
+ *    call at all: the contract addresses are pinned at build time (D93).
  *
  * The checks run in the order `nextVerificationStep` dictates (D63), one at a
  * time, driven from the handler rather than an effect: the work is caused by

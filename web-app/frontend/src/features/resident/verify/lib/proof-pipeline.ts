@@ -57,7 +57,7 @@ export interface PipelineFacts {
   /** A ProofPackage is in hand — lib/proof-file.ts accepted it. */
   parsed: boolean;
   checks: Record<CheckName, CheckState>;
-  /** undefined while /public/config or the RPC probe is in flight. */
+  /** undefined while the RPC probe is in flight. */
   chainReachable: boolean | undefined;
   /** The worker reported a missing verification_key.json (D55). */
   artifactsMissing: boolean;

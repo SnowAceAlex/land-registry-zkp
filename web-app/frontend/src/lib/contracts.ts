@@ -7,8 +7,8 @@
  * type-only import. So calls are fully typed, nothing is hand-written, and
  * ethers — which the typechain factory classes extend — never enters the
  * bundle. Addresses are NOT here: the government portal reads them from
- * `GET /api/government/status`, the resident portal from
- * `GET /api/public/config` (D58).
+ * `GET /api/government/status`, the resident portal has them pinned at build
+ * time (D93, `chain-config.ts`).
  *
  * Taking the ABI from the artifact rather than a hand-written fragment is also
  * what makes the verifier's custom errors decodable: viem can only name

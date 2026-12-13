@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { hardhat, sepolia } from 'viem/chains';
 
-import { rpcUrlForChain, viemChainFor } from './chain-config';
+import { pinnedChainConfig, rpcUrlForChain, viemChainFor } from './chain-config';
 
 const originalSepoliaRpc = process.env.NEXT_PUBLIC_SEPOLIA_RPC_URL;
 
@@ -49,27 +49,40 @@ describe('viemChainFor (D58)', () => {
   });
 });
 
-/**
- * The guard for the D58 rule that matters most: the RPC endpoint is chosen from
- * the chain id in this module, never taken from the API response, because that
- * response is served to a logged-out page and the backend's own URL may carry a
- * provider key. This asserts the shape of the contract — PublicChainConfig has
- * no field that could hold one.
- */
-describe('the API response cannot supply an RPC endpoint', () => {
-  it('has no url-shaped field in the config contract', async () => {
-    const config = {
-      network: 'localhost',
-      chainId: hardhat.id,
-      contracts: {
-        RootRegistry: '0x5FbDB2315678afecb367f032d93F642f64180aa3',
-        LandRegistryVerifier: '0xa513E6E4b8f2a923D98304ec87F64353C4D5C853',
-      },
-    } as const;
+const LOCAL = {
+  network: 'localhost',
+  chainId: hardhat.id,
+  contracts: {
+    RootRegistry: '0x5FbDB2315678afecb367f032d93F642f64180aa3',
+    LandRegistryVerifier: '0xa513E6E4b8f2a923D98304ec87F64353C4D5C853',
+  },
+} as const;
 
-    const values = JSON.stringify(config);
-    expect(values).not.toMatch(/https?:\/\//);
-    // And the endpoint actually used comes from the chain id, not the payload.
-    expect(rpcUrlForChain(config.chainId)).toBe('http://127.0.0.1:8545');
+describe('pinnedChainConfig (D93)', () => {
+  it('reads the config next.config.ts pinned', () => {
+    expect(pinnedChainConfig(JSON.stringify(LOCAL))).toEqual(LOCAL);
+  });
+
+  it('says how to fix a build made without a deployment file', () => {
+    expect(() => pinnedChainConfig('')).toThrow(/blockchain\/deployments.*rebuild/);
+    expect(() => pinnedChainConfig(undefined)).toThrow(/no chain config/);
+  });
+
+  it('refuses a config without a valid chain id or both addresses', () => {
+    const bad = [
+      { ...LOCAL, chainId: '31337' },
+      { ...LOCAL, contracts: { RootRegistry: LOCAL.contracts.RootRegistry } },
+      { ...LOCAL, contracts: { ...LOCAL.contracts, LandRegistryVerifier: '0x1234' } },
+    ];
+    for (const config of bad) {
+      expect(() => pinnedChainConfig(JSON.stringify(config))).toThrow(/malformed/);
+    }
+  });
+
+  // The RPC endpoint comes from the chain id in this module, never from the
+  // pinned config: the backend's own URL may carry a provider key.
+  it('carries no RPC endpoint', () => {
+    expect(JSON.stringify(pinnedChainConfig(JSON.stringify(LOCAL)))).not.toMatch(/https?:\/\//);
+    expect(rpcUrlForChain(LOCAL.chainId)).toBe('http://127.0.0.1:8545');
   });
 });
