@@ -113,7 +113,7 @@ export interface ProofStageFacts {
   refreshedInSync: boolean;
   /** latestRoot read directly from the chain; undefined while in flight. */
   chainRoot: string | undefined;
-  /** undefined while /public/config or the RPC probe is in flight. */
+  /** undefined while the RPC probe is in flight. */
   chainReachable: boolean | undefined;
   busy: 'parsing' | 'refreshing' | 'proving' | null;
   hasResult: boolean;

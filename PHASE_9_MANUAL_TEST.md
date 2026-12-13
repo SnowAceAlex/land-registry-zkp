@@ -42,11 +42,12 @@ curl -s -X POST -H "Content-Type: application/json" --data '{"jsonrpc":"2.0","me
 thông thường** (người mua, ngân hàng — chỉ `proof.json`) và **Thẩm tra cơ quan phát hành** (bắt buộc
 `proof.json` + `receipt.json` của cùng thửa, thêm bước kiểm danh tính D30 ở §3.6).
 
-**e) `CHAIN_NETWORK` của backend quyết định trang resident đọc chain nào.** Trang lấy `chainId` +
-địa chỉ hợp đồng từ `GET /api/public/config` (D58). Nếu backend đang trỏ `sepolia` mà bạn chạy
-`hardhat node` ở máy thì trang sẽ đọc Sepolia, không đọc node cục bộ. Kiểm bằng lệnh ở §2.
+**e) `CHAIN_NETWORK` của frontend quyết định trang resident đọc chain nào.** `chainId` + địa chỉ
+hợp đồng được ghim vào trang lúc build từ `blockchain/deployments/<CHAIN_NETWORK>.json` (D93, mặc
+định `localhost`). Sau mỗi lần deploy lại phải restart `dev:frontend`. Backend và frontend phải
+cùng mạng, nếu không UC-5 báo root lệch. Kiểm bằng bước ở §2.
 
-**f) Không có `NEXT_PUBLIC_` nào cấu hình trang resident.** Đừng đi tìm. Địa chỉ đến từ API; RPC thì
+**f) Không có `NEXT_PUBLIC_` nào cấu hình trang resident.** Đừng đi tìm. Địa chỉ được ghim lúc build; RPC thì
 chọn theo `chainId` (`31337` → `http://127.0.0.1:8545`, `11155111` → `NEXT_PUBLIC_SEPOLIA_RPC_URL`
 hoặc public RPC).
 
@@ -76,21 +77,14 @@ hoặc public RPC).
 | T3 | `pnpm run dev:backend` |
 | T4 | `pnpm run dev:frontend` |
 
-Smoke mới của Phase 9 — chạy trước khi mở trình duyệt:
+Smoke của D93 — trước khi mở trình duyệt, so địa chỉ đã ghim với file deployment:
 
 ```bash
-curl -s http://localhost:3001/api/public/config
+grep -o '"RootRegistry": *"[^"]*"' blockchain/deployments/localhost.json
 ```
 
-Phải trả về **đúng ba khoá** và **không có `rpcUrl`**:
-
-```json
-{"network":"localhost","chainId":31337,
- "contracts":{"RootRegistry":"0x5FbD…0aa3","LandRegistryVerifier":"0x…"}}
-```
-
-Nếu thấy `deployer`, khối `authority`, hay bất kỳ URL nào trong đó thì dừng lại — route đang rò dữ
-liệu ra một trang không đăng nhập.
+Mở `/vi/resident/verify`, DevTools → Sources, tìm `RootRegistry` trong chunk của trang: địa chỉ phải
+trùng dòng trên, và không có `deployer`, khối `authority` hay URL nào đi kèm.
 
 ---
 
@@ -129,8 +123,9 @@ liệu ra một trang không đăng nhập.
 
 1. DevTools → Network → bật **Preserve log** → **Clear**.
 2. Tải lại trang, làm lại toàn bộ luồng trên.
-3. Danh sách request phải **chỉ** gồm: `GET /api/public/config`, `GET /api/proof/<id>`, các tệp tĩnh
-   `/circuits/ownership/*`, và tài nguyên của Next. Không có POST nào.
+3. Danh sách request phải **chỉ** gồm: `GET /api/proof/<id>`, `GET /api/proof/<id>/attestation`, các tệp tĩnh
+   `/circuits/ownership/*`, JSON-RPC tới node (`127.0.0.1:8545`) và tài nguyên của Next. Không có POST
+   nào tới backend (`:3001`).
 4. Mở request `/api/proof/<id>` → tab Payload/Request → **phải không có body**.
 5. Trong ô filter của Network gõ `ownerSecret` → **0 kết quả**. Gõ giá trị `area` và chuỗi địa chỉ
    lấy từ `receipt.json` → **0 kết quả**.

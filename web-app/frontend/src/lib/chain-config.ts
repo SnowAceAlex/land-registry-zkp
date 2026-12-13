@@ -1,14 +1,15 @@
 /**
  * lib/chain-config.ts - which chain to read, and how to reach it.
  *
- * The resident portal is logged-out (D39/D49), so it cannot call the guarded
- * `GET /api/government/status`. It reads `GET /api/public/config` instead (D58),
- * which serves the network, the chain id and the two contract addresses.
+ * The network, the chain id and the two contract addresses are pinned into the
+ * page at build time (D93, which replaced D58's `GET /api/public/config`), like
+ * the root CA: a verifier must not learn which contract to trust from the
+ * registry server whose output it is checking. After a redeploy the frontend
+ * has to be rebuilt (or the dev server restarted).
  *
- * ⚠️ THE RPC URL IS NOT SERVED, AND MUST NOT BE. `resolveRpcUrl()` on the
- *    backend may carry a provider key, and a JSON response handed to a
- *    logged-out page is a published document. The transport is therefore chosen
- *    HERE, from the chain id alone — mirroring the two-chain list in
+ * ⚠️ THE RPC URL IS NOT PINNED, AND MUST NOT BE. The backend's may carry a
+ *    provider key, and the bundle is a published document. The transport is
+ *    chosen HERE, from the chain id alone — mirroring the two-chain list in
  *    features/government/wallet/wallet-config.ts so the two portals cannot
  *    drift onto different endpoints.
  *
@@ -22,10 +23,9 @@ import {
   type PublicClient,
   createPublicClient,
   http,
+  isAddress,
 } from 'viem';
 import { hardhat, sepolia } from 'viem/chains';
-
-import { apiFetch } from './api-client';
 
 export interface PublicChainConfig {
   network: string;
@@ -36,15 +36,35 @@ export interface PublicChainConfig {
   };
 }
 
-/** GET /api/public/config (D58). Unguarded — no key is attached or needed. */
-export async function fetchPublicChainConfig(): Promise<PublicChainConfig> {
-  return apiFetch<PublicChainConfig>('/public/config');
+/**
+ * The config `next.config.ts` pinned from `blockchain/deployments/<CHAIN_NETWORK>.json`.
+ * `process.env.PINNED_CHAIN_CONFIG` is spelled out in full: Next replaces only that exact expression.
+ */
+export function pinnedChainConfig(
+  raw: string | undefined = process.env.PINNED_CHAIN_CONFIG,
+): PublicChainConfig {
+  if (!raw) {
+    throw new Error(
+      'This build has no chain config: blockchain/deployments/<CHAIN_NETWORK>.json was missing ' +
+        'when it was built. Deploy the contracts, then rebuild (or restart the dev server).',
+    );
+  }
+  const config = JSON.parse(raw) as PublicChainConfig;
+  const { RootRegistry, LandRegistryVerifier } = config.contracts ?? {};
+  if (
+    !Number.isInteger(config.chainId) ||
+    !isAddress(RootRegistry ?? '', { strict: false }) ||
+    !isAddress(LandRegistryVerifier ?? '', { strict: false })
+  ) {
+    throw new Error(`The pinned chain config is malformed: ${raw}`);
+  }
+  return config;
 }
 
 /**
  * A browser-reachable RPC endpoint for a chain id.
  *
- * Deliberately NOT read from the API response: see the file header. A chain
+ * Deliberately NOT pinned: see the file header. A chain
  * this build has no endpoint for throws rather than silently falling back,
  * because the failure a verifier must never see is a check quietly reported
  * against the wrong chain.
