@@ -272,6 +272,14 @@ Sau đó commit bản ghi (file này **được** track, khác với `localhost.
 git add blockchain/deployments/sepolia.json && git commit -m "chore: record official Sepolia deployment"
 ```
 
+Rồi chuyển quyền admin khỏi deployer, để mỗi key chỉ giữ một vai (deployer vẫn là state authority). Đặt
+`ADMIN_ADDRESS` trong `.env` (một ví khác, sao lưu khoá của nó) rồi chạy. Bước `renounceRole` không hoàn tác được;
+script chỉ làm bước đó sau khi đã đọc lại `grantRole` trên chain:
+
+```bash
+pnpm --filter blockchain run chain:handover-admin:sepolia
+```
+
 ### 3.3 Cập nhật biến môi trường cho app
 
 Trong `.env`:
