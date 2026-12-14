@@ -89,7 +89,7 @@ pnpm --filter backend run cert:generate            # chứng thư X.509 của c�
 
   Thư mục đó trống thì `pnpm --filter blockchain run circuits:setup` (mất vài phút).
 - `web-app/backend/.env` cần: `CHAIN_NETWORK=localhost`, `RPC_URL=http://127.0.0.1:8545`,
-  `AUTHORITY_PRIVATE_KEY` (khoá test Hardhat #0), `GOV_API_KEY`. Mẫu ở `.env.example`.
+  `GOV_API_KEY`. Mẫu ở `.env.example`.
   `REVOCATION_CAP` và `QUEUE_STALE_DAYS` để trống (mặc định 591 và 2); bước 10 sẽ tạm hạ cap.
 
 ### 1.2 Khởi động (4 terminal)

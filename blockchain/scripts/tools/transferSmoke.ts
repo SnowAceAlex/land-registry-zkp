@@ -28,8 +28,8 @@
  * D43/D46 — publishing a root is signed in the officer's browser wallet; the
  * backend cannot do it anymore. This script has no browser, so step 5 stands
  * in for Metamask by calling RootRegistry directly with the deployer/authority
- * private key (AUTHORITY_PRIVATE_KEY, falling back to PRIVATE_KEY — the same
- * pair ChainService reads). The real government portal delegates that click to
+ * private key (AUTHORITY_PRIVATE_KEY, falling back to PRIVATE_KEY — the backend
+ * reads neither). The real government portal delegates that click to
  * Metamask; signing here is a stand-in for scripted demos/CI, never the
  * intended signer.
  *
