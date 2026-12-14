@@ -1,5 +1,8 @@
+import { Logger } from '@nestjs/common';
+import { loadDeployment } from '@land-registry/blockchain/shared';
 import { ethers } from 'ethers';
 
+import { blockchainDir } from '../common/paths';
 import { ChainService } from './chain.service';
 
 /**
@@ -34,6 +37,51 @@ describe('ChainService — deployment identity (D54)', () => {
   it('has no explorer on a local node', () => {
     process.env.CHAIN_NETWORK = 'localhost';
     expect(withDeployment(31337).explorerTxUrlPrefix).toBeUndefined();
+  });
+});
+
+describe('ChainService — no authority key (D43)', () => {
+  const originalEnv = process.env;
+  // sepolia.json is the one deployment record that is committed.
+  const authority = loadDeployment(blockchainDir(), 'sepolia').authority.address;
+
+  beforeEach(() => {
+    process.env = { ...originalEnv, CHAIN_NETWORK: 'sepolia', RPC_URL: 'http://127.0.0.1:1' };
+    delete process.env.AUTHORITY_PRIVATE_KEY;
+    delete process.env.PRIVATE_KEY;
+  });
+
+  afterEach(() => {
+    process.env = originalEnv;
+    jest.restoreAllMocks();
+  });
+
+  /** Boots for real except for the one RPC read, the role check. */
+  async function boot(authorityRole: boolean) {
+    const service = new ChainService();
+    const hasAuthorityRole = jest
+      .spyOn(service, 'hasAuthorityRole')
+      .mockResolvedValue(authorityRole);
+    const error = jest.spyOn(Logger.prototype, 'error').mockImplementation();
+    await service.onModuleInit();
+    return { service, hasAuthorityRole, error };
+  }
+
+  it('starts without a key and connects both contracts through a read-only provider', async () => {
+    const { service, error } = await boot(true);
+
+    const { registry, verifier } = service as unknown as Record<string, ethers.BaseContract>;
+    expect(registry.runner).toBeInstanceOf(ethers.JsonRpcProvider);
+    expect(verifier.runner).toBeInstanceOf(ethers.JsonRpcProvider);
+    expect(error).not.toHaveBeenCalled();
+  });
+
+  it('takes the authority from the deployment record and logs when it lacks the role', async () => {
+    const { service, hasAuthorityRole, error } = await boot(false);
+
+    expect(service.authorityAddress).toBe(ethers.getAddress(authority));
+    expect(hasAuthorityRole).toHaveBeenCalledWith(ethers.getAddress(authority));
+    expect(error).toHaveBeenCalledWith(expect.stringContaining('STATE_AUTHORITY_ROLE'));
   });
 });
 

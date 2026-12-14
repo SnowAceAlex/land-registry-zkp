@@ -92,8 +92,6 @@ export class ProofRejectedError extends Error {
 export class ChainService implements OnModuleInit {
   private readonly logger = new Logger(ChainService.name);
 
-  private provider!: ethers.JsonRpcProvider;
-  private signer!: ethers.Wallet;
   private registry!: RootRegistry;
   private verifier!: LandRegistryVerifier;
   private deployment!: DeploymentRecord;
@@ -106,28 +104,19 @@ export class ChainService implements OnModuleInit {
     this.deployment = loadDeployment(blockchainDir(), network);
 
     const rpcUrl = resolveRpcUrl(network);
-    const privateKey = process.env.AUTHORITY_PRIVATE_KEY ?? process.env.PRIVATE_KEY;
-    if (!privateKey) {
-      throw new Error(
-        'AUTHORITY_PRIVATE_KEY (or PRIVATE_KEY) must be set — it is used for read calls ' +
-          'against RootRegistry/LandRegistryVerifier and should be the account registered ' +
-          'via registerAuthority() (on-chain writes are signed in the browser, D43)',
-      );
-    }
-
-    this.provider = new ethers.JsonRpcProvider(rpcUrl);
-    this.signer = new ethers.Wallet(privateKey, this.provider);
+    // A provider, never a wallet: a compromised backend must not be able to publish a root (D43).
+    const provider = new ethers.JsonRpcProvider(rpcUrl);
     this.registry = RootRegistry__factory.connect(
       process.env.ROOT_REGISTRY_ADDRESS ?? this.deployment.contracts.RootRegistry,
-      this.signer,
+      provider,
     );
     this.verifier = LandRegistryVerifier__factory.connect(
       process.env.LAND_REGISTRY_VERIFIER_ADDRESS ?? this.deployment.contracts.LandRegistryVerifier,
-      this.signer,
+      provider,
     );
 
     this.logger.log(
-      `connected to ${network} (${rpcUrl}) as ${this.signer.address}; ` +
+      `connected read-only to ${network} (${rpcUrl}); ` +
         `RootRegistry=${await this.registry.getAddress()}`,
     );
 
@@ -135,12 +124,11 @@ export class ChainService implements OnModuleInit {
   }
 
   /**
-   * The signer's address, EIP-55 checksummed. Used for read calls only — the
-   * backend no longer sends any transaction; on-chain writes are signed in
-   * the officer's browser wallet (D43).
+   * The state authority's account as the deployment record names it, EIP-55
+   * checksummed. Its key lives in the officer's browser wallet, never here (D43).
    */
   get authorityAddress(): string {
-    return ethers.getAddress(this.signer.address);
+    return ethers.getAddress(this.deployment.authority.address);
   }
 
   get rootRegistryAddress(): string {
@@ -392,10 +380,10 @@ export class ChainService implements OnModuleInit {
 
   private async warnIfNotAuthority(): Promise<void> {
     try {
-      if (!(await this.hasAuthorityRole(this.signer.address))) {
+      if (!(await this.hasAuthorityRole(this.authorityAddress))) {
         this.logger.error(
-          `signer ${this.signer.address} does NOT hold STATE_AUTHORITY_ROLE on ` +
-            `${await this.registry.getAddress()} — any on-chain write signed with this role ` +
+          `authority ${this.authorityAddress} (deployments/${this.network}.json) does NOT hold ` +
+            `STATE_AUTHORITY_ROLE on ${await this.registry.getAddress()} — every root it signs ` +
             `will be rejected. Run registerAuthority() for this account (see DEPLOYMENT.md).`,
         );
       }

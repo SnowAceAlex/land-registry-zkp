@@ -747,7 +747,7 @@
       "ArchiveExpiredUndownloaded": "The archive of round #{ref} for {office} expired without being downloaded; those certificates must be re-issued.",
       "UnassignedProperties": "{count} properties are not assigned to any office.",
       "HeldItems": "{count} items are held back and will not be included in the next round.",
-      "AuthorityRoleMissing": "The registry server account has lost its authority role on-chain.",
+      "AuthorityRoleMissing": "The registry authority's blockchain account no longer holds its authority role.",
       "AttesterRoleMissing": "The key that signs status attestations has expired or lost its role."
     },
     "queueTitle": "Queue by office",

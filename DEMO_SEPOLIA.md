@@ -24,11 +24,11 @@ PowerShell viết `$env:A='1'; lệnh`.
 
 ## 1. Một ví cho cả demo
 
-Dùng **một** tài khoản cho bốn vai: deployer, authority được `registerAuthority`, ví Metamask của cán
-bộ, và khoá backend (`AUTHORITY_PRIVATE_KEY`).
+Dùng **một** tài khoản cho ba vai: deployer, authority được `registerAuthority`, và ví Metamask của cán
+bộ. Backend không giữ khoá của ví này (D43).
 
-Lý do: backend ký địa chỉ `AUTHORITY_PRIVATE_KEY` bằng khoá X.509 của cơ quan và ghi vào
-`receipt.issuer.ethereumAccountSignature` (D30). Trang verify đối chiếu địa chỉ đó với
+Lý do: backend lấy địa chỉ authority từ `blockchain/deployments/sepolia.json`, ký nó bằng khoá X.509 của
+cơ quan và ghi vào `receipt.issuer.ethereumAccountSignature` (D30). Trang verify đối chiếu địa chỉ đó với
 `authorityInstitute` + `STATE_AUTHORITY_ROLE` on-chain. Còn Metamask phải có role thì mới ký được
 `publishRoot`. Một ví thì cả chuỗi khớp, không phải cấp role thêm.
 
@@ -68,7 +68,6 @@ GOV_API_KEY=<chuỗi bí mật tự đặt>
 DATABASE_URL="postgresql://postgres:postgres@localhost:5433/land_registry?schema=public"
 CHAIN_NETWORK=sepolia
 SEPOLIA_RPC_URL=https://eth-sepolia.g.alchemy.com/v2/<KEY>
-AUTHORITY_PRIVATE_KEY=0x<khoá ví demo>
 ATTESTER_PRIVATE_KEY=0x<khoá attester> # khớp ATTESTER_ADDRESS; thiếu là backend không khởi động (D82)
 GOV_API_KEY=<giống gốc>
 REVOCATION_CAP=989 # tối đa thu hồi mỗi vòng (D91; xem dưới)
@@ -82,6 +81,9 @@ chain:revocation-ceiling:sepolia` phải in `PASS`. `GOV_API_KEY` là khoá củ
 
 ⚠️ **Xoá dòng `RPC_URL=http://127.0.0.1:8545`** nếu còn: `RPC_URL` thắng mọi cấu hình khác, backend sẽ
 âm thầm đọc node local thay vì Sepolia.
+
+⚠️ **Xoá `AUTHORITY_PRIVATE_KEY` và `PRIVATE_KEY`** khỏi file này nếu còn: backend không đọc chúng, và
+server không được giữ khoá publish được root (D43).
 
 ### 2.3 `web-app/frontend/.env` — frontend
 
@@ -128,7 +130,7 @@ openssl x509 -in web-app/backend/certs/issuer.cert.pem -noout -subject -issuer
 - Đổi `AUTHORITY_ORG_NAME` → `FORCE=1 pnpm --filter backend run cert:generate` (cấp lại chứng thư cơ
   quan, giữ root).
 - **Không cần bước "ký" riêng:** chữ ký X.509 trên địa chỉ Ethereum do backend tự tạo cho mỗi bundle,
-  từ `certs/issuer.key.pem` + `AUTHORITY_PRIVATE_KEY`.
+  từ `certs/issuer.key.pem` + địa chỉ authority trong `deployments/sepolia.json`.
 - Root CA được ghim vào frontend lúc build/khởi động: đổi root (`FORCE_ROOT=1`) thì phải khởi động lại
   frontend.
 
@@ -327,7 +329,7 @@ export CHAIN_NETWORK=sepolia SEPOLIA_RPC_URL=<RPC> GOV_API_KEY=<key>
 |---|---|---|
 | Backend đọc `127.0.0.1:8545` dù đã đặt sepolia | Còn `RPC_URL` trong `web-app/backend/.env` | Xoá dòng đó |
 | Portal: "không có quyền STATE_AUTHORITY_ROLE" | Metamask đang ở tài khoản khác ví demo | Đổi tài khoản trong Metamask |
-| Backend log cảnh báo thiếu role | `AUTHORITY_PRIVATE_KEY` backend ≠ ví đã `registerAuthority` | Đặt đúng khoá, khởi động lại backend |
+| Backend log cảnh báo thiếu role | `authority.address` trong `deployments/sepolia.json` ≠ ví đã `registerAuthority`, hoặc role đã bị thu hồi | Gọi `registerAuthority` cho địa chỉ đó (hoặc sửa file cho khớp), khởi động lại backend |
 | UC-6: chuỗi cơ quan "không xác minh được" link 1 | Frontend khởi động trước `cert:generate`, hoặc root đổi sau khi khởi động | Khởi động lại frontend |
 | UC-6: organization không khớp | `AUTHORITY_ORG_NAME` lúc deploy ≠ `O=` trong chứng thư | Thống nhất tên → `FORCE=1 cert:generate` hoặc deploy lại |
 | Duyệt chuyển nhượng báo `StaleTimestamp` | Proof quá 10 phút | Từ chối hồ sơ, làm lại bước 2 ở quầy |
