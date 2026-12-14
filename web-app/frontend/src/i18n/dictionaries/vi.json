@@ -747,7 +747,7 @@
       "ArchiveExpiredUndownloaded": "Hồ sơ đợt #{ref} của {office} đã hết hạn mà chưa được tải; các giấy chứng nhận đó phải cấp lại.",
       "UnassignedProperties": "{count} thửa chưa được phân cho đơn vị nào.",
       "HeldItems": "{count} hồ sơ đang được tạm giữ, chưa đưa vào đợt tới.",
-      "AuthorityRoleMissing": "Tài khoản máy chủ của hệ thống đã mất quyền phê duyệt trên blockchain.",
+      "AuthorityRoleMissing": "Tài khoản blockchain của cơ quan đăng ký không còn quyền phê duyệt.",
       "AttesterRoleMissing": "Khóa điện tử xác nhận tình trạng hồ sơ đã hết hạn hoặc mất quyền ký."
     },
     "queueTitle": "Hàng chờ theo đơn vị",
