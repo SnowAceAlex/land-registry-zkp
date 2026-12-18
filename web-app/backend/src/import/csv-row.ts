@@ -12,10 +12,10 @@
 /**
  * One row of the bulk-import CSV. Column names are the CSV headers.
  *
- * Note what is NOT here: `ownerCommitment`, `useType` and `tenureType`. The
- * first is generated at issue time (D14); the other two are derived from
- * `landUseCode` (D2) rather than trusted from the file, so a typo cannot put a
- * wrong tenure into an immutable leaf hash.
+ * Note what is NOT here: `ownerCommitment` and `useType`. The first is
+ * generated at issue time (D14); the second is derived from `landUseCode` (D2)
+ * rather than trusted from the file. `tenureType` is an optional column,
+ * validated against the code and the land user type (revised D2).
  */
 export interface ImportRow {
   propertyId: string;

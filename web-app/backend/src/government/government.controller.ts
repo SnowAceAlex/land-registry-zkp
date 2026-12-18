@@ -153,12 +153,15 @@ export class GovernmentController {
   @ApiOperation({
     summary: 'Bulk import land records from CSV (central office only)',
     description:
-      'Columns: propertyId, landUseCode, certificateSerial, bookEntryNumber, address, area, ' +
-      'issuingAuthority, issueDate (DD/MM/YYYY), expiryDate (DD/MM/YYYY, omit for perpetual ' +
-      'tenure), encumbranceStatus, and optionally supersedesPropertyIds (`1001;1002`: the ' +
-      'issued certificates this one replaces — D90; the land office is derived from the ' +
-      'address commune, D85). `useType` and `tenureType` are derived server-side from ' +
-      '`landUseCode` (D2) rather than read from the file, so a typo cannot reach a leaf hash. ' +
+      'Header row, columns read by name. Required: propertyId, landUseCode, certificateSerial, ' +
+      'bookEntryNumber, address, area, issuingAuthority, issueDate (DD/MM/YYYY). expiryDate ' +
+      '(DD/MM/YYYY) is required unless the tenure is perpetual and refused if it is. Optional: ' +
+      'tenureType (validated against landUseCode + landUserType), landUserType, ' +
+      'culturalPreservation, mapSheetNumber, landOrigin, encumbranceStatus, ' +
+      'isLongTermInvestmentProject, supersedesPropertyIds (`1001;1002`: the issued certificates ' +
+      'this one replaces — D90). The land office is derived from the address commune (D85). ' +
+      '`useType` is derived from `landUseCode` (D2) and `ownerCommitment` is generated at ' +
+      'issuance; neither is a column. ' +
       'Bad rows are reported individually and the rest still import. ' +
       'Send `?dryRun=true` first to see the per-row verdict without writing anything (D52) — ' +
       'an imported row cannot be edited or deleted through the API. ' +

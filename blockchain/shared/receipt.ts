@@ -60,7 +60,7 @@ export interface IssuerBlock {
  */
 export interface ReceiptDescriptiveFields {
   landUseCode: string;
-  /** Đối tượng sử dụng đất (CNV/CDS/TKT/TCC/TSN); null = cá nhân */
+  /** Đối tượng sử dụng đất (CNV/CDS/TKT/TCN/TSN); null = cá nhân */
   landUserType: string | null;
   certificateSerial: string;
   bookEntryNumber: string;

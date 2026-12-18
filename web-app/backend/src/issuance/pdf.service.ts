@@ -12,7 +12,8 @@ import { landUseCodeLabel } from '../land-law/land-use-code.map';
  * ─────────────────────────────────────────────────────────────────────────────
  * Renders the "sổ đỏ điện tử" companion PDF for an issued bundle (D17): a
  * plain information table mirroring sections I/II of a real GCN, plus a QR code
- * pointing at the on-chain root. No parcel diagram — deliberately out of scope.
+ * (Sepolia: the publish transaction on Etherscan; local: JSON of contract, root
+ * version and root). No parcel diagram — deliberately out of scope.
  *
  * ⚠️ pdf-lib's built-in Helvetica cannot render Vietnamese diacritics (it is
  * WinAnsi-encoded and throws on U+1EA0–1EF9). Embedding a Unicode TTF through
