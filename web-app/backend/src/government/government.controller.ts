@@ -326,7 +326,7 @@ export class GovernmentController {
   @ApiOperation({
     summary: 'Download one office’s bundles of the round as a ZIP, one folder per plot',
     description:
-      'Each folder holds receipt.json, secret.json, certificate.pdf and README.txt; ' +
+      'Each folder holds receipt.json, secret.json and certificate.pdf; ' +
       'manifest.json ties the archive to a root version and tags each plot issued or ' +
       'transferred (D77, D84). A branch may download only its own office’s archive (403 ' +
       'OutsideOfficeArea otherwise); the central office may download any. Available until ' +

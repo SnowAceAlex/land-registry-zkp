@@ -42,7 +42,7 @@ function build() {
 
 describe('IssuanceService', () => {
   describe('buildBundleFiles — the owner bundle (D31)', () => {
-    it('still carries receipt, secret, certificate and README, in that order', async () => {
+    it('carries exactly receipt, secret and certificate, in that order', async () => {
       const { service, issuer } = build();
 
       const { files } = await service.buildBundleFiles(
@@ -60,7 +60,6 @@ describe('IssuanceService', () => {
         'receipt.json',
         'secret.json',
         'certificate.pdf',
-        'README.txt',
       ]);
       expect(JSON.parse(String(files[1].content))).toEqual({
         propertyId: '1001',
