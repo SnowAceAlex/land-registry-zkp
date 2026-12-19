@@ -19,7 +19,8 @@
  *  - an unreachable chain is `unknown`, not `accept`. Half the checks did not
  *    run, and a green tick would be a lie;
  *  - on the standard tab no receipt is asked for, so a missing issuer report
- *    is not a warning; on the agency tab it is required, and missing = `unknown`.
+ *    is not a warning; on the agency tab it is required, and missing or any link
+ *    `unavailable` = `unknown`.
  *
  * Pure, so every one of those combinations is a test rather than a screen that
  * has to be driven by hand.
@@ -81,9 +82,10 @@ export function summariseTrust(f: TrustFacts): TrustSummary {
 
   // Nothing is wrong, but not everything could be checked.
   if (f.chainReachable === false) reasons.push('chain-unavailable');
-  if (f.step.kind !== 'done' || (f.issuerRequired && f.issuer === null)) {
-    reasons.push('checks-incomplete');
-  }
+  const issuerIncomplete =
+    f.issuerRequired &&
+    (f.issuer === null || Object.values(f.issuer.links).includes('unavailable'));
+  if (f.step.kind !== 'done' || issuerIncomplete) reasons.push('checks-incomplete');
 
   if (reasons.length > 0) return { verdict: 'unknown', reasons };
 

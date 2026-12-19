@@ -106,6 +106,10 @@ export function nextVerificationStep(f: PipelineFacts): PipelineStep {
     return { kind: 'run', check };
   }
 
+  // Fail closed: skipped checks are fine, but only the contract's own yes ends the run.
+  if (f.checks.onChain !== 'pass') {
+    return { kind: 'blocked', check: 'onChain', why: 'chain-unavailable' };
+  }
   return { kind: 'done' };
 }
 
