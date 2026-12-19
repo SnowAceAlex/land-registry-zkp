@@ -10,7 +10,6 @@ describe('ArchiveService', () => {
     { name: 'receipt.json', content: `{"propertyId":"${id}"}` },
     { name: 'secret.json', content: '{"ownerSecret":"42"}' },
     { name: 'certificate.pdf', content: Buffer.from('%PDF-1.7') },
-    { name: 'README.txt', content: 'huong dan' },
   ];
 
   const entries = [
@@ -65,11 +64,9 @@ describe('ArchiveService', () => {
 
     it('puts each property in its own folder, keeping every bundle file', async () => {
       expect(await namesOf(await service.buildRound(round))).toEqual([
-        '1001/README.txt',
         '1001/certificate.pdf',
         '1001/receipt.json',
         '1001/secret.json',
-        '1002/README.txt',
         '1002/certificate.pdf',
         '1002/receipt.json',
         '1002/secret.json',

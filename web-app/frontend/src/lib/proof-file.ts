@@ -8,9 +8,9 @@
  * here, and this module does no crypto. Whether the proof is valid, fresh and
  * against the current root is the four-check pipeline's job (D63).
  *
- * Used from both ends (D66): `/resident/verify` parses what it is given, and
- * `/resident/proof` runs the same validation over the package it is about to
- * offer for download, so a file this system emits is a file it can read back.
+ * Lives in `lib/` (D66) because it defines the file format of both portals'
+ * proofs, but only `/resident/verify` calls it: `/resident/proof` builds the
+ * package itself and does not run it back through this parser.
  *
  * `circuitType` is optional in the file. The count of public signals already
  * determines the circuit — 4 ownership, 5 mortgage, 7 transfer — so a file

@@ -7,9 +7,10 @@ import { PublicConfigResponseDto } from './dto/public-config.response.dto';
 /**
  * PublicConfigController — `/api/public/*`
  * ─────────────────────────────────────────────────────────────────────────────
- * One route, and it is the resident analogue of D54: the portal learns which
- * chain and which contracts to read from the API, never from a `NEXT_PUBLIC_`
- * copy baked into its bundle at build time.
+ * One route, the resident analogue of D54. Since D93 the resident portal pins
+ * the chain and contract addresses at build time instead
+ * (`frontend/src/lib/chain-config.ts`), so neither portal calls this route;
+ * it is kept for outside clients.
  *
  * ⚠️ NOT GUARDED, on purpose (D58) — and therefore carrying no
  * `@ApiSecurity(GOV_API_KEY_SECURITY)`, since that decorator must mirror
@@ -31,9 +32,7 @@ import { PublicConfigResponseDto } from './dto/public-config.response.dto';
  *     itself — taking them from this server would be trusting this server,
  *     which is the one thing the verifier flow exists to avoid (D62).
  *
- * Throttling stays at the global 60/minute (AppModule). This is one small read
- * per page load, nothing like the whole-tree rebuild that earned
- * `GET /api/proof/:propertyId` its own 12/minute bucket.
+ * Throttling stays at the global 60/minute (AppModule).
  */
 @ApiTags('Public')
 @Controller('public')
