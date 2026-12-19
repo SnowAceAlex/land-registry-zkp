@@ -134,18 +134,24 @@ describe('nextVerificationStep (D63)', () => {
     expect(onward).toEqual({ kind: 'run', check: 'rootMatchesChain' });
   });
 
-  it('skips past an unavailable check instead of stopping on it', () => {
+  it('skips past an unavailable check when a later one still has information', () => {
     expect(
-      nextVerificationStep(
-        facts({
-          freshness: 'pass',
-          cryptographic: 'unavailable',
-          rootMatchesChain: 'pass',
-          statusAttested: 'unavailable',
-          onChain: 'unavailable',
-        }),
-      ),
+      nextVerificationStep(facts({ ...allPass, cryptographic: 'unavailable', onChain: 'pass' })),
     ).toEqual({ kind: 'done' });
+  });
+
+  // NFR-F2: a node that stops answering must not end the run as if every check had passed.
+  it('is blocked, not done, when the contract could not be asked', () => {
+    const blocked = { kind: 'blocked', check: 'onChain', why: 'chain-unavailable' };
+    const silentNode = {
+      ...allPass,
+      rootMatchesChain: 'unavailable',
+      statusAttested: 'unavailable',
+      onChain: 'unavailable',
+    } as const;
+
+    expect(nextVerificationStep(facts(silentNode))).toEqual(blocked);
+    expect(nextVerificationStep(facts({ ...allPass, onChain: 'unavailable' }))).toEqual(blocked);
   });
 
   it('starts every check pending', () => {

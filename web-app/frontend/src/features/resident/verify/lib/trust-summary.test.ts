@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import type { IssuerChainReport, LinkState } from './issuer-chain';
-import type { PipelineStep } from './proof-pipeline';
+import { type PipelineStep, initialChecks, nextVerificationStep } from './proof-pipeline';
 import { type TrustFacts, summariseTrust } from './trust-summary';
 
 const DONE: PipelineStep = { kind: 'done' };
@@ -98,6 +98,42 @@ describe('summariseTrust (D63)', () => {
     expect(summary.verdict).toBe('unknown');
     expect(summary.reasons).toContain('chain-unavailable');
   });
+
+  // The pipeline and the summary together, with the facts the page holds when the node is silent.
+  it.each(['standard', 'agency'])('is unknown on the %s tab when the node stops answering', (tab) => {
+    const step = nextVerificationStep({
+      parsed: true,
+      checks: {
+        ...initialChecks(),
+        freshness: 'pass',
+        cryptographic: 'pass',
+        rootMatchesChain: 'unavailable',
+        statusAttested: 'unavailable',
+        onChain: 'unavailable',
+      },
+      chainReachable: true,
+      artifactsMissing: false,
+    });
+    const agency = tab === 'agency';
+
+    expect(
+      summariseTrust(
+        facts({ step, issuer: agency ? issuer() : null, issuerRequired: agency }),
+      ),
+    ).toEqual({ verdict: 'unknown', reasons: ['checks-incomplete'] });
+  });
+
+  // An unreadable certificate or signature, or a failed anchor read, leaves links `unavailable`.
+  it.each(['certificate', 'organization', 'signature', 'role'] as const)(
+    'is unknown when the %s link could not be checked',
+    (link) => {
+      const summary = summariseTrust(
+        facts({ issuer: issuer({ certificate: 'pass', [link]: 'unavailable' }) }),
+      );
+
+      expect(summary).toEqual({ verdict: 'unknown', reasons: ['checks-incomplete'] });
+    },
+  );
 
   it('is unknown while the checks are still running', () => {
     expect(summariseTrust(facts({ step: { kind: 'loading' } })).verdict).toBe('unknown');
