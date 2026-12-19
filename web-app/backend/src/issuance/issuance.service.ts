@@ -126,7 +126,6 @@ export class IssuanceService {
           ),
         },
         certificateFile,
-        { name: 'README.txt', content: OWNER_README },
       ],
     };
   }
@@ -192,28 +191,3 @@ export class IssuanceService {
 function formatIssuedOn(date: Date): string {
   return dayjs(date).tz(VN_TIMEZONE).format('YYYY-MM-DDTHH:mm:ssZ');
 }
-
-const OWNER_README = `BỘ HỒ SƠ QUYỀN SỬ DỤNG ĐẤT (BẢN ĐIỆN TỬ)
-=========================================
-
-Bộ hồ sơ này gồm 3 tệp:
-
-1. receipt.json   — CHIA SẺ ĐƯỢC.
-   Chứa thông tin thửa đất, bằng chứng Merkle và chuỗi chứng thư của cơ quan
-   phát hành. Đây là tệp bạn nạp vào cổng Chủ sở hữu để tạo bằng chứng ZK.
-
-2. secret.json    — TUYỆT ĐỐI KHÔNG CHIA SẺ.
-   Chứa ownerSecret — thứ chứng minh bạn là chủ thửa đất này. Ai có tệp này
-   có thể tạo bằng chứng sở hữu và ký chuyển nhượng thay bạn, đúng như khi
-   ai đó cầm sổ đỏ giấy của bạn. Hệ thống KHÔNG lưu bản sao: mất là không
-   khôi phục được.
-
-3. certificate.pdf — bản in thông tin kèm mã QR đối chiếu gốc Merkle on-chain.
-
-LƯU Ý VỀ TÍNH MỚI CỦA BẰNG CHỨNG MERKLE
----------------------------------------
-Mỗi lần có giao dịch chuyển nhượng trong hệ thống, gốc Merkle thay đổi và
-trường "merkleProof" trong receipt.json trở nên cũ. Cổng Chủ sở hữu tự động
-lấy bằng chứng mới trước khi tạo proof — bạn không cần thao tác gì. Trường
-"rootVersion" là dấu hiệu để đối chiếu.
-`;

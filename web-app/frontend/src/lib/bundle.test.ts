@@ -43,7 +43,7 @@ describe('parseBundleEntries', () => {
     expect(bundle.secret.ownerSecret).toBe('424242');
   });
 
-  it('finds the files inside the per-plot folder of the issuance archive (D42)', () => {
+  it('finds the files in a per-plot archive folder, ignoring the README.txt of older archives (D42)', () => {
     const bundle = parseBundleEntries([
       { name: '1001/receipt.json', text: json(receipt()) },
       { name: '1001/secret.json', text: json(secret()) },
