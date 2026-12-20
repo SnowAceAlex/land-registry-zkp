@@ -63,7 +63,10 @@ export function RecordSummary({
         </Row>
         <Row label={t.fieldRootVersion}>
           {record.rootVersion === null ? (
-            <span className="text-steel">{t.notPublishedYet}</span>
+            // Revoking a plot removes its leaf, so its rootVersion goes back to null.
+            <span className="text-steel">
+              {record.status === 'REVOKED' ? t.removedFromRegister : t.notPublishedYet}
+            </span>
           ) : (
             <span className="font-mono">{record.rootVersion}</span>
           )}

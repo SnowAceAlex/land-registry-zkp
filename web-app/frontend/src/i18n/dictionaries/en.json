@@ -571,6 +571,7 @@
     "ownerChanged": "Ownership transferred",
     "leafChanged": "Registry record updated",
     "notPublishedYet": "Not published yet",
+    "removedFromRegister": "Removed from the register",
     "noTransaction": "No transaction recorded"
   },
   "govShell": {
