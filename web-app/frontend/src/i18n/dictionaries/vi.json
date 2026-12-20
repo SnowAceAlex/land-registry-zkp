@@ -571,6 +571,7 @@
     "ownerChanged": "Chuyển quyền chủ sở hữu",
     "leafChanged": "Cập nhật bản ghi địa chính",
     "notPublishedYet": "Chưa công bố",
+    "removedFromRegister": "Đã gỡ khỏi sổ",
     "noTransaction": "Không có mã giao dịch"
   },
   "govShell": {
