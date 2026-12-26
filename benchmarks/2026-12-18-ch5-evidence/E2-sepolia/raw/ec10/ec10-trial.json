@@ -1,0 +1,159 @@
+{
+ "ranAt": "2026-12-19T01:04:53.509Z",
+ "verifier": "0x0bE5EE780Cd46d8fB5449783D43067e7e35D4cD6",
+ "attestationSignedAt": 1797642278,
+ "rows": [
+  {
+   "case": "proof for v5, block before v5 was published",
+   "circuit": "ownership",
+   "block": 12119375,
+   "blockTime": "2026-11-12T14:14:48.000Z",
+   "proofAgeSeconds": -300,
+   "onChain": "RootMismatch",
+   "args": {
+    "expected": "0x137e7eaeaa465730cc32f85070d2612a72c9fd00f6c9a7f0f0198e56ffd96376",
+    "actual": "0x2bd1b628f27f7eed2610615d68a973f2400bc4dc51e009b779984d13ad046de2"
+   },
+   "offChain": "not comparable (past block)"
+  },
+  {
+   "case": "proof for v5, while v5 was current (no attestation)",
+   "circuit": "ownership",
+   "block": 12119400,
+   "blockTime": "2026-11-12T14:19:48.000Z",
+   "proofAgeSeconds": 0,
+   "onChain": "AttestationExpired",
+   "args": {
+    "expiresAt": "0",
+    "blockTime": "1794493188"
+   },
+   "offChain": "not comparable (past block)"
+  },
+  {
+   "case": "proof for v5, block before v6",
+   "circuit": "ownership",
+   "block": 12119419,
+   "blockTime": "2026-11-12T14:23:36.000Z",
+   "proofAgeSeconds": 228,
+   "onChain": "AttestationExpired",
+   "args": {
+    "expiresAt": "0",
+    "blockTime": "1794493416"
+   },
+   "offChain": "not comparable (past block)"
+  },
+  {
+   "case": "proof for v5, block that published v6",
+   "circuit": "ownership",
+   "block": 12119420,
+   "blockTime": "2026-11-12T14:23:48.000Z",
+   "proofAgeSeconds": 240,
+   "onChain": "RootMismatch",
+   "args": {
+    "expected": "0x26e498024450c06c7d2c3bd259105441e681623d0793d93f40b31bf99d3db412",
+    "actual": "0x2bd1b628f27f7eed2610615d68a973f2400bc4dc51e009b779984d13ad046de2"
+   },
+   "offChain": "not comparable (past block)"
+  },
+  {
+   "case": "proof for v5, judged today (old root AND old time)",
+   "circuit": "ownership",
+   "block": 12366335,
+   "blockTime": "2026-12-19T01:04:24.000Z",
+   "proofAgeSeconds": 3149076,
+   "onChain": "RootMismatch",
+   "args": {
+    "expected": "0x26e498024450c06c7d2c3bd259105441e681623d0793d93f40b31bf99d3db412",
+    "actual": "0x2bd1b628f27f7eed2610615d68a973f2400bc4dc51e009b779984d13ad046de2"
+   },
+   "offChain": "StaleTimestamp"
+  },
+  {
+   "case": "old path, fresh time",
+   "circuit": "ownership",
+   "block": 12366335,
+   "blockTime": "2026-12-19T01:04:24.000Z",
+   "proofAgeSeconds": -8,
+   "onChain": "RootMismatch",
+   "args": {
+    "expected": "0x26e498024450c06c7d2c3bd259105441e681623d0793d93f40b31bf99d3db412",
+    "actual": "0x2bd1b628f27f7eed2610615d68a973f2400bc4dc51e009b779984d13ad046de2"
+   },
+   "offChain": "RootMismatch"
+  },
+  {
+   "case": "attestation just signed",
+   "circuit": "ownership",
+   "block": 12366336,
+   "blockTime": "2026-12-19T01:04:36.000Z",
+   "proofAgeSeconds": -2,
+   "onChain": "InvalidAttestation",
+   "args": {},
+   "offChain": "valid"
+  },
+  {
+   "case": "complete proof",
+   "circuit": "ownership",
+   "block": 12366337,
+   "blockTime": "2026-12-19T01:04:48.000Z",
+   "proofAgeSeconds": 10,
+   "onChain": "valid",
+   "offChain": "valid"
+  },
+  {
+   "case": "complete proof",
+   "circuit": "mortgage",
+   "block": 12366337,
+   "blockTime": "2026-12-19T01:04:48.000Z",
+   "proofAgeSeconds": 9,
+   "onChain": "valid",
+   "offChain": "valid"
+  },
+  {
+   "case": "no attestation",
+   "circuit": "ownership",
+   "block": 12366337,
+   "blockTime": "2026-12-19T01:04:48.000Z",
+   "proofAgeSeconds": 10,
+   "onChain": "AttestationExpired",
+   "args": {
+    "expiresAt": "0",
+    "blockTime": "1797642288"
+   },
+   "offChain": "InvalidAttestation"
+  },
+  {
+   "case": "attestation of another plot",
+   "circuit": "ownership",
+   "block": 12366337,
+   "blockTime": "2026-12-19T01:04:48.000Z",
+   "proofAgeSeconds": 10,
+   "onChain": "InvalidAttestation",
+   "args": {},
+   "offChain": "InvalidAttestation"
+  },
+  {
+   "case": "propertyId changed after proving",
+   "circuit": "ownership",
+   "block": 12366337,
+   "blockTime": "2026-12-19T01:04:48.000Z",
+   "proofAgeSeconds": 10,
+   "onChain": "InvalidProof",
+   "args": {},
+   "offChain": "InvalidProof"
+  },
+  {
+   "case": "complete proof, block 100 blocks earlier",
+   "circuit": "ownership",
+   "block": 12366237,
+   "blockTime": "2026-12-19T00:44:00.000Z",
+   "proofAgeSeconds": -1238,
+   "onChain": "StaleTimestamp",
+   "args": {
+    "claimed": "1797642278",
+    "blockTime": "1797641040"
+   },
+   "offChain": "not comparable (past block)"
+  }
+ ]
+}

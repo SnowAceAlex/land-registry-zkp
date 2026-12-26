@@ -1,0 +1,67 @@
+RootRegistry 0x0129d59266Ee76d66a028725e2deC0D62e5Ab6bA
+endpoint     https://sepolia.gateway.tenderly.co (no key)
+read at      2026-12-20T08:48:11.895Z, blocks 12373300..12375180
+
+events: {"RoleGranted":4,"AuthorityRegistered":1,"RoleRevoked":1,"RootPublished":3,"PropertyRevoked":1} 
+
+| version | root | publisher | time (UTC) | block | revocations | reason codes | tx |
+|---|---|---|---|---|---|---|---|
+| 1 | 0x16552cd14e3b2a28983e71045e1fb4c9e24f8e6d38ca4e8ca411c81d394c622d | 0xc128Eb26F177BB6a3b4374A715be350887ED7726 | 2026-12-20T02:34:00Z | 12373459 | 0 | - | 0x357ef43f4c28a9fff397017a1b98c7e89d31925e23c8347b2281d09ef731dab4 |
+| 2 | 0x2f44c384c24ebcc86a5134f0b812737bb19d742e52976ad5036889ef4d27c839 | 0xc128Eb26F177BB6a3b4374A715be350887ED7726 | 2026-12-20T07:58:24Z | 12374959 | 0 | - | 0xa30a189fef4613839e1f44085ec8a01cc15fd6115c163f5dc2778d1402a87739 |
+| 3 | 0x12b0c4ed390e9967addbcc8ecea25046cebe3d96e24b878c7890ad20fa1a16e9 | 0xc128Eb26F177BB6a3b4374A715be350887ED7726 | 2026-12-20T08:22:00Z | 12375065 | 1 | 2: 1 | 0x11b0896b81d9411469c19726b61136fb084629703a3d5e18676123e082fcfb44 |
+
+OK   RootPublished covers every version 1..3
+OK   each event names the root of the version before it
+OK   rootHistory(v) = root in the event, for all 3 versions
+OK   latestRoot = root of the last event
+OK   each PropertyRevoked is in the transaction that published its version
+OK   no plot is revoked twice (1 events, 1 plots)
+OK   isRevoked(id) = true for all 1 revoked plots
+OK   isRevoked(id) = false for 1 neighbouring ids with no event
+
+authorities and their anchored organization:
+  0xc128Eb26F177BB6a3b4374A715be350887ED7726  authorityInstitute 0x606a40d3014538b34e93802e4ab0fa5ed21658b1413955982487f3083cea0a6e  may publish now: true  (registered in block 12373329)
+OK   authorityInstitute = hash in AuthorityRegistered
+OK   authorityInstitute = keccak256("So Nong nghiep va Moi truong TP.HCM")
+OK   every publisher is a registered authority
+  RoleGranted DEFAULT_ADMIN_ROLE 0xc128Eb26F177BB6a3b4374A715be350887ED7726 (block 12373324)
+  RoleGranted STATE_AUTHORITY_ROLE 0xc128Eb26F177BB6a3b4374A715be350887ED7726 (block 12373329)
+  RoleGranted ATTESTER_ROLE 0x55636981fA9f7b2c357025691C9a26B066dD25c8 (block 12373330)
+  RoleGranted DEFAULT_ADMIN_ROLE 0x1670542954d7165F5DF4D810a0ea0FE12eC3fFBe (block 12373373)
+  RoleRevoked DEFAULT_ADMIN_ROLE 0xc128Eb26F177BB6a3b4374A715be350887ED7726 (block 12373374)
+
+compared with database land_registry:
+OK   merkle_roots (3 rows) = version, root and transaction on the chain
+OK   published revocations in the database (1) = PropertyRevoked events (id, version, reason code, detail hash)
+  plot 301: ISSUED v1, TRANSFERRED v2, REVOKED v3
+OK   plot 301: every event has the version and transaction of a root on the chain
+OK   plot 301: the chain shows the same revocation
+  plot 302: ISSUED v1
+OK   plot 302: every event has the version and transaction of a root on the chain
+OK   plot 302: no revocation on either side
+  plot 303: ISSUED v1
+OK   plot 303: every event has the version and transaction of a root on the chain
+OK   plot 303: no revocation on either side
+  plot 304: ISSUED v1
+OK   plot 304: every event has the version and transaction of a root on the chain
+OK   plot 304: no revocation on either side
+  plot 305: ISSUED v1
+OK   plot 305: every event has the version and transaction of a root on the chain
+OK   plot 305: no revocation on either side
+  plot 306: ISSUED v1
+OK   plot 306: every event has the version and transaction of a root on the chain
+OK   plot 306: no revocation on either side
+  plot 307: ISSUED v1
+OK   plot 307: every event has the version and transaction of a root on the chain
+OK   plot 307: no revocation on either side
+  plot 308: ISSUED v1
+OK   plot 308: every event has the version and transaction of a root on the chain
+OK   plot 308: no revocation on either side
+  plot 309: ISSUED v1
+OK   plot 309: every event has the version and transaction of a root on the chain
+OK   plot 309: no revocation on either side
+  plot 310: ISSUED v1
+OK   plot 310: every event has the version and transaction of a root on the chain
+OK   plot 310: no revocation on either side
+
+33/33 checks passed

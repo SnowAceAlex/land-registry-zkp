@@ -1,0 +1,11 @@
+free RAM 5547 MB after 28 checks
+[20:15:27] deploy the contracts (sepolia)
+[20:17:00] publish the genesis root
+[20:17:24] start the back end
+[20:17:40] replay 5 working days
+[20:57:41] gas of every round, from the receipts
+{"rounds":5,"totalGas":542293051,"minRound":108449483,"maxRound":108460907,"allOk":true,"feeEth":0.0542293051,"deployContractsGas":20614779,"deployed":5}
+[20:57:49] proof load
+[21:03:56] check sampled paths against the root on the chain
+[21:05:04] STAGE sepolia DONE
+ALL STAGES FINISHED 21:05:04

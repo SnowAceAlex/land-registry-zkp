@@ -1,0 +1,9 @@
+compile exit=0
+tests-blockchain exit=0
+tests-backend exit=0
+tests-frontend exit=0
+build-backend exit=0
+build-frontend exit=0
+lint-root exit=0
+lint-frontend exit=0
+done

@@ -1,0 +1,7 @@
+$ ts-node scripts/bench/proveBench.ts
+  depth 24, 10 iteration(s) per circuit (Node, not browser)
+  ownership  prove p50 610ms (p95 1020) · verify p50 13ms · proof 722 B · 4 public signals
+  mortgage   prove p50 578ms (p95 627) · verify p50 13ms · proof 725 B · 5 public signals
+  transfer   prove p50 967ms (p95 1124) · verify p50 14ms · proof 722 B · 7 public signals
+
+  report: C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T09-16-22-738Z\prove.json

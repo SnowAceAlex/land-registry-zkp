@@ -1,0 +1,3 @@
+publicnode oldest block with logs ~ 12303925 (head ~12364060)
+2026-12-18T16:59:52Z
+# 60,000 blocks x 12 s = about 8.3 days

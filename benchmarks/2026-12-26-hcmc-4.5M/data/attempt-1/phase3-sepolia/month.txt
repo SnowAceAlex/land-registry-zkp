@@ -1,0 +1,76 @@
+$ ts-node scripts/bench-replay-month.ts
+  imported 4750 replacement plots (REISSUE)
+  replaying 14,970 transfers + 4,750 revocations over 5 working day(s), signing via sign:root:sepolia
+$ hardhat run scripts/tools/signRoot.ts --network sepolia
+(node:24080) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+  day 1/5: 2994 transfer, 950 revoke, 0 issue in 1 round(s) (0 deferred) — queue 14865ms, draft 13897ms, confirm 340496ms, gas 108460895
+$ hardhat run scripts/tools/signRoot.ts --network sepolia
+C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\node_modules\.pnpm\undici@5.29.0\node_modules\undici\lib\core\connect.js:186
+  util.destroy(socket, new ConnectTimeoutError())
+                       ^
+ConnectTimeoutError: Connect Timeout Error
+    at onConnectTimeout (C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\node_modules\.pnpm\undici@5.29.0\node_modules\undici\lib\core\connect.js:186:24)
+    at C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\node_modules\.pnpm\undici@5.29.0\node_modules\undici\lib\core\connect.js:133:46
+    at Immediate._onImmediate (C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\node_modules\.pnpm\undici@5.29.0\node_modules\undici\lib\core\connect.js:172:33)
+    at processImmediate (node:internal/timers:505:21) {
+  code: 'UND_ERR_CONNECT_TIMEOUT'
+}
+Error: Command failed: pnpm --filter blockchain run sign:root:sepolia
+$ hardhat run scripts/tools/signRoot.ts --network sepolia
+C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\node_modules\.pnpm\undici@5.29.0\node_modules\undici\lib\core\connect.js:186
+  util.destroy(socket, new ConnectTimeoutError())
+                       ^
+ConnectTimeoutError: Connect Timeout Error
+    at onConnectTimeout (C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\node_modules\.pnpm\undici@5.29.0\node_modules\undici\lib\core\connect.js:186:24)
+    at C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\node_modules\.pnpm\undici@5.29.0\node_modules\undici\lib\core\connect.js:133:46
+    at Immediate._onImmediate (C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\node_modules\.pnpm\undici@5.29.0\node_modules\undici\lib\core\connect.js:172:33)
+    at processImmediate (node:internal/timers:505:21) {
+  code: 'UND_ERR_CONNECT_TIMEOUT'
+}
+
+    at genericNodeError (node:internal/errors:985:15)
+    at wrappedFn (node:internal/errors:539:14)
+    at checkExecSyncError (node:child_process:925:11)
+    at execFileSync (node:child_process:961:15)
+    at signRoot (C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\web-app\backend\scripts\bench-replay-month.ts:216:27)
+    at main (C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\web-app\backend\scripts\bench-replay-month.ts:476:16)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  status: 1,
+  signal: null,
+  output: [
+    null,
+    'C:\\Users\\Snow_Ace\\AppData\\Local\\Temp\\claude\\s\\590643896822\\scratchpad\\lr\\blockchain:\r\n' +
+      '[ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL] @land-registry/blockchain@0.1.0 sign:root:sepolia: `hardhat run scripts/tools/signRoot.ts --network sepolia`\n' +
+      'Exit status 1\n',
+    '$ hardhat run scripts/tools/signRoot.ts --network sepolia\n' +
+      'C:\\Users\\Snow_Ace\\AppData\\Local\\Temp\\claude\\s\\590643896822\\scratchpad\\lr\\node_modules\\.pnpm\\undici@5.29.0\\node_modules\\undici\\lib\\core\\connect.js:186\n' +
+      '  util.destroy(socket, new ConnectTimeoutError())\n' +
+      '                       ^\n' +
+      'ConnectTimeoutError: Connect Timeout Error\n' +
+      '    at onConnectTimeout (C:\\Users\\Snow_Ace\\AppData\\Local\\Temp\\claude\\s\\590643896822\\scratchpad\\lr\\node_modules\\.pnpm\\undici@5.29.0\\node_modules\\undici\\lib\\core\\connect.js:186:24)\n' +
+      '    at C:\\Users\\Snow_Ace\\AppData\\Local\\Temp\\claude\\s\\590643896822\\scratchpad\\lr\\node_modules\\.pnpm\\undici@5.29.0\\node_modules\\undici\\lib\\core\\connect.js:133:46\n' +
+      '    at Immediate._onImmediate (C:\\Users\\Snow_Ace\\AppData\\Local\\Temp\\claude\\s\\590643896822\\scratchpad\\lr\\node_modules\\.pnpm\\undici@5.29.0\\node_modules\\undici\\lib\\core\\connect.js:172:33)\n' +
+      '    at processImmediate (node:internal/timers:505:21) {\n' +
+      "  code: 'UND_ERR_CONNECT_TIMEOUT'\n" +
+      '}\n'
+  ],
+  pid: 15636,
+  stdout: 'C:\\Users\\Snow_Ace\\AppData\\Local\\Temp\\claude\\s\\590643896822\\scratchpad\\lr\\blockchain:\r\n' +
+    '[ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL] @land-registry/blockchain@0.1.0 sign:root:sepolia: `hardhat run scripts/tools/signRoot.ts --network sepolia`\n' +
+    'Exit status 1\n',
+  stderr: '$ hardhat run scripts/tools/signRoot.ts --network sepolia\n' +
+    'C:\\Users\\Snow_Ace\\AppData\\Local\\Temp\\claude\\s\\590643896822\\scratchpad\\lr\\node_modules\\.pnpm\\undici@5.29.0\\node_modules\\undici\\lib\\core\\connect.js:186\n' +
+    '  util.destroy(socket, new ConnectTimeoutError())\n' +
+    '                       ^\n' +
+    'ConnectTimeoutError: Connect Timeout Error\n' +
+    '    at onConnectTimeout (C:\\Users\\Snow_Ace\\AppData\\Local\\Temp\\claude\\s\\590643896822\\scratchpad\\lr\\node_modules\\.pnpm\\undici@5.29.0\\node_modules\\undici\\lib\\core\\connect.js:186:24)\n' +
+    '    at C:\\Users\\Snow_Ace\\AppData\\Local\\Temp\\claude\\s\\590643896822\\scratchpad\\lr\\node_modules\\.pnpm\\undici@5.29.0\\node_modules\\undici\\lib\\core\\connect.js:133:46\n' +
+    '    at Immediate._onImmediate (C:\\Users\\Snow_Ace\\AppData\\Local\\Temp\\claude\\s\\590643896822\\scratchpad\\lr\\node_modules\\.pnpm\\undici@5.29.0\\node_modules\\undici\\lib\\core\\connect.js:172:33)\n' +
+    '    at processImmediate (node:internal/timers:505:21) {\n' +
+    "  code: 'UND_ERR_CONNECT_TIMEOUT'\n" +
+    '}\n'
+}
+C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\web-app\backend:
+[ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL] @land-registry/backend@0.1.0 bench:month: `ts-node scripts/bench-replay-month.ts`
+Exit status 1

@@ -1,0 +1,219 @@
+
+## Month replays
+
+LOCAL (Hardhat), 22 days
+  day  1  T 2994 R 950 I 0 rounds 2  queue 14.3  draft 10.8  sign 11.2  confirm 372.2  total 408.5 s  gas 24,804,536
+  day  2  T 2994 R 950 I 950 rounds 2  queue 21.4  draft 20.3  sign 10.0  confirm 479.4  total 531.1 s  gas 24,793,148
+  day  3  T 2994 R 950 I 950 rounds 2  queue 15.7  draft 19.1  sign 13.3  confirm 479.7  total 527.7 s  gas 24,804,560
+  day  4  T 2994 R 950 I 950 rounds 2  queue 16.9  draft 21.2  sign 16.1  confirm 487.6  total 541.9 s  gas 24,804,524
+  day  5  T 2994 R 950 I 950 rounds 2  queue 18.1  draft 15.8  sign 13.9  confirm 490.9  total 538.7 s  gas 24,804,524
+  day  6  T 2994 R 950 I 950 rounds 2  queue 22.9  draft 18.5  sign 14.8  confirm 487.2  total 543.4 s  gas 24,804,524
+  day  7  T 2994 R 950 I 950 rounds 2  queue 18.7  draft 20.1  sign 14.9  confirm 484.8  total 538.6 s  gas 24,804,548
+  day  8  T 2994 R 950 I 950 rounds 2  queue 17.7  draft 15.6  sign 15.2  confirm 477.2  total 525.8 s  gas 24,804,524
+  day  9  T 2994 R 950 I 950 rounds 2  queue 20.3  draft 16.3  sign 11.3  confirm 481.5  total 529.4 s  gas 24,804,536
+  day 10  T 2994 R 950 I 950 rounds 2  queue 20.4  draft 17.3  sign 11.4  confirm 486.0  total 535.1 s  gas 24,804,560
+  day 11  T 2994 R 950 I 950 rounds 2  queue 19.3  draft 17.3  sign 13.9  confirm 483.3  total 533.8 s  gas 24,804,548
+  day 12  T 2994 R 950 I 950 rounds 2  queue 22.6  draft 15.9  sign 10.6  confirm 485.4  total 534.4 s  gas 24,793,148
+  day 13  T 2994 R 949 I 950 rounds 2  queue 19.8  draft 21.6  sign 11.6  confirm 484.6  total 537.6 s  gas 24,778,565
+  day 14  T 2994 R 949 I 949 rounds 2  queue 14.7  draft 15.7  sign 13.3  confirm 494.2  total 537.9 s  gas 24,778,553
+  day 15  T 2994 R 949 I 949 rounds 2  queue 16.0  draft 16.0  sign 11.1  confirm 483.6  total 526.8 s  gas 24,778,565
+  day 16  T 2994 R 949 I 949 rounds 2  queue 21.9  draft 16.0  sign 11.9  confirm 483.2  total 533.0 s  gas 24,778,589
+  day 17  T 2994 R 949 I 949 rounds 2  queue 29.0  draft 15.9  sign 10.2  confirm 482.3  total 537.4 s  gas 24,778,553
+  day 18  T 2994 R 949 I 949 rounds 2  queue 22.0  draft 21.3  sign 10.6  confirm 488.1  total 542.1 s  gas 24,778,601
+  day 19  T 2994 R 949 I 949 rounds 2  queue 23.5  draft 17.6  sign 10.8  confirm 491.1  total 543.1 s  gas 24,767,189
+  day 20  T 2994 R 949 I 949 rounds 2  queue 24.1  draft 21.3  sign 12.0  confirm 492.0  total 549.4 s  gas 24,778,553
+  day 21  T 2994 R 949 I 949 rounds 2  queue 24.4  draft 16.2  sign 12.3  confirm 499.3  total 552.1 s  gas 24,778,589
+  day 22  T 2994 R 949 I 949 rounds 2  queue 24.4  draft 16.0  sign 17.3  confirm 481.7  total 539.5 s  gas 24,778,577
+  -- all days (22 days), seconds
+     queueMs    median 20.3  p50(nearest-rank) 20.3  mean 20.4  min 14.3  max 29.0
+     draftMs    median 16.8  p50(nearest-rank) 16.3  mean 17.5  min 10.8  max 21.6
+     signMs     median 11.9  p50(nearest-rank) 11.9  mean 12.6  min 10.0  max 17.3
+     confirmMs  median 484.7  p50(nearest-rank) 484.6  mean 480.7  min 372.2  max 499.3
+     total      median 537.5  p50(nearest-rank) 537.4  mean 531.2  min 408.5  max 552.1
+  -- days 2..end (21 days), seconds
+     queueMs    median 20.4  p50(nearest-rank) 20.4  mean 20.7  min 14.7  max 29.0
+     draftMs    median 17.3  p50(nearest-rank) 17.3  mean 17.9  min 15.6  max 21.6
+     signMs     median 12.0  p50(nearest-rank) 12.0  mean 12.7  min 10.0  max 17.3
+     confirmMs  median 484.8  p50(nearest-rank) 484.8  mean 485.9  min 477.2  max 499.3
+     total      median 537.6  p50(nearest-rank) 537.6  mean 537.1  min 525.8  max 552.1
+  confirm share of the day, days 2..end: median 90.4%
+  sum of gas 545,406,014  rounds 44
+
+SEPOLIA, 5 days
+  day  1  T 2994 R 950 I 0 rounds 1  queue 14.2  draft 18.3  sign 41.7  confirm 361.9  total 436.1 s  gas 108,460,895
+  day  2  T 2994 R 950 I 950 rounds 1  queue 20.6  draft 20.9  sign 17.3  confirm 483.8  total 542.6 s  gas 108,449,483
+  day  3  T 2994 R 950 I 950 rounds 1  queue 22.7  draft 17.4  sign 26.6  confirm 480.2  total 546.9 s  gas 108,460,883
+  day  4  T 2994 R 950 I 950 rounds 1  queue 20.0  draft 17.2  sign 23.8  confirm 474.5  total 535.4 s  gas 108,460,907
+  day  5  T 2994 R 950 I 950 rounds 1  queue 17.2  draft 16.9  sign 17.4  confirm 475.8  total 527.4 s  gas 108,460,883
+  -- all days (5 days), seconds
+     queueMs    median 20.0  p50(nearest-rank) 20.0  mean 18.9  min 14.2  max 22.7
+     draftMs    median 17.4  p50(nearest-rank) 17.4  mean 18.1  min 16.9  max 20.9
+     signMs     median 23.8  p50(nearest-rank) 23.8  mean 25.4  min 17.3  max 41.7
+     confirmMs  median 475.8  p50(nearest-rank) 475.8  mean 455.2  min 361.9  max 483.8
+     total      median 535.4  p50(nearest-rank) 535.4  mean 517.7  min 436.1  max 546.9
+  -- days 2..end (4 days), seconds
+     queueMs    median 20.3  p50(nearest-rank) 20.0  mean 20.1  min 17.2  max 22.7
+     draftMs    median 17.3  p50(nearest-rank) 17.2  mean 18.1  min 16.9  max 20.9
+     signMs     median 20.6  p50(nearest-rank) 17.4  mean 21.3  min 17.3  max 26.6
+     confirmMs  median 478.0  p50(nearest-rank) 475.8  mean 478.6  min 474.5  max 483.8
+     total      median 539.0  p50(nearest-rank) 535.4  mean 538.1  min 527.4  max 546.9
+  confirm share of the day, days 2..end: median 88.9%
+  sum of gas 542,293,051  rounds 5
+local days with 949 revocations: 13,14,15,16,17,18,19,20,21,22
+local days with 949 issuances  : 14,15,16,17,18,19,20,21,22
+sepolia revocations per day    : 950,950,950,950,950
+local totals: transfers 65868 revocations 20890 issuances 19941
+sepolia totals: transfers 14970 revocations 4750 issuances 3800
+
+## Round gas (on-chain receipts)
+local rounds 44, sum 545,406,014
+  591 revocations: 22 rounds, min 15,407,782 median 15,414,862 max 15,414,886
+  359 revocations: 12 rounds, min 9,385,366 median 9,389,668 max 9,389,698
+  358 revocations: 10 rounds, min 9,359,407 median 9,363,703 max 9,363,715
+  local slope 25970.7 gas/revocation, intercept 66,200
+  sepolia day 1 block 12119252 gas 108,460,895 logs 951 (=> 950 PropertyRevoked) 54.2% of block limit 200,000,000; price 0.001000 gwei; fee 0.000108 ETH
+  sepolia day 2 block 12119286 gas 108,449,483 logs 951 (=> 950 PropertyRevoked) 54.2% of block limit 200,000,000; price 1.000000 gwei; fee 0.108449 ETH
+  sepolia day 3 block 12119331 gas 108,460,883 logs 951 (=> 950 PropertyRevoked) 54.2% of block limit 200,000,000; price 1.000000 gwei; fee 0.108461 ETH
+  sepolia day 4 block 12119376 gas 108,460,907 logs 951 (=> 950 PropertyRevoked) 54.2% of block limit 200,000,000; price 0.100000 gwei; fee 0.010846 ETH
+  sepolia day 5 block 12119420 gas 108,460,883 logs 951 (=> 950 PropertyRevoked) 54.2% of block limit 200,000,000; price 1.000000 gwei; fee 0.108461 ETH
+  sepolia sum 542,293,051; fees 0.336326 ETH; mean gas/day 108,458,610
+  sepolia genesis round: 461,531 gas, fee 4.61546692054e-7 ETH; all six fees 0.336326 ETH
+  one day at 1 gwei: 0.1085 ETH
+
+## Revocation storage words: did every benched revocation open a new 256-bit word?
+  local: step 51, 20890 revoked ids in 20890 distinct words (22 days)
+  sepolia: step 228, 4750 revoked ids in 4750 distinct words (5 days)
+
+## Marginal gas of one revocation
+  Sepolia, bitmap, new word, from mined rounds: (108,460,895 - 171,923) / 950 = 113988.4 (base: estimateGas, 06/10)
+  Sepolia, bitmap, new word, 989 items mined 26/10 (text only): (113,197,292 - 461,531) / 989 = 113989.6
+  Sepolia, struct (rejected), estimateGas 06/10: least-squares slope 447938.7; (n=125 - n=0)/125 = 447939.4; gasAtMax(136) off line by -208,120
+  Local, struct, pre-fork 06/10: 150 published per day, gas/day 13,944,158..13,945,982, total 306,799,988
+    per revocation with first-publish base 115,629: 92202.2; with later-round base 64,339: 92544.1
+
+## eth_estimateGas on Sepolia overshoots gasUsed by 1/126 + 1,168 (geth binary search), so estimateGas figures are upper values
+  day 0: gasUsed 461,531  gas limit sent 466,361  predicted 466,361
+  day 1: gasUsed 108,460,895  gas limit sent 109,322,863  predicted 109,322,863
+  day 2: gasUsed 108,449,483  gas limit sent 109,311,360  predicted 109,311,360
+  day 3: gasUsed 108,460,883  gas limit sent 109,322,851  predicted 109,322,851
+  day 4: gasUsed 108,460,907  gas limit sent 109,322,875  predicted 109,322,875
+  day 5: gasUsed 108,460,883  gas limit sent 109,322,851  predicted 109,322,851
+  publish with 0 revocations, corrected: 169,411; publishRoot later round, corrected: 167,737 (estimate 170,236)
+  bitmap, new word: 113991.0 real -> predicted estimate 114895.7 (revocation-ceiling-sepolia.txt says 114,896)
+  bitmap, existing word: (16,060,652 - 169,411) / 989 = 16068.0 real (text only); documented estimate 16,230
+  struct: 444411.6 real against 447938.7 estimated (0.79% too high)
+  ceiling bitmap new word: execution part 16071.0 per item -> (2^24 - 71,491) / it = 1039.49 -> 1039 (measured 1039)
+  ceiling struct: execution part 52731.6 per item -> (2^24 - 71,491) / it = 316.81 -> 316 (measured 316)
+  total gas at the ceilings: bitmap 118,606,097, struct 140,603,478
+
+## Transaction ceiling vs block limit
+  2^24 = 16,777,216
+  local worst case at 641 items: 16,706,587 gas vs 2^24
+  local round of 591 = 91.9% of 2^24
+
+## Rejected design: on-chain register of open procedures (freeze, D79)
+  month: freeze 2,146,359,428, publish 306,819,834, sum 2,453,179,262; freeze/day 97,561,792 over 22 days
+  saving of the status attestation: 87.5%
+  one freeze per transaction: 3,944 x 49,501 = 195,231,944 gas/day in 3,944 transactions (derived)
+  batches of 200: ceil(3,944/200) = 20 transactions/day
+  revocations published that month: 3300 (perDay field)
+
+## Money on mainnet (derived)
+  base fee p50 0.046428 gwei, tip p50 0.003518 gwei, sum 0.049946 gwei; blocks 1025
+  month, current mainnet rules (measured locally): 545,406,014 gas -> 0.02724 ETH -> 55.65 USD (at 2042.975) -> 1,427,855 VND; per day 0.001238 ETH
+  month, Sepolia rules = 22 x mean day: 2,386,089,424 gas -> 0.11918 ETH -> 243.48 USD (at 2042.975) -> 6,246,705 VND; per day 0.005417 ETH
+
+## Load
+  hardhat  full-200               c= 1 101.6 req/s p50 10 p95 12 p99 14 max 65 {"200":1991,"410":9}
+  hardhat  full-200               c= 4 208.2 req/s p50 19 p95 22 p99 26 max 55 {"200":1991,"410":9}
+  hardhat  full-200               c=16 205.0 req/s p50 78 p95 95 p99 107 max 171 {"200":1991,"410":9}
+  hardhat  full-200               c=50 202.1 req/s p50 245 p95 284 p99 312 max 380 {"200":1991,"410":9}
+  hardhat  etag-304               c= 1 340.0 req/s p50 3 p95 4 p99 5 max 9 {"304":1991,"410":9}
+  hardhat  etag-304               c= 4 696.9 req/s p50 5 p95 8 p99 10 max 34 {"304":1991,"410":9}
+  hardhat  etag-304               c=50 626.4 req/s p50 78 p95 99 p99 136 max 163 {"304":1991,"410":9}
+  hardhat  attestation            c= 1 60.3 req/s p50 16 p95 18 p99 20 max 69 {"200":1991,"410":9}
+  hardhat  attestation            c= 4 189.3 req/s p50 21 p95 26 p99 30 max 59 {"200":1991,"410":9}
+  hardhat  attestation            c=16 216.9 req/s p50 73 p95 86 p99 95 max 141 {"200":1991,"410":9}
+  hardhat  attestation            c=50 208.3 req/s p50 235 p95 275 p99 308 max 380 {"200":1991,"410":9}
+  sepolia  full-200               c= 1 91.7 req/s p50 10 p95 12 p99 14 max 1602 {"200":1997,"410":3}
+  sepolia  full-200               c= 4 215.6 req/s p50 18 p95 21 p99 27 max 54 {"200":1997,"410":3}
+  sepolia  full-200               c=16 208.0 req/s p50 77 p95 95 p99 106 max 135 {"200":1997,"410":3}
+  sepolia  full-200               c=50 200.6 req/s p50 248 p95 282 p99 309 max 364 {"200":1997,"410":3}
+  sepolia  etag-304               c= 1 330.9 req/s p50 3 p95 4 p99 5 max 13 {"304":1997,"410":3}
+  sepolia  etag-304               c= 4 659.0 req/s p50 6 p95 9 p99 11 max 35 {"304":1997,"410":3}
+  sepolia  etag-304               c=50 646.4 req/s p50 74 p95 90 p99 161 max 192 {"304":1997,"410":3}
+  sepolia  attestation            c= 1 140.3 req/s p50 7 p95 9 p99 9 max 37 {"200":1997,"410":3}
+  sepolia  attestation            c= 4 237.0 req/s p50 16 p95 21 p99 27 max 67 {"200":1997,"410":3}
+  sepolia  attestation            c=16 231.6 req/s p50 68 p95 89 p99 102 max 163 {"200":1997,"410":3}
+  sepolia  attestation            c=50 229.4 req/s p50 215 p95 252 p99 272 max 308 {"200":1997,"410":3}
+
+## Backend memory (RSS, KB samples -> MB = KB/1024)
+  local, whole file: 5009 samples over 12221 s; mean 1,924 MB; peak 4,297 MB at 2026-11-12T10:47:08.000Z; >2 GiB 19.8%; >3 GiB 12 samples
+  local, month only: 4801 samples over 11712 s; mean 1,944 MB; peak 4,297 MB at 2026-11-12T10:47:08.000Z; >2 GiB 20.5%; >3 GiB 12 samples
+  sepolia, whole file (month + load test): 1226 samples over 2991 s; mean 1,579 MB; peak 3,528 MB at 2026-11-12T14:31:45.000Z; >2 GiB 24.9%; >3 GiB 6 samples
+  sepolia, month only: 1067 samples over 2601 s; mean 1,560 MB; peak 3,528 MB at 2026-11-12T14:31:45.000Z; >2 GiB 28.1%; >3 GiB 6 samples
+  A1, 3 days, 38 branches: 691 samples over 1665 s; mean 998 MB; peak 2,043 MB at 2026-11-15T11:20:53.000Z; >2 GiB 0.0%; >3 GiB 0 samples
+
+## Confirm breakdown
+  "projectRootMs": 548,
+  "proofInOverlay": 5.2764,
+  "buildBundleFiles": 96.6769,
+  "pdfRender": 104.3417,
+  "zip": 2.358863
+  "meanMsPerPlot": {
+  "proofInOverlay": 5.752070499999998,
+  "buildBundleFiles": 99.71992750000007,
+  "pdfRender": 104.97869299999995,
+  "zip": 2.358863,
+  "total": 107.83086100000006
+  "zipBytes": 7598156,
+  "zipBytesPerPlot": 37991,
+  "zipMb": 108
+  bundle share 92.48%; proofInOverlay share 5.33%; zip 2.19%
+  3,944 x 107.831 ms = 425.3 s; archive 3,944 x 37,991 B = 149.8 MB
+
+## Tree work per working day (EC9) - SUM, not a measurement
+  A3 items {"issuances":950,"transfers":2994,"revocations":591,"deferredRevocations":359} = 4535 leaves; projectRoot 16826/14972/15352 ms (run 1 cold); leafUpdates 3015/1506/1448 ms
+  warm 15162.0 ms = 3.343 ms/leaf; a day changes 4894 leaves in either configuration (local 591+359 in two rounds, Sepolia 950 in one)
+  projection of one day 16.4 s; x2 (draft + confirm) 32.7 s; paths 3,944 x 5.752 ms = 22.7 s
+  brief's way (591 only): 2 x 15.0..16.8 + 22.7 = 52.6..56.3 s
+  whole day, warm: 55.4 s; first projection cold: 57.2 s; plus leafUpdates x2: 58.4 s (warm), 61.7 s (first cold)
+  no-issuance runs projectRoot 10251/10077/9744 ms; day without issuance: 2 x 10.0 + 2,994 x 5.752 ms = 37.3 s
+  projectRoot share of the draft: 78.8% 87.6% 88.7%
+
+## A1 / A3 / A4 ratios against the month run (days 1-3)
+  A1 38 branches day 1: draft 21.4 (x1.99), confirm 423.7 (13.9%), gas 24,804,620 (month 24,804,536; ratio 1.00)
+  A1 38 branches day 2: draft 26.1 (x1.28), confirm 537.9 (12.2%), gas 24,793,172 (month 24,793,148; ratio 1.00)
+  A1 38 branches day 3: draft 17.8 (x0.93), confirm 537.7 (12.1%), gas 24,804,584 (month 24,804,560; ratio 1.00)
+  A3 replay of day 1, one HQ archive day 1: draft 22.3 (x2.06), confirm 508.7 (36.7%), gas 24,804,536 (month 24,804,536; ratio 1.00)
+  A4 scattered 100k day 1: draft 12.4 (x1.15), confirm 363.0 (-2.5%), gas 24,804,608 (month 24,804,536; ratio 1.00)
+  A4 scattered 100k day 2: draft 11.3 (x0.56), confirm 463.0 (-3.4%), gas 24,793,184 (month 24,793,148; ratio 1.00)
+  A4 scattered 100k day 3: draft 11.5 (x0.60), confirm 461.4 (-3.8%), gas 24,804,596 (month 24,804,560; ratio 1.00)
+  A4 contiguous 100k day 1: draft 9.1 (x0.84), confirm 363.8 (-2.3%), gas 12,094,736 (month 24,804,536; ratio 2.05)
+  A4 contiguous 100k day 2: draft 8.4 (x0.41), confirm 456.3 (-4.8%), gas 5,756,348 (month 24,793,148; ratio 4.31)
+  A4 contiguous 100k day 3: draft 8.7 (x0.46), confirm 455.8 (-5.0%), gas 5,772,548 (month 24,804,560; ratio 4.30)
+  draft 4.5M / 100k scattered per day: 0.87 1.79 1.65
+
+## Projected root of draft #44 = root rebuilt by A2
+  11702296860727049138302983784517888337400862820554383193698987101668478869142 (equal)
+  tree-check.json keys: at,machine,kind,network,latestRoot,checked,sampled,extraIds,tally,failures
+  {"at":"2026-11-15T05:43:36.384Z","machine":{"platform":"win32","arch":"x64","cpus":16,"cpuModel":"AMD Ryzen 7 6800HS with Radeon Graphics         ","totalMemGb":15,"node":"v22.15.0"},"kind":"tree-check","network":"localhost","latestRoot":"11702296860727049138302983784517888337400862820554383193698987101668478869142","checked":3200,"sampled":2000,"extraIds":1200,"tally":{"ISSUED:http200":2991,"recordLeafMatches":1031,"verified":2991,"recordLeafNull":1960,"REVOKED:http410":209,"missingId:http404":1},"failures":[]}
+
+## Table A (layout of the paper): local gas = mainnet rules of 12/11, money derived at p50 base fee + tip
+  RootRegistry                                   local     716,879  sepolia   4,860,941  0.00003581 ETH  0.0731 USD
+  Groth16VerifierOwnership                       local     406,922  sepolia   2,737,714  0.00002032 ETH  0.0415 USD
+  Groth16VerifierMortgage                        local     425,924  sepolia   2,873,768  0.00002127 ETH  0.0435 USD
+  Groth16VerifierTransfer                        local     466,078  sepolia   3,161,338  0.00002328 ETH  0.0476 USD
+  LandRegistryVerifier                           local   1,014,838  sepolia   6,981,030  0.00005069 ETH  0.1036 USD
+  registerAuthority                              local      73,077  sepolia     243,017  0.00000365 ETH  0.0075 USD
+  grantRole                                      local      51,507  sepolia     133,527  0.00000257 ETH  0.0053 USD
+  five deployments + two role calls              local   3,155,225  sepolia  20,991,335  0.00015759 ETH  0.3220 USD
+  publishRoot, first                             local     115,651  sepolia     461,531  0.00000578 ETH  0.0118 USD
+  publishRoot, later                             local      64,339  sepolia     167,737  0.00000321 ETH  0.0066 USD
+  round of 591 revocations                       local  15,414,862  sepolia           -  0.00076992 ETH  1.5729 USD
+  round of 950 revocations                       local           0  sepolia 108,460,895  0.00000000 ETH  0.0000 USD
+  one working day (591 + 359)                    local  24,793,148  sepolia           -  0.00123833 ETH  2.5299 USD
+  verify ownership (view; gas if sent)           local     255,216  sepolia           -  0.00001275 ETH  0.0260 USD
+  verify mortgage (view; gas if sent)            local     262,041  sepolia           -  0.00001309 ETH  0.0267 USD
+  verify transfer (view; gas if sent)            local     267,065  sepolia           -  0.00001334 ETH  0.0273 USD
+  price sensitivity: one month at 0.4369 gwei (18/12) = 0.238 ETH, 8.7x the 12/11 figure

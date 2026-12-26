@@ -47,8 +47,8 @@ Phát hiện chính, xếp theo tầm quan trọng:
 
 ### 2.1 Giả định phải đọc trước mọi bảng số
 
-1. **4,5 triệu GCN = 4,5 triệu lá**, id rải đều (`propertyId = 3i + 1`). Đây là ước tính số giấy chứng nhận của TP.HCM từ báo chí, không phải số thửa.
-2. **Mỗi ngày làm việc:** 2.994 chuyển nhượng + 950 thu hồi (22 ngày: 65.868 + 20.890). Thu hồi được trải đều trong tháng, nên vài ngày có 949.
+1. **4,5 triệu bản ghi = 4,5 triệu lá**, mỗi thửa một giấy chứng nhận, id rải đều (`propertyId = 3i + 1`). TP.HCM có hơn 4,5 triệu thửa trong CSDL đất đai (SGGP 15/07/2026); tổng số giấy đã cấp không được công bố. Nguồn, ánh xạ sang tham số bench và các giả định: [`GIA-DINH-SO-LIEU.md`](GIA-DINH-SO-LIEU.md) (bản chốt 16/11).
+2. **Mỗi ngày làm việc:** 2.994 chuyển nhượng + 950 thu hồi (22 ngày: 65.868 + 20.890). Hai số tháng này là báo cáo 5 tháng đầu 2026 của Sở NN-MT chia 5: 329.343 hồ sơ đăng ký biến động và 104.452 giấy chứng nhận cấp mới (Znews 12/06/2026). Thu hồi được trải đều trong tháng, nên vài ngày có 949.
 3. **Mỗi giấy bị thu hồi được cấp lại ngày hôm sau** ở id kế bên (id + 1), kèm liên kết lineage (quy tắc "cấp lại = thu hồi + cấp mới với `propertyId` mới", D83/D90). Ngày 1 chưa có giấy cấp lại.
 4. **Không có giao dịch nào cho từng hồ sơ** (D82). Một ngày on-chain chỉ có các giao dịch publish của đợt vào sổ.
 5. **Proof chuyển nhượng không được sinh trong lúc replay**, giống các lần trước. Chi phí phía client đo riêng ở §3.
@@ -341,7 +341,7 @@ từng cơ chế, kèm bảng case tấn công đã chứng minh tự động: [
 | M4 | **Thời gian proof trong browser** (UC-5 ownership và clean-title, proof chuyển nhượng ở quầy, UC-6 verify off-chain và on-chain) | Cần bundle thật từ M1/M2 và trình duyệt | 5 lần mỗi loại trên Chrome và Firefox (hoặc Edge); tách lần đầu (bật "Disable cache", có tải zkey) khỏi các lần sau; báo trung vị | Thời gian hiện trên màn hình kết quả; thời gian tải zkey 6,2 / 6,2 / 12,3 MB |
 | M5 | **Kiểm tab Network** | Cần DevTools | Trên trang resident, lọc `ownerSecret`, chuỗi địa chỉ và giá trị `area` lấy từ `receipt.json` | Phải ra 0 kết quả; ở quầy chỉ có `POST /api/transfers/preview` và `POST /api/transfers` đi ra. Chụp màn hình |
 | M6 | **Các case tấn công cần trạng thái demo** | Dựa vào bundle, đợt vào sổ và hồ sơ đang mở của M1/M2 | Bảng ngay dưới | Lệnh, input, output hoặc ảnh cho từng case |
-| M7 | **Phía thesis** | Quyết định của bạn | Gửi link các bài báo cho ước tính TP.HCM (2,5 triệu thửa, 4,5 triệu GCN); chỉ giữ câu "tested end to end" trong abstract sau khi M1, M2 xong | — |
+| M7 | **Phía thesis** | Quyết định của bạn | Nguồn số liệu TP.HCM đã chốt 16/11 (`GIA-DINH-SO-LIEU.md`), không còn chờ link; chỉ giữ câu "tested end to end" trong abstract sau khi M1, M2 xong | — |
 
 Các case tấn công của M6:
 

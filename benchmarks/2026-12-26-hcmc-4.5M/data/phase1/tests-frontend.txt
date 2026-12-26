@@ -1,0 +1,13 @@
+$ vitest run
+
+ RUN  v5.0.0 D:/thesis/land-registry-zkp/web-app/frontend
+
+
+ Test Files  43 passed (43)
+      Tests  421 passed (421)
+   Start at  16:09:51
+   Duration  50.46s (tests 55%, import 37%, transform 7%, worker 1%)
+
+    Isolate  43 workers spawned · ~1.89s startup each (spawn + environment, per file)
+             at least ~3.52s faster with isolate: false — reuses workers across files instead of one per file
+

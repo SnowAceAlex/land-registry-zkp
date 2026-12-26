@@ -1,0 +1,36 @@
+series,network,revocations,gas,kind,source
+bitmap_new_word,sepolia,0,169411,derived from estimateGas (estimator margin removed),blockchain/bench/results/2026-10-06-d82-pipeline/revocation-gas-post-glamsterdam.json ladder[n=0]
+bitmap_existing_word,sepolia,0,169411,derived from estimateGas (estimator margin removed),blockchain/bench/results/2026-10-06-d82-pipeline/revocation-gas-post-glamsterdam.json ladder[n=0]
+struct,sepolia,0,169411,derived from estimateGas (estimator margin removed),blockchain/bench/results/2026-10-06-d82-pipeline/revocation-gas-post-glamsterdam.json ladder[n=0]
+bitmap_new_word,sepolia,950,108460895,mined transaction,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/round-gas.json day 1
+bitmap_new_word,sepolia,950,108449483,mined transaction,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/round-gas.json day 2
+bitmap_new_word,sepolia,950,108460883,mined transaction,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/round-gas.json day 3
+bitmap_new_word,sepolia,950,108460907,mined transaction,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/round-gas.json day 4
+bitmap_new_word,sepolia,950,108460883,mined transaction,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/round-gas.json day 5
+bitmap_new_word,sepolia,989,113197292,mined transaction (first publish of that contract: about 291k above the line),docs/revocation-bitmap-explained.vi.md:130-131 (text only; no raw file)
+bitmap_new_word,sepolia,1039,118606097,derived: end of the line at the measured ceiling,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase2/revocation-ceiling-sepolia.txt:3
+bitmap_existing_word,sepolia,989,16060652,mined transaction,docs/revocation-bitmap-explained.vi.md:130-131 (text only; no raw file)
+bitmap_existing_word,sepolia,1039,16864051,derived: end of the line; same execution part so same ceiling,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase2/revocation-ceiling-sepolia.txt:3
+struct,sepolia,1,613854,derived from estimateGas (estimator margin removed),blockchain/bench/results/2026-10-06-d82-pipeline/revocation-gas-post-glamsterdam.json ladder[n=1] = 619894
+struct,sepolia,2,1058274,derived from estimateGas (estimator margin removed),blockchain/bench/results/2026-10-06-d82-pipeline/revocation-gas-post-glamsterdam.json ladder[n=2] = 1067841
+struct,sepolia,5,2391499,derived from estimateGas (estimator margin removed),blockchain/bench/results/2026-10-06-d82-pipeline/revocation-gas-post-glamsterdam.json ladder[n=5] = 2411647
+struct,sepolia,10,4613555,derived from estimateGas (estimator margin removed),blockchain/bench/results/2026-10-06-d82-pipeline/revocation-gas-post-glamsterdam.json ladder[n=10] = 4651338
+struct,sepolia,25,11279681,derived from estimateGas (estimator margin removed),blockchain/bench/results/2026-10-06-d82-pipeline/revocation-gas-post-glamsterdam.json ladder[n=25] = 11370370
+struct,sepolia,50,22389941,derived from estimateGas (estimator margin removed),blockchain/bench/results/2026-10-06-d82-pipeline/revocation-gas-post-glamsterdam.json ladder[n=50] = 22568807
+struct,sepolia,66,29500529,derived from estimateGas (estimator margin removed),blockchain/bench/results/2026-10-06-d82-pipeline/revocation-gas-post-glamsterdam.json ladder[n=66] = 29735828
+struct,sepolia,75,33500230,derived from estimateGas (estimator margin removed),blockchain/bench/results/2026-10-06-d82-pipeline/revocation-gas-post-glamsterdam.json ladder[n=75] = 33767273
+struct,sepolia,100,44610581,derived from estimateGas (estimator margin removed),blockchain/bench/results/2026-10-06-d82-pipeline/revocation-gas-post-glamsterdam.json ladder[n=100] = 44965801
+struct,sepolia,125,55720949,derived from estimateGas (estimator margin removed),blockchain/bench/results/2026-10-06-d82-pipeline/revocation-gas-post-glamsterdam.json ladder[n=125] = 56164346
+struct,sepolia,316,140603699,derived: end of the line at the documented ceiling,docs/superpowers/specs/2026-10-26-revocation-bitmap-design.md:84 (text only; no raw file)
+limit_block,sepolia,0,200000000,block header,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/round-gas.json blockGasLimit
+limit_block,sepolia,1039,200000000,block header,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/round-gas.json blockGasLimit
+bitmap_new_word,local,358,9363703,mined transactions (median of 10),benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-hardhat/round-gas.json
+bitmap_new_word,local,359,9389674,mined transactions (median of 12),benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-hardhat/round-gas.json
+bitmap_new_word,local,591,15414862,mined transactions (median of 22),benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-hardhat/round-gas.json
+bitmap_new_word,local,0,64339,mined transaction,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase2/publish-random-roots.txt
+bitmap_existing_word,local,0,64339,mined transaction,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase2/publish-random-roots.txt
+struct,local,0,64339,mined transaction,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase2/publish-random-roots.txt
+bitmap_existing_word,local,591,5300599,derived: 8860 per revocation from estimateGas,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase1/tests-blockchain.txt:128
+struct,local,150,13945958,mined transaction (gas rules before 06/10),blockchain/bench/results/2026-10-06T10-56-29-279Z/month.json perDay[0]
+limit_tx_2e24,local,0,16777216,protocol constant (EIP-7825),benchmarks/2026-11-12-hcmc-4.5M-final/data/phase1/tests-blockchain.txt:126 (ceiling 641)
+limit_tx_2e24,local,641,16777216,protocol constant (EIP-7825),benchmarks/2026-11-12-hcmc-4.5M-final/data/phase1/tests-blockchain.txt:126 (ceiling 641)

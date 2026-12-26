@@ -1,0 +1,48 @@
+commit        32b61c4b275f5ed94aa3c14074528573ce323f36 (bench/thesis-evidence)
+collected     2026-12-09T22:47:18Z
+
+## toolchain
+node          v24.11.0
+pnpm          11.17.0
+circom        circom compiler 2.2.3
+
+## blockchain/
+snarkjs       0.7.6
+circomlib     2.0.5
+circomlibjs   0.1.7
+hardhat       2.28.6
+openzeppelin  5.6.1
+typescript    5.9.3
+hardhat.config.ts:28:    version: '0.8.36',
+hardhat.config.ts:31:      evmVersion: 'cancun',
+hardhat.config.ts:34:        runs: 200,
+
+## web-app/backend/
+@nestjs/core      10.4.22
+@nestjs/throttler 6.5.0
+@nestjs/swagger   8.1.1
+prisma (CLI)      7.0.0
+@prisma/client    7.0.0
+@prisma/adapter-pg 7.8.0
+ethers            6.17.0
+pdf-lib           1.17.1
+jest              29.7.0
+archiver          7.0.1
+qrcode            1.5.4
+postgres image    postgres:16-alpine
+
+## web-app/frontend/
+next          16.2.9
+react         19.2.4
+wagmi         2.19.5
+viem          2.53.1
+rainbowkit    2.2.11
+snarkjs       0.7.6
+vitest        5.0.0
+@peculiar/x509 2.1.0
+
+## machine
+cpu           AMD Ryzen 7 6800HS with Radeon Graphics         
+logical cpus  16
+memory        15987080 kB
+kernel        MINGW64_NT-10.0-26300 3.5.4-395fda67.x86_64

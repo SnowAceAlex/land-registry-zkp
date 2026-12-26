@@ -1,0 +1,10 @@
+$ pnpm run compile
+$ pnpm --filter blockchain run hardhat compile
+$ hardhat "compile"
+[33mSolidity 0.8.36 is not fully supported yet. You can still use Hardhat, but some features, like stack traces, might not work correctly.
+
+Learn more at https://v2.hardhat.org/hardhat-runner/docs/reference/solidity-support
+[39m
+Nothing to compile
+No need to generate any newer typings.
+exit=0 seconds=5

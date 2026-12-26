@@ -1,0 +1,13 @@
+proof for v5, block before v5 was published | ownership | block 12119375 | age -300s | chain: RootMismatch | off-chain: not comparable (past block)
+proof for v5, while v5 was current (no attestation) | ownership | block 12119400 | age 0s | chain: AttestationExpired | off-chain: not comparable (past block)
+proof for v5, block before v6 | ownership | block 12119419 | age 228s | chain: AttestationExpired | off-chain: not comparable (past block)
+proof for v5, block that published v6 | ownership | block 12119420 | age 240s | chain: RootMismatch | off-chain: not comparable (past block)
+proof for v5, judged today (old root AND old time) | ownership | block 12366335 | age 3149076s | chain: RootMismatch | off-chain: StaleTimestamp
+old path, fresh time | ownership | block 12366335 | age -8s | chain: RootMismatch | off-chain: RootMismatch
+attestation just signed | ownership | block 12366336 | age -2s | chain: InvalidAttestation | off-chain: valid
+complete proof | ownership | block 12366337 | age 10s | chain: valid | off-chain: valid
+complete proof | mortgage | block 12366337 | age 9s | chain: valid | off-chain: valid
+no attestation | ownership | block 12366337 | age 10s | chain: AttestationExpired | off-chain: InvalidAttestation
+attestation of another plot | ownership | block 12366337 | age 10s | chain: InvalidAttestation | off-chain: InvalidAttestation
+propertyId changed after proving | ownership | block 12366337 | age 10s | chain: InvalidProof | off-chain: InvalidProof
+complete proof, block 100 blocks earlier | ownership | block 12366237 | age -1238s | chain: StaleTimestamp | off-chain: not comparable (past block)

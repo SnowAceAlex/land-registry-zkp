@@ -252,7 +252,7 @@
         <tr><td class="todo-id">M4</td><td><strong>Thời gian proof trong browser</strong>: UC-5 ownership và clean-title, proof chuyển nhượng ở quầy, UC-6 verify off-chain và on-chain</td><td>Cần bundle thật từ M1/M2 và trình duyệt</td><td>5 lần mỗi loại, Chrome và Firefox (hoặc Edge); tách lần đầu ("Disable cache", có tải zkey) khỏi các lần sau; báo trung vị</td><td>Thời gian trên màn hình kết quả; thời gian tải zkey 6,2 / 6,2 / 12,3 MB</td></tr>
         <tr><td class="todo-id">M5</td><td><strong>Kiểm tab Network</strong></td><td>Cần DevTools</td><td>Trang resident: lọc <code>ownerSecret</code>, chuỗi địa chỉ, giá trị <code>area</code> lấy từ <code>receipt.json</code></td><td>Phải ra 0 kết quả; ở quầy chỉ có <code>POST /api/transfers/preview</code> và <code>POST /api/transfers</code>. Chụp màn hình</td></tr>
         <tr><td class="todo-id">M6</td><td><strong>Các case tấn công cần trạng thái demo</strong></td><td>Dựa vào bundle, đợt vào sổ và hồ sơ đang mở của M1/M2</td><td>Bảng ngay dưới</td><td>Lệnh, input, output hoặc ảnh cho từng case</td></tr>
-        <tr><td class="todo-id">M7</td><td><strong>Phía thesis</strong></td><td>Quyết định của bạn</td><td>Gửi link các bài báo cho ước tính TP.HCM (2,5 triệu thửa, 4,5 triệu GCN); chỉ giữ câu "tested end to end" trong abstract sau khi M1, M2 xong</td><td>—</td></tr>
+        <tr><td class="todo-id">M7</td><td><strong>Phía thesis</strong></td><td>Quyết định của bạn</td><td>Nguồn số liệu TP.HCM đã chốt 16/11 (<code>GIA-DINH-SO-LIEU.md</code>), không còn chờ link; chỉ giữ câu "tested end to end" trong abstract sau khi M1, M2 xong</td><td>—</td></tr>
       </tbody>
     </table>
   </div>
@@ -336,7 +336,7 @@
   <h2 id="gia-dinh">1. Giả Định Và Cách Đo</h2>
   <h3>1.1. Giả định phải đọc trước mọi bảng số</h3>
   <ol>
-    <li><strong>4,5 triệu GCN = 4,5 triệu lá</strong>, id rải đều (<code>propertyId = 3i + 1</code>). Đây là ước tính số giấy chứng nhận của TP.HCM từ báo chí, không phải số thửa.</li>
+    <li><strong>4,5 triệu bản ghi = 4,5 triệu lá</strong>, mỗi thửa một giấy, id rải đều (<code>propertyId = 3i + 1</code>). TP.HCM có hơn 4,5 triệu thửa trong CSDL đất đai (SGGP 15/07/2026); tổng số giấy đã cấp không được công bố. Workload mỗi tháng là báo cáo 5 tháng đầu 2026 của Sở NN-MT chia 5 (329.343 hồ sơ biến động, 104.452 giấy cấp mới; Znews 12/06/2026). Nguồn và giả định: <code>GIA-DINH-SO-LIEU.md</code>.</li>
     <li><strong>Mỗi ngày:</strong> 2.994 chuyển nhượng + 950 thu hồi (22 ngày: 65.868 + 20.890). Thu hồi được trải đều trong tháng, nên vài ngày có 949.</li>
     <li><strong>Mỗi giấy bị thu hồi được cấp lại ngày hôm sau</strong> ở id + 1, kèm liên kết lineage. Ngày 1 chưa có giấy cấp lại.</li>
     <li><strong>Không có giao dịch cho từng hồ sơ</strong> (D82): on-chain chỉ có các giao dịch publish của đợt vào sổ.</li>

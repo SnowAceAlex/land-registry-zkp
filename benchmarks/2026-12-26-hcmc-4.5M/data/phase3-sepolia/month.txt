@@ -1,0 +1,22 @@
+$ ts-node scripts/bench-replay-month.ts
+  imported 4750 replacement plots (REISSUE)
+  replaying 14,970 transfers + 4,750 revocations over 5 working day(s), signing via sign:root:sepolia
+$ hardhat run scripts/tools/signRoot.ts --network sepolia
+  [retry] eth_chainId: UND_ERR_CONNECT_TIMEOUT, attempt 2
+(node:32544) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+  day 1/5: 2994 transfer, 950 revoke, 0 issue in 1 round(s) (0 deferred) — queue 14812ms, draft 17902ms, confirm 335202ms, gas 108460895
+$ hardhat run scripts/tools/signRoot.ts --network sepolia
+  day 2/5: 2994 transfer, 950 revoke, 950 issue in 1 round(s) (0 deferred) — queue 14595ms, draft 16981ms, confirm 440372ms, gas 108449483
+$ hardhat run scripts/tools/signRoot.ts --network sepolia
+  day 3/5: 2994 transfer, 950 revoke, 950 issue in 1 round(s) (0 deferred) — queue 15758ms, draft 16724ms, confirm 451303ms, gas 108460883
+$ hardhat run scripts/tools/signRoot.ts --network sepolia
+  day 4/5: 2994 transfer, 950 revoke, 950 issue in 1 round(s) (0 deferred) — queue 16251ms, draft 16663ms, confirm 447610ms, gas 108460907
+$ hardhat run scripts/tools/signRoot.ts --network sepolia
+  day 5/5: 2994 transfer, 950 revoke, 950 issue in 1 round(s) (0 deferred) — queue 16783ms, draft 16802ms, confirm 437176ms, gas 108460883
+
+  publishes : 5
+  total gas : 542,293,051
+  confirm   : p50 440372ms, max 451303ms
+  peak RSS  : 326 MB
+  report    : C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T13-17-53-504Z

@@ -139,17 +139,17 @@ Tests that need real proofs skip themselves until `circuits:setup` has run.
 
 ## Sepolia deployment
 
-Chain id `11155111`, deployed 2026-10-26. The full record is [`blockchain/deployments/sepolia.json`](blockchain/deployments/sepolia.json).
+Chain id `11155111`, deployed 2026-12-20. The full record is [`blockchain/deployments/sepolia.json`](blockchain/deployments/sepolia.json).
 
 | Contract                   | Address                                                                                                                         |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| `RootRegistry`             | [`0x173637ec906aF093C92e86C0E11d95849Fa77eb5`](https://sepolia.etherscan.io/address/0x173637ec906aF093C92e86C0E11d95849Fa77eb5) |
-| `LandRegistryVerifier`     | [`0x661094990C4f1B8c14E8386BEAcC08953d01070d`](https://sepolia.etherscan.io/address/0x661094990C4f1B8c14E8386BEAcC08953d01070d) |
-| `Groth16VerifierOwnership` | [`0xA0FcdACC0F0c56Ba564DEB13C2979316D615ed7A`](https://sepolia.etherscan.io/address/0xA0FcdACC0F0c56Ba564DEB13C2979316D615ed7A) |
-| `Groth16VerifierMortgage`  | [`0xd48938358BbdbD1fD91b65Fdd5f4034b9bBc9261`](https://sepolia.etherscan.io/address/0xd48938358BbdbD1fD91b65Fdd5f4034b9bBc9261) |
-| `Groth16VerifierTransfer`  | [`0xef7502fd73cE4B2a81BDDeE927e849B9a824fc3a`](https://sepolia.etherscan.io/address/0xef7502fd73cE4B2a81BDDeE927e849B9a824fc3a) |
+| `RootRegistry`             | [`0x0129d59266Ee76d66a028725e2deC0D62e5Ab6bA`](https://sepolia.etherscan.io/address/0x0129d59266Ee76d66a028725e2deC0D62e5Ab6bA) |
+| `LandRegistryVerifier`     | [`0x65C3323Ee404D6F009d1B1B75E6D26f95F227dc1`](https://sepolia.etherscan.io/address/0x65C3323Ee404D6F009d1B1B75E6D26f95F227dc1) |
+| `Groth16VerifierOwnership` | [`0x2Bb75760021974716b91998C58b8e90A6a21881e`](https://sepolia.etherscan.io/address/0x2Bb75760021974716b91998C58b8e90A6a21881e) |
+| `Groth16VerifierMortgage`  | [`0x5A1f62b7aeDcc9a1f455Ed5490c20b071F70BaFE`](https://sepolia.etherscan.io/address/0x5A1f62b7aeDcc9a1f455Ed5490c20b071F70BaFE) |
+| `Groth16VerifierTransfer`  | [`0x7d522c25744a8135bbdF2a45bB4A29ad0F83F8C0`](https://sepolia.etherscan.io/address/0x7d522c25744a8135bbdF2a45bB4A29ad0F83F8C0) |
 
-State authority `0xc128Eb26F177BB6a3b4374A715be350887ED7726` (_So Tai nguyen va Moi truong TP.HCM_), status attester `0x55636981fA9f7b2c357025691C9a26B066dD25c8`.
+State authority `0xc128Eb26F177BB6a3b4374A715be350887ED7726` (_So Nong nghiep va Moi truong TP.HCM_), status attester `0x55636981fA9f7b2c357025691C9a26B066dD25c8`.
 
 ## Tech stack
 

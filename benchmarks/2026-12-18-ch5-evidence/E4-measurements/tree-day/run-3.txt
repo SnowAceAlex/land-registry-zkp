@@ -1,0 +1,45 @@
+{
+  "kind": "tree-day",
+  "at": "2026-12-19T02:10:29.649Z",
+  "issuedInTree": 4499050,
+  "items": {
+    "issuances": 950,
+    "transfers": 2994,
+    "revocations": 950,
+    "deferredRevocations": 0
+  },
+  "nodes": {
+    "touched": 60421,
+    "removed": 2378
+  },
+  "draftMs": 15203.3894,
+  "inDraft": {
+    "leafUpdates": 2614.5793,
+    "projectRoot": 11212.2388,
+    "prefetch": 7261.095
+  },
+  "confirmMs": 442552.9805,
+  "inConfirm": {
+    "leafUpdates": 1216.9095,
+    "projectRoot": 11750.1034,
+    "paths": 31521.13760000003,
+    "pathCount": 3944,
+    "buildStatements": 68.8891,
+    "archives": 387658.8871,
+    "transaction": 41312.9696
+  },
+  "nodeWriteMs": 3910.6993,
+  "treeMs": {
+    "withoutWrites": 54552.36890000003,
+    "withNodeWrites": 58463.06820000003,
+    "withWritesAndLeaves": 62294.55700000003
+  },
+  "rootVersion": 4,
+  "machine": {
+    "platform": "win32",
+    "cpu": "AMD Ryzen 7 6800HS with Radeon Graphics",
+    "threads": 16,
+    "ramGb": 15,
+    "node": "v24.11.0"
+  }
+}

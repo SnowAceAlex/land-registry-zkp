@@ -1,0 +1,3 @@
+# all property_events whose (rootVersion, txHash) is not a row of merkle_roots (merkle_roots itself = chain, see outsider-*.txt)
+land_registry_bench_final_sepolia: 23520 events, 23520 plots, unmatched: 0
+land_registry: 3064 events, 1546 plots, unmatched: 0

@@ -1,0 +1,15 @@
+_prisma_migrations|32 kB
+administrative_units|40 kB
+change_set_archives|644 MB
+change_sets|48 kB
+db|4488 MB
+issuance_requests|1712 kB
+land_offices|48 kB
+merkle_nodes|2118 MB
+merkle_roots|48 kB
+office_credentials|32 kB
+properties|1698 MB
+property_events|9400 kB
+property_lineage|792 kB
+revocations|1872 kB
+transfer_requests|6016 kB

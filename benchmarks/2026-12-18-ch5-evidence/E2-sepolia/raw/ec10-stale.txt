@@ -1,0 +1,34 @@
+# read 2026-12-19T01:15:09Z
+## latest block
+{
+ "function": "verifyOwnership",
+ "block": 12366383,
+ "blockTime": 1797642900,
+ "proofAgeSeconds": 622,
+ "attested": true,
+ "result": "StaleTimestamp",
+ "args": {
+  "claimed": "1797642278",
+  "blockTime": "1797642900"
+ }
+}
+## block 12366337, the same proof
+{
+ "function": "verifyOwnership",
+ "block": 12366337,
+ "blockTime": 1797642288,
+ "proofAgeSeconds": 10,
+ "attested": true,
+ "result": "valid"
+}
+## block 12366337 through the keyless public endpoint
+{
+ "function": "verifyOwnership",
+ "block": 12366337,
+ "blockTime": 1797642288,
+ "proofAgeSeconds": 10,
+ "attested": true,
+ "result": "valid"
+}
+## off-chain, POST /api/proof/verify
+{"valid":false,"reason":"StaleTimestamp","message":"Proof timestamp is stale: claimed 1797642278 (19/12/2026 08:04) is 637s in the past, tolerance is 600s. The proof may be a replay — reject it."}

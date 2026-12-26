@@ -1,0 +1,32 @@
+$ ts-node scripts/bench-confirm-breakdown.ts
+{
+  "kind": "confirm-breakdown",
+  "at": "2026-12-26T12:57:33.875Z",
+  "sample": 200,
+  "projectRootMs": 1197,
+  "medianMsPerPlot": {
+    "proofInOverlay": 5.3214,
+    "buildBundleFiles": 89.0221,
+    "pdfRender": 93.7419,
+    "zip": 1.902343
+  },
+  "meanMsPerPlot": {
+    "proofInOverlay": 6.057990500000003,
+    "buildBundleFiles": 90.82395450000001,
+    "pdfRender": 92.31736750000002,
+    "zip": 1.902343,
+    "total": 98.78428800000002
+  },
+  "zipBytes": 7165454,
+  "zipBytesPerPlot": 35827,
+  "projectedFor2994": {
+    "seconds": 296,
+    "zipMb": 102
+  },
+  "machine": {
+    "platform": "win32",
+    "cpus": 16,
+    "node": "v24.11.0"
+  }
+}
+  report: C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T12-57-33-876Z

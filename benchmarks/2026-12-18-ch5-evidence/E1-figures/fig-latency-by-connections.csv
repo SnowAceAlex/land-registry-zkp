@@ -1,0 +1,25 @@
+network,route,connections,requests_per_second,p50_ms,p95_ms,p99_ms,max_ms,source
+sepolia,path,1,91.7,10,12,14,1602,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/results/2026-11-12T14-32-43-320Z/proof-load-full-200.json
+sepolia,path,4,215.6,18,21,27,54,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/results/2026-11-12T14-33-11-457Z/proof-load-full-200.json
+sepolia,path,16,208,77,95,106,135,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/results/2026-11-12T14-33-40-009Z/proof-load-full-200.json
+sepolia,path,50,200.6,248,282,309,364,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/results/2026-11-12T14-34-08-843Z/proof-load-full-200.json
+sepolia,path_304,1,330.9,3,4,5,13,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/results/2026-11-12T14-34-52-849Z/proof-load-etag-304.json
+sepolia,path_304,4,659,6,9,11,35,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/results/2026-11-12T14-35-33-921Z/proof-load-etag-304.json
+sepolia,path_304,16,,,,,,not measured
+sepolia,path_304,50,646.4,74,90,161,192,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/results/2026-11-12T14-36-14-825Z/proof-load-etag-304.json
+sepolia,attestation,1,140.3,7,9,9,37,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/results/2026-11-12T14-36-48-417Z/proof-load-attestation.json
+sepolia,attestation,4,237,16,21,27,67,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/results/2026-11-12T14-37-15-990Z/proof-load-attestation.json
+sepolia,attestation,16,231.6,68,89,102,163,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/results/2026-11-12T14-37-43-816Z/proof-load-attestation.json
+sepolia,attestation,50,229.4,215,252,272,308,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-sepolia/results/2026-11-12T14-38-11-787Z/proof-load-attestation.json
+local,path,1,101.6,10,12,14,65,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-hardhat/results/2026-11-12T13-39-42-468Z/proof-load-full-200.json
+local,path,4,208.2,19,22,26,55,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-hardhat/results/2026-11-12T13-40-14-963Z/proof-load-full-200.json
+local,path,16,205,78,95,107,171,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-hardhat/results/2026-11-12T13-40-47-821Z/proof-load-full-200.json
+local,path,50,202.1,245,284,312,380,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-hardhat/results/2026-11-12T13-41-20-835Z/proof-load-full-200.json
+local,path_304,1,340,3,4,5,9,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-hardhat/results/2026-11-12T13-42-08-404Z/proof-load-etag-304.json
+local,path_304,4,696.9,5,8,10,34,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-hardhat/results/2026-11-12T13-42-52-855Z/proof-load-etag-304.json
+local,path_304,16,,,,,,not measured
+local,path_304,50,626.4,78,99,136,163,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-hardhat/results/2026-11-12T13-43-37-837Z/proof-load-etag-304.json
+local,attestation,1,60.3,16,18,20,69,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-hardhat/results/2026-11-12T13-44-34-321Z/proof-load-attestation.json
+local,attestation,4,189.3,21,26,30,59,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-hardhat/results/2026-11-12T13-45-07-791Z/proof-load-attestation.json
+local,attestation,16,216.9,73,86,95,141,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-hardhat/results/2026-11-12T13-45-40-033Z/proof-load-attestation.json
+local,attestation,50,208.3,235,275,308,380,benchmarks/2026-11-12-hcmc-4.5M-final/data/phase3-hardhat/results/2026-11-12T13-46-12-640Z/proof-load-attestation.json

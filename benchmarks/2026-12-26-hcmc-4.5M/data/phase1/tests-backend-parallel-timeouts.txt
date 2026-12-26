@@ -1,0 +1,331 @@
+$ jest
+PASS src/common/ttl-cache.spec.ts (31.086 s)
+PASS src/lineage/lineage-of.spec.ts (36.624 s)
+PASS src/operations/alerts.spec.ts (39.775 s)
+PASS src/operations/queue.service.spec.ts (43.848 s)
+PASS src/government/revocation.service.spec.ts (45.099 s)
+PASS src/government/round-archive.service.spec.ts (49.057 s)
+PASS src/land-law/land-use-code.map.spec.ts (49.859 s)
+PASS src/issuance/metadata-integrity.spec.ts (18.094 s)
+[Nest] 3352  - 26/12/2026, 16:10:45    WARN [AdministrativeUnitsService] administrative_units is empty — ward existence cannot be verified. Seed it with: pnpm --filter backend run seed:admin-units <file>
+PASS src/import/import.service.spec.ts (51.974 s)
+[Nest] 3352  - 26/12/2026, 16:10:46    WARN [AdministrativeUnitsService] administrative_units is empty — ward existence cannot be verified. Seed it with: pnpm --filter backend run seed:admin-units <file>
+PASS src/history/property-event.service.spec.ts (8.167 s)
+PASS src/proof/attestation.service.spec.ts (74.229 s)
+PASS src/offices/land-office-catalog.spec.ts (34.841 s)
+[Nest] 30044  - 26/12/2026, 16:11:16     LOG [ChainService] connected read-only to sepolia (http://127.0.0.1:1); RootRegistry=0x173637ec906aF093C92e86C0E11d95849Fa77eb5
+[Nest] 30044  - 26/12/2026, 16:11:17     LOG [ChainService] connected read-only to sepolia (http://127.0.0.1:1); RootRegistry=0x173637ec906aF093C92e86C0E11d95849Fa77eb5
+PASS src/chain/chain.service.spec.ts (38.729 s)
+PASS src/issuance/receipt.builder.spec.ts (35.885 s)
+[Nest] 29740  - 26/12/2026, 16:11:21     LOG [ChangeSetService] change set draft #4: 0 issuance(s), 0 transfer(s), 2 revocation(s), projected root 777
+[Nest] 11040  - 26/12/2026, 16:11:23    WARN [ProofService] proof for property 1 was built against root 10455948824479350757284135504977801746227343694364582373657937449424384623864, but the chain holds 999 (version 3) — the database has unpublished changes
+[Nest] 11040  - 26/12/2026, 16:11:24    WARN [ProofService] proof for property 1 was built against root 10455948824479350757284135504977801746227343694364582373657937449424384623864, but the chain holds 999 (version 3) — the database has unpublished changes
+PASS src/lineage/lineage.service.spec.ts (36.546 s)
+FAIL src/proof/proof.service.spec.ts (89.977 s)
+  ● ProofService.getMerkleProof — read from the node table (D72) › serves the proof for an issued plot
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      145 |
+      146 | describe('ProofService.getMerkleProof — read from the node table (D72)', () => {
+    > 147 |   it('serves the proof for an issued plot', async () => {
+          |   ^
+      148 |     const { root, rows } = await makeRegistry();
+      149 |     const { service, proofFor } = await makeService(rows[0], root, rows);
+      150 |
+
+      at src/proof/proof.service.spec.ts:147:3
+      at Object.<anonymous> (src/proof/proof.service.spec.ts:146:1)
+
+PASS src/operations/operations.service.spec.ts (92.73 s)
+PASS src/issuance/issuance-request.service.spec.ts (55.69 s)
+PASS src/common/pagination.spec.ts (18.474 s)
+[Nest] 9684  - 26/12/2026, 16:11:30   ERROR [IssuerService] issuer certificate does not chain to the pinned root CA: the issuer certificate was not issued by the pinned root. Issued bundles will FAIL the verifier's certificate check — re-run `FORCE=1 pnpm --filter backend run cert:generate`.
+[Nest] 9684  - 26/12/2026, 16:11:30     LOG [IssuerService] issuer certificate loaded — O="So Tai nguyen va Moi truong TP.HCM"
+[Nest] 9684  - 26/12/2026, 16:11:30     LOG [IssuerService] identity anchor verified on-chain for 0xc128Eb26F177BB6a3b4374A715be350887ED7726
+PASS src/issuance/issuer.service.spec.ts (45.281 s)
+PASS src/government/round-archive.builder.spec.ts (95.054 s)
+[Nest] 26108  - 26/12/2026, 16:11:36     LOG [TransfersService] transfer #1 approved for property 1001 — queued for the next change set
+[Nest] 26108  - 26/12/2026, 16:11:36     LOG [TransfersService] transfer #1 approved for property 1001 — queued for the next change set
+FAIL src/transfers/transfers.service.spec.ts (101.934 s)
+  ● TransfersService.preview — both Merkle paths (D28, over the node store) › issues the buyer secret and projects the root a rebuild with that owner would produce
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      87 |   }
+      88 |
+    > 89 |   it('issues the buyer secret and projects the root a rebuild with that owner would produce', async () => {
+         |   ^
+      90 |     const registry = ['1', '2', '10'].map((propertyId) => makeProperty({ propertyId }));
+      91 |     const { service, tree } = await harness(registry, registry[0]);
+      92 |
+
+      at src/transfers/transfers.service.spec.ts:89:3
+      at Object.<anonymous> (src/transfers/transfers.service.spec.ts:51:1)
+
+PASS src/issuance/pdf.service.spec.ts (44.941 s)
+[Nest] 29740  - 26/12/2026, 16:11:38     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 29740  - 26/12/2026, 16:11:38     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 29740  - 26/12/2026, 16:11:38     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 29740  - 26/12/2026, 16:11:38     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 29740  - 26/12/2026, 16:11:38     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 29740  - 26/12/2026, 16:11:38     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 29740  - 26/12/2026, 16:11:38     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 29740  - 15/10/2026, 10:00:00     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 29740  - 26/12/2026, 16:11:38     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 29740  - 26/12/2026, 16:11:38    WARN [ChangeSetService] purging expired archives failed: db hiccup
+[Nest] 29740  - 26/12/2026, 16:11:38     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 29740  - 26/12/2026, 16:11:38     LOG [ChangeSetService] change set #4 confirmed at root version 5: 0 issuance(s), 0 transfer(s), 1 revocation(s)
+[Nest] 29740  - 26/12/2026, 16:11:38     LOG [ChangeSetService] change set draft #4: 0 issuance(s), 1 transfer(s), 2 revocation(s), projected root 777
+PASS src/common/actor-resolver.spec.ts (17.007 s)
+[Nest] 29740  - 26/12/2026, 16:11:38     LOG [ChangeSetService] change set draft #4: 0 issuance(s), 1 transfer(s), 591 revocation(s), projected root 777
+[Nest] 29740  - 26/12/2026, 16:11:38     LOG [ChangeSetService] change set draft #4: 0 issuance(s), 1 transfer(s), 2 revocation(s), projected root 777
+[Nest] 29740  - 26/12/2026, 16:11:38     LOG [ChangeSetService] change set draft #4: 0 issuance(s), 1 transfer(s), 2 revocation(s), projected root 777
+[Nest] 29740  - 26/12/2026, 16:11:39     LOG [ChangeSetService] change set draft #30: 1 issuance(s), 0 transfer(s), 0 revocation(s), projected root 555
+[Nest] 29740  - 26/12/2026, 16:11:39     LOG [ChangeSetService] change set draft #30: 1 issuance(s), 1 transfer(s), 1 revocation(s), projected root 555
+[Nest] 29740  - 26/12/2026, 16:11:39     LOG [ChangeSetService] change set draft #30: 1 issuance(s), 1 transfer(s), 1 revocation(s), projected root 555
+[Nest] 29740  - 26/12/2026, 16:11:39     LOG [ChangeSetService] change set draft #30: 1 issuance(s), 0 transfer(s), 0 revocation(s), projected root 555
+[Nest] 29740  - 26/12/2026, 16:11:39     LOG [ChangeSetService] change set #30 confirmed at root version 12: 1 issuance(s), 0 transfer(s), 0 revocation(s)
+[Nest] 29740  - 26/12/2026, 16:11:39     LOG [ChangeSetService] change set #30 confirmed at root version 12: 1 issuance(s), 0 transfer(s), 0 revocation(s)
+[Nest] 29740  - 26/12/2026, 16:11:39     LOG [ChangeSetService] change set #30 confirmed at root version 12: 1 issuance(s), 0 transfer(s), 0 revocation(s)
+[Nest] 29740  - 26/12/2026, 16:11:39     LOG [ChangeSetService] change set #30 confirmed at root version 12: 1 issuance(s), 0 transfer(s), 0 revocation(s)
+[Nest] 29740  - 26/12/2026, 16:11:39     LOG [ChangeSetService] change set #30 confirmed at root version 12: 1 issuance(s), 1 transfer(s), 0 revocation(s)
+[Nest] 29740  - 26/12/2026, 16:11:39     LOG [ChangeSetService] change set #30 confirmed at root version 12: 1 issuance(s), 0 transfer(s), 0 revocation(s)
+FAIL src/government/changeset.service.spec.ts (105.403 s)
+  ● ChangeSetService (D44) › confirm writes only the plots this round touched — nobody else needs a write
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      518 |   }
+      519 |
+    > 520 |   it('confirm writes only the plots this round touched — nobody else needs a write', async () => {
+          |   ^
+      521 |     const { service, propertyUpdate, applyStatements } = buildConfirmScenario();
+      522 |
+      523 |     await service.confirm(9, undefined, CENTRAL_ACTOR);
+
+      at src/government/changeset.service.spec.ts:520:3
+      at Object.<anonymous> (src/government/changeset.service.spec.ts:83:1)
+
+[Nest] 29740  - 26/12/2026, 16:11:40     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+PASS src/records/record.mapper.spec.ts (16.337 s)
+PASS src/public-config/public-config.service.spec.ts (24.393 s)
+PASS src/government/revocation.serializer.spec.ts (14.979 s)
+PASS src/land-law/administrative-units.service.spec.ts (17.815 s)
+[Nest] 27872  - 26/12/2026, 16:11:46    WARN [AdministrativeUnitsService] administrative_units is empty — ward existence cannot be verified. Seed it with: pnpm --filter backend run seed:admin-units <file>
+FAIL src/tree/tree.service.spec.ts (65.65 s)
+  ● leaf ordering (D41 supersedes D24) › produces the same root every time for the same records
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      36 |   });
+      37 |
+    > 38 |   it('produces the same root every time for the same records', async () => {
+         |   ^
+      39 |     const rows = sortByPropertyId([
+      40 |       makeProperty({ propertyId: '10' }),
+      41 |       makeProperty({ propertyId: '2' }),
+
+      at src/tree/tree.service.spec.ts:38:3
+      at Object.<anonymous> (src/tree/tree.service.spec.ts:12:1)
+
+FAIL src/tree/node-store.service.spec.ts (111.841 s)
+  ● NodeStoreService.proofFor — divergence guard › refuses to serve a proof when the row and the tree disagree about the leaf
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      129 |
+      130 | describe('NodeStoreService.proofFor — divergence guard', () => {
+    > 131 |   it('refuses to serve a proof when the row and the tree disagree about the leaf', async () => {
+          |   ^
+      132 |     const property = makeProperty({ propertyId: '5' });
+      133 |     const realLeaf = await hashRecord(toLURRecord(property));
+      134 |
+
+      at src/tree/node-store.service.spec.ts:131:3
+      at Object.<anonymous> (src/tree/node-store.service.spec.ts:130:1)
+
+  ● NodeStoreService.proofFor — divergence guard › serves the proof when the stored leaf matches the record
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      144 |   });
+      145 |
+    > 146 |   it('serves the proof when the stored leaf matches the record', async () => {
+          |   ^
+      147 |     const property = makeProperty({ propertyId: '5' });
+      148 |     const realLeaf = await hashRecord(toLURRecord(property));
+      149 |
+
+      at src/tree/node-store.service.spec.ts:146:3
+      at Object.<anonymous> (src/tree/node-store.service.spec.ts:130:1)
+
+  ● NodeStoreService.proofFor — divergence guard › serves the proof when the slot is empty — an unwritten tree is not a divergence
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      156 |   });
+      157 |
+    > 158 |   it('serves the proof when the slot is empty — an unwritten tree is not a divergence', async () => {
+          |   ^
+      159 |     // Nothing stored yet (a fresh bootstrap, or a plot issued in a round whose
+      160 |     // nodes are still in the overlay). `proofFor` must not read that as a
+      161 |     // conflict; there is simply no stored leaf to conflict with.
+
+      at src/tree/node-store.service.spec.ts:158:3
+      at Object.<anonymous> (src/tree/node-store.service.spec.ts:130:1)
+
+PASS src/operations/queue-item.spec.ts (17.455 s)
+PASS src/common/draft-lock.service.spec.ts (8.642 s)
+PASS src/transfers/transfer-request.serializer.spec.ts (22.497 s)
+PASS src/issuance/archive.service.spec.ts (28.717 s)
+PASS src/common/office-scope.spec.ts (15.627 s)
+PASS src/common/api-key.guard.spec.ts (16.213 s)
+PASS src/issuance/issuance-request.serializer.spec.ts (10.116 s)
+PASS src/proof/proof-etag.spec.ts (5.987 s)
+PASS src/common/central-only.guard.spec.ts (9.356 s)
+PASS src/history/history.controller.spec.ts (15.984 s)
+PASS src/issuance/issuance.service.spec.ts (26.56 s)
+PASS src/history/property-event.serializer.spec.ts (9.986 s)
+PASS src/offices/office-key.spec.ts (7.7 s)
+PASS src/government/government.service.spec.ts (49.63 s)
+PASS src/government/open-draft.service.spec.ts (37.111 s)
+PASS src/operations/operations.controller.spec.ts (72.322 s)
+PASS src/government/government.controller.spec.ts (83.974 s)
+PASS src/public-config/public-config.module.spec.ts (104.138 s)
+A worker process has failed to exit gracefully and has been force exited. This is likely caused by tests leaking due to improper teardown. Try running with --detectOpenHandles to find leaks. Active timers can also cause this, ensure that .unref() was called on them.
+
+Summary of all failing tests
+FAIL src/proof/proof.service.spec.ts (89.977 s)
+  ● ProofService.getMerkleProof — read from the node table (D72) › serves the proof for an issued plot
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      145 |
+      146 | describe('ProofService.getMerkleProof — read from the node table (D72)', () => {
+    > 147 |   it('serves the proof for an issued plot', async () => {
+          |   ^
+      148 |     const { root, rows } = await makeRegistry();
+      149 |     const { service, proofFor } = await makeService(rows[0], root, rows);
+      150 |
+
+      at src/proof/proof.service.spec.ts:147:3
+      at Object.<anonymous> (src/proof/proof.service.spec.ts:146:1)
+
+FAIL src/transfers/transfers.service.spec.ts (101.934 s)
+  ● TransfersService.preview — both Merkle paths (D28, over the node store) › issues the buyer secret and projects the root a rebuild with that owner would produce
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      87 |   }
+      88 |
+    > 89 |   it('issues the buyer secret and projects the root a rebuild with that owner would produce', async () => {
+         |   ^
+      90 |     const registry = ['1', '2', '10'].map((propertyId) => makeProperty({ propertyId }));
+      91 |     const { service, tree } = await harness(registry, registry[0]);
+      92 |
+
+      at src/transfers/transfers.service.spec.ts:89:3
+      at Object.<anonymous> (src/transfers/transfers.service.spec.ts:51:1)
+
+FAIL src/government/changeset.service.spec.ts (105.403 s)
+  ● ChangeSetService (D44) › confirm writes only the plots this round touched — nobody else needs a write
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      518 |   }
+      519 |
+    > 520 |   it('confirm writes only the plots this round touched — nobody else needs a write', async () => {
+          |   ^
+      521 |     const { service, propertyUpdate, applyStatements } = buildConfirmScenario();
+      522 |
+      523 |     await service.confirm(9, undefined, CENTRAL_ACTOR);
+
+      at src/government/changeset.service.spec.ts:520:3
+      at Object.<anonymous> (src/government/changeset.service.spec.ts:83:1)
+
+FAIL src/tree/tree.service.spec.ts (65.65 s)
+  ● leaf ordering (D41 supersedes D24) › produces the same root every time for the same records
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      36 |   });
+      37 |
+    > 38 |   it('produces the same root every time for the same records', async () => {
+         |   ^
+      39 |     const rows = sortByPropertyId([
+      40 |       makeProperty({ propertyId: '10' }),
+      41 |       makeProperty({ propertyId: '2' }),
+
+      at src/tree/tree.service.spec.ts:38:3
+      at Object.<anonymous> (src/tree/tree.service.spec.ts:12:1)
+
+FAIL src/tree/node-store.service.spec.ts (111.841 s)
+  ● NodeStoreService.proofFor — divergence guard › refuses to serve a proof when the row and the tree disagree about the leaf
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      129 |
+      130 | describe('NodeStoreService.proofFor — divergence guard', () => {
+    > 131 |   it('refuses to serve a proof when the row and the tree disagree about the leaf', async () => {
+          |   ^
+      132 |     const property = makeProperty({ propertyId: '5' });
+      133 |     const realLeaf = await hashRecord(toLURRecord(property));
+      134 |
+
+      at src/tree/node-store.service.spec.ts:131:3
+      at Object.<anonymous> (src/tree/node-store.service.spec.ts:130:1)
+
+  ● NodeStoreService.proofFor — divergence guard › serves the proof when the stored leaf matches the record
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      144 |   });
+      145 |
+    > 146 |   it('serves the proof when the stored leaf matches the record', async () => {
+          |   ^
+      147 |     const property = makeProperty({ propertyId: '5' });
+      148 |     const realLeaf = await hashRecord(toLURRecord(property));
+      149 |
+
+      at src/tree/node-store.service.spec.ts:146:3
+      at Object.<anonymous> (src/tree/node-store.service.spec.ts:130:1)
+
+  ● NodeStoreService.proofFor — divergence guard › serves the proof when the slot is empty — an unwritten tree is not a divergence
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      156 |   });
+      157 |
+    > 158 |   it('serves the proof when the slot is empty — an unwritten tree is not a divergence', async () => {
+          |   ^
+      159 |     // Nothing stored yet (a fresh bootstrap, or a plot issued in a round whose
+      160 |     // nodes are still in the overlay). `proofFor` must not read that as a
+      161 |     // conflict; there is simply no stored leaf to conflict with.
+
+      at src/tree/node-store.service.spec.ts:158:3
+      at Object.<anonymous> (src/tree/node-store.service.spec.ts:130:1)
+
+
+Test Suites: 5 failed, 44 passed, 49 total
+Tests:       7 failed, 506 passed, 513 total
+Snapshots:   0 total
+Time:        219.139 s
+Ran all test suites.
+C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\web-app\backend:
+[ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL] @land-registry/backend@0.1.0 test: `jest`
+Exit status 1

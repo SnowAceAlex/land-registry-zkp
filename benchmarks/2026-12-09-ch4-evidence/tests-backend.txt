@@ -1,0 +1,98 @@
+$ pnpm run test:backend
+$ pnpm --filter backend run test
+$ jest
+PASS src/common/ttl-cache.spec.ts (20.008 s)
+PASS src/operations/alerts.spec.ts (21.879 s)
+PASS src/lineage/lineage-of.spec.ts (25.905 s)
+PASS src/government/revocation.service.spec.ts (26.175 s)
+PASS src/operations/queue.service.spec.ts (26.439 s)
+PASS src/offices/land-office-catalog.spec.ts
+PASS src/government/round-archive.service.spec.ts (28.513 s)
+PASS src/history/property-event.service.spec.ts
+PASS src/lineage/lineage.service.spec.ts
+PASS src/issuance/receipt.builder.spec.ts (5.594 s)
+PASS src/common/pagination.spec.ts
+PASS src/land-law/land-use-code.map.spec.ts (33.413 s)
+PASS src/issuance/metadata-integrity.spec.ts (14.201 s)
+[33m[Nest] 9460  - [39m09/12/2026, 21:00:12 [33m   WARN[39m [38;5;3m[AdministrativeUnitsService] [39m[33madministrative_units is empty — ward existence cannot be verified. Seed it with: pnpm --filter backend run seed:admin-units <file>[39m
+PASS src/import/import.service.spec.ts (34.554 s)
+[33m[Nest] 9460  - [39m09/12/2026, 21:00:12 [33m   WARN[39m [38;5;3m[AdministrativeUnitsService] [39m[33madministrative_units is empty — ward existence cannot be verified. Seed it with: pnpm --filter backend run seed:admin-units <file>[39m
+PASS src/tree/tree.service.spec.ts (8.712 s)
+PASS src/proof/attestation.service.spec.ts (35.016 s)
+[31m[Nest] 30516  - [39m09/12/2026, 21:00:13 [31m  ERROR[39m [38;5;3m[IssuerService] [39m[31missuer certificate does not chain to the pinned root CA: the issuer certificate was not issued by the pinned root. Issued bundles will FAIL the verifier's certificate check — re-run `FORCE=1 pnpm --filter backend run cert:generate`.[39m
+[32m[Nest] 30516  - [39m09/12/2026, 21:00:13 [32m    LOG[39m [38;5;3m[IssuerService] [39m[32missuer certificate loaded — O="So Tai nguyen va Moi truong TP.HCM"[39m
+[32m[Nest] 30516  - [39m09/12/2026, 21:00:13 [32m    LOG[39m [38;5;3m[IssuerService] [39m[32midentity anchor verified on-chain for 0xc128Eb26F177BB6a3b4374A715be350887ED7726[39m
+PASS src/issuance/issuer.service.spec.ts (7.498 s)
+PASS src/tree/node-store.service.spec.ts (36.656 s)
+PASS src/common/actor-resolver.spec.ts
+[33m[Nest] 30016  - [39m09/12/2026, 21:00:15 [33m   WARN[39m [38;5;3m[ProofService] [39m[33mproof for property 1 was built against root 10455948824479350757284135504977801746227343694364582373657937449424384623864, but the chain holds 999 (version 3) — the database has unpublished changes[39m
+[33m[Nest] 30016  - [39m09/12/2026, 21:00:15 [33m   WARN[39m [38;5;3m[ProofService] [39m[33mproof for property 1 was built against root 10455948824479350757284135504977801746227343694364582373657937449424384623864, but the chain holds 999 (version 3) — the database has unpublished changes[39m
+PASS src/government/round-archive.builder.spec.ts (37.807 s)
+PASS src/proof/proof.service.spec.ts (37.963 s)
+PASS src/issuance/issuance-request.service.spec.ts (17.779 s)
+PASS src/transfers/transfer-request.serializer.spec.ts
+PASS src/government/revocation.serializer.spec.ts
+PASS src/records/record.mapper.spec.ts (5.554 s)
+PASS src/operations/queue-item.spec.ts
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:19 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set draft #4: 0 issuance(s), 0 transfer(s), 2 revocation(s), projected root 777[39m
+PASS src/land-law/administrative-units.service.spec.ts
+[33m[Nest] 9460  - [39m09/12/2026, 21:00:19 [33m   WARN[39m [38;5;3m[AdministrativeUnitsService] [39m[33madministrative_units is empty — ward existence cannot be verified. Seed it with: pnpm --filter backend run seed:admin-units <file>[39m
+PASS src/government/government.service.spec.ts (8.24 s)
+PASS src/public-config/public-config.service.spec.ts (7.924 s)
+PASS src/operations/operations.service.spec.ts (41.983 s)
+PASS src/common/draft-lock.service.spec.ts
+PASS src/common/office-scope.spec.ts
+PASS src/common/api-key.guard.spec.ts
+PASS src/issuance/issuance-request.serializer.spec.ts
+PASS src/chain/chain.service.spec.ts (8.201 s)
+PASS src/transfers/transfers.service.spec.ts (42.642 s)
+[32m[Nest] 22460  - [39m09/12/2026, 21:00:20 [32m    LOG[39m [38;5;3m[TransfersService] [39m[32mtransfer #1 approved for property 1001 — queued for the next change set[39m
+[32m[Nest] 22460  - [39m09/12/2026, 21:00:20 [32m    LOG[39m [38;5;3m[TransfersService] [39m[32mtransfer #1 approved for property 1001 — queued for the next change set[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:20 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:20 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:20 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:20 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:20 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:20 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:20 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:20 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)[39m
+[32m[Nest] 21664  - [39m15/10/2026, 10:00:00 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:20 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)[39m
+[33m[Nest] 21664  - [39m09/12/2026, 21:00:20 [33m   WARN[39m [38;5;3m[ChangeSetService] [39m[33mpurging expired archives failed: db hiccup[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:20 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:20 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #4 confirmed at root version 5: 0 issuance(s), 0 transfer(s), 1 revocation(s)[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:20 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set draft #4: 0 issuance(s), 1 transfer(s), 2 revocation(s), projected root 777[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:20 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set draft #4: 0 issuance(s), 1 transfer(s), 591 revocation(s), projected root 777[39m
+PASS src/issuance/archive.service.spec.ts (7.971 s)
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:21 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set draft #4: 0 issuance(s), 1 transfer(s), 2 revocation(s), projected root 777[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:21 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set draft #4: 0 issuance(s), 1 transfer(s), 2 revocation(s), projected root 777[39m
+PASS src/history/property-event.serializer.spec.ts
+PASS src/proof/proof-etag.spec.ts
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:21 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set draft #30: 1 issuance(s), 0 transfer(s), 0 revocation(s), projected root 555[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:21 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set draft #30: 1 issuance(s), 1 transfer(s), 1 revocation(s), projected root 555[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:21 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set draft #30: 1 issuance(s), 1 transfer(s), 1 revocation(s), projected root 555[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:21 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set draft #30: 1 issuance(s), 0 transfer(s), 0 revocation(s), projected root 555[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:21 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #30 confirmed at root version 12: 1 issuance(s), 0 transfer(s), 0 revocation(s)[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:21 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #30 confirmed at root version 12: 1 issuance(s), 0 transfer(s), 0 revocation(s)[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:21 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #30 confirmed at root version 12: 1 issuance(s), 0 transfer(s), 0 revocation(s)[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:21 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #30 confirmed at root version 12: 1 issuance(s), 0 transfer(s), 0 revocation(s)[39m
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:21 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #30 confirmed at root version 12: 1 issuance(s), 1 transfer(s), 0 revocation(s)[39m
+PASS src/government/changeset.service.spec.ts (43.447 s)
+PASS src/common/central-only.guard.spec.ts
+[32m[Nest] 21664  - [39m09/12/2026, 21:00:21 [32m    LOG[39m [38;5;3m[ChangeSetService] [39m[32mchange set #30 confirmed at root version 12: 1 issuance(s), 0 transfer(s), 0 revocation(s)[39m
+PASS src/offices/office-key.spec.ts
+PASS src/issuance/issuance.service.spec.ts (5.447 s)
+PASS src/history/history.controller.spec.ts
+PASS src/government/open-draft.service.spec.ts
+PASS src/government/government.controller.spec.ts (6.89 s)
+PASS src/operations/operations.controller.spec.ts
+PASS src/issuance/pdf.service.spec.ts (16.949 s)
+PASS src/public-config/public-config.module.spec.ts (7.091 s)
+A worker process has failed to exit gracefully and has been force exited. This is likely caused by tests leaking due to improper teardown. Try running with --detectOpenHandles to find leaks. Active timers can also cause this, ensure that .unref() was called on them.
+
+Test Suites: 49 passed, 49 total
+Tests:       511 passed, 511 total
+Snapshots:   0 total
+Time:        51.318 s
+Ran all test suites.
+exit=0 seconds=56

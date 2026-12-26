@@ -1,0 +1,19 @@
+{
+  "kind": "tree-check",
+  "at": "2026-12-18T16:53:49.295Z",
+  "network": "sepolia-bench",
+  "latestRoot": "17591778503492655023037305380231242169521920653604128098119678316960244675602",
+  "checked": 3200,
+  "sampled": 2000,
+  "extraIds": 1200,
+  "tally": {
+    "ISSUED:http200": 2997,
+    "recordLeafMatches": 1006,
+    "verified": 2997,
+    "recordLeafNull": 1991,
+    "REVOKED:http410": 203,
+    "missingId:http404": 1
+  },
+  "failures": []
+}
+  report: D:\thesis\land-registry-zkp\blockchain\bench\results\2026-12-18T16-53-49-297Z\tree-check.json

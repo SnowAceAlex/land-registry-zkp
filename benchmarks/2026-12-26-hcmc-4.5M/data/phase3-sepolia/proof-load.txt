@@ -1,0 +1,80 @@
+$ ts-node scripts/bench/proofLoad.ts
+  2000 distinct plot(s) sampled; 2000 request(s) at concurrency 1
+
+  req/s     : 80
+  latency   : p50 9 / p95 12 / p99 13 ms (max 6214)
+  statuses  : {"200":1997,"410":3}
+  report    : C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T13-58-47-553Z\proof-load-full-200.json
+$ ts-node scripts/bench/proofLoad.ts
+  2000 distinct plot(s) sampled; 2000 request(s) at concurrency 4
+
+  req/s     : 232.7
+  latency   : p50 17 / p95 21 / p99 30 ms (max 45)
+  statuses  : {"200":1997,"410":3}
+  report    : C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T13-59-15-667Z\proof-load-full-200.json
+$ ts-node scripts/bench/proofLoad.ts
+  2000 distinct plot(s) sampled; 2000 request(s) at concurrency 16
+
+  req/s     : 225.8
+  latency   : p50 71 / p95 86 / p99 97 ms (max 147)
+  statuses  : {"200":1997,"410":3}
+  report    : C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T13-59-44-124Z\proof-load-full-200.json
+$ ts-node scripts/bench/proofLoad.ts
+  2000 distinct plot(s) sampled; 2000 request(s) at concurrency 50
+
+  req/s     : 223.3
+  latency   : p50 223 / p95 249 / p99 260 ms (max 275)
+  statuses  : {"200":1997,"410":3}
+  report    : C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T14-00-12-889Z\proof-load-full-200.json
+$ ts-node scripts/bench/proofLoad.ts
+  2000 distinct plot(s) sampled; 2000 request(s) at concurrency 1, conditional (expecting 304)
+  primed 2000 validator(s)
+
+  req/s     : 369
+  latency   : p50 3 / p95 4 / p99 5 ms (max 7)
+  statuses  : {"304":1997,"410":3}
+  report    : C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T14-00-55-217Z\proof-load-etag-304.json
+$ ts-node scripts/bench/proofLoad.ts
+  2000 distinct plot(s) sampled; 2000 request(s) at concurrency 4, conditional (expecting 304)
+  primed 2000 validator(s)
+
+  req/s     : 960.2
+  latency   : p50 4 / p95 6 / p99 8 ms (max 38)
+  statuses  : {"304":1997,"410":3}
+  report    : C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T14-01-32-590Z\proof-load-etag-304.json
+$ ts-node scripts/bench/proofLoad.ts
+  2000 distinct plot(s) sampled; 2000 request(s) at concurrency 50, conditional (expecting 304)
+  primed 2000 validator(s)
+
+  req/s     : 944.3
+  latency   : p50 51 / p95 64 / p99 96 ms (max 113)
+  statuses  : {"304":1997,"410":3}
+  report    : C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T14-02-10-389Z\proof-load-etag-304.json
+$ ts-node scripts/bench/proofLoad.ts
+  2000 distinct plot(s) sampled; 2000 request(s) at concurrency 1
+
+  req/s     : 166.7
+  latency   : p50 6 / p95 7 / p99 10 ms (max 33)
+  statuses  : {"200":1997,"410":3}
+  report    : C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T14-02-41-114Z\proof-load-attestation.json
+$ ts-node scripts/bench/proofLoad.ts
+  2000 distinct plot(s) sampled; 2000 request(s) at concurrency 4
+
+  req/s     : 310.7
+  latency   : p50 12 / p95 16 / p99 20 ms (max 60)
+  statuses  : {"200":1997,"410":3}
+  report    : C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T14-03-06-209Z\proof-load-attestation.json
+$ ts-node scripts/bench/proofLoad.ts
+  2000 distinct plot(s) sampled; 2000 request(s) at concurrency 16
+
+  req/s     : 321.8
+  latency   : p50 50 / p95 62 / p99 72 ms (max 109)
+  statuses  : {"200":1997,"410":3}
+  report    : C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T14-03-31-179Z\proof-load-attestation.json
+$ ts-node scripts/bench/proofLoad.ts
+  2000 distinct plot(s) sampled; 2000 request(s) at concurrency 50
+
+  req/s     : 324.1
+  latency   : p50 153 / p95 175 / p99 187 ms (max 219)
+  statuses  : {"200":1997,"410":3}
+  report    : C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T14-03-55-968Z\proof-load-attestation.json

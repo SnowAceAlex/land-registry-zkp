@@ -1,0 +1,183 @@
+circomspect: analyzing template 'Ownership'
+note: Field element arithmetic could overflow, which may produce unexpected results.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\ownership.circom:70:33
+   │
+70 │     for (var i = 0; i < levels; i++) {
+   │                                 ^^^ Field element arithmetic here.
+   │
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-arithmetic.
+
+note: Comparisons with field elements greater than `p/2` may produce unexpected results.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\ownership.circom:70:21
+   │
+70 │     for (var i = 0; i < levels; i++) {
+   │                     ^^^^^^^^^^ Field element comparison here.
+   │
+   = Field elements are always normalized to the interval `(-p/2, p/2]` before they are compared.
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-comparison.
+
+circomspect: analyzing template 'Transfer'
+note: Field element arithmetic could overflow, which may produce unexpected results.
+    ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\transfer.circom:118:33
+    │
+118 │     for (var i = 0; i < levels; i++) {
+    │                                 ^^^ Field element arithmetic here.
+    │
+    = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-arithmetic.
+
+note: Field element arithmetic could overflow, which may produce unexpected results.
+    ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\transfer.circom:139:33
+    │
+139 │     for (var i = 0; i < levels; i++) {
+    │                                 ^^^ Field element arithmetic here.
+    │
+    = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-arithmetic.
+
+note: Comparisons with field elements greater than `p/2` may produce unexpected results.
+    ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\transfer.circom:118:21
+    │
+118 │     for (var i = 0; i < levels; i++) {
+    │                     ^^^^^^^^^^ Field element comparison here.
+    │
+    = Field elements are always normalized to the interval `(-p/2, p/2]` before they are compared.
+    = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-comparison.
+
+note: Comparisons with field elements greater than `p/2` may produce unexpected results.
+    ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\transfer.circom:139:21
+    │
+139 │     for (var i = 0; i < levels; i++) {
+    │                     ^^^^^^^^^^ Field element comparison here.
+    │
+    = Field elements are always normalized to the interval `(-p/2, p/2]` before they are compared.
+    = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-comparison.
+
+circomspect: analyzing template 'LeafHasher'
+circomspect: analyzing template 'RemainingTermCheck'
+note: Field element arithmetic could overflow, which may produce unexpected results.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\common\termCheck.circom:62:16
+   │
+62 │     target <== currentTimestamp + minRequiredRemainingTerm;
+   │                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Field element arithmetic here.
+   │
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-arithmetic.
+
+note: Field element arithmetic could overflow, which may produce unexpected results.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\common\termCheck.circom:67:21
+   │
+67 │     effDeadline <== validityPeriod + isPerpetual.out * (target - validityPeriod);
+   │                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Field element arithmetic here.
+   │
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-arithmetic.
+
+note: Field element arithmetic could overflow, which may produce unexpected results.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\common\termCheck.circom:71:42
+   │
+71 │     component enoughTerm = GreaterEqThan(nBits + 1);
+   │                                          ^^^^^^^^^ Field element arithmetic here.
+   │
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-arithmetic.
+
+warning: Using `Num2Bits` to convert field elements to bits may lead to aliasing issues.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\common\termCheck.circom:47:24
+   │
+47 │     component vpBits = Num2Bits(nBits);
+   │                        ^^^^^^^^^^^^^^^ Circomlib template `Num2Bits` instantiated here.
+   │
+   = Consider using `Num2Bits_strict` if the input size may be >= than the prime size.
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#non-strict-binary-conversion.
+
+warning: Using `Num2Bits` to convert field elements to bits may lead to aliasing issues.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\common\termCheck.circom:50:24
+   │
+50 │     component ctBits = Num2Bits(nBits);
+   │                        ^^^^^^^^^^^^^^^ Circomlib template `Num2Bits` instantiated here.
+   │
+   = Consider using `Num2Bits_strict` if the input size may be >= than the prime size.
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#non-strict-binary-conversion.
+
+warning: Using `Num2Bits` to convert field elements to bits may lead to aliasing issues.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\common\termCheck.circom:53:24
+   │
+53 │     component mrBits = Num2Bits(nBits);
+   │                        ^^^^^^^^^^^^^^^ Circomlib template `Num2Bits` instantiated here.
+   │
+   = Consider using `Num2Bits_strict` if the input size may be >= than the prime size.
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#non-strict-binary-conversion.
+
+circomspect: analyzing template 'Mortgage'
+note: Field element arithmetic could overflow, which may produce unexpected results.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\mortgage.circom:77:33
+   │
+77 │     for (var i = 0; i < levels; i++) {
+   │                                 ^^^ Field element arithmetic here.
+   │
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-arithmetic.
+
+note: Comparisons with field elements greater than `p/2` may produce unexpected results.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\mortgage.circom:77:21
+   │
+77 │     for (var i = 0; i < levels; i++) {
+   │                     ^^^^^^^^^^ Field element comparison here.
+   │
+   = Field elements are always normalized to the interval `(-p/2, p/2]` before they are compared.
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-comparison.
+
+circomspect: analyzing template 'MerkleProof'
+note: Field element arithmetic could overflow, which may produce unexpected results.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\common\merkleProof.circom:48:22
+   │
+48 │     signal levelHash[levels + 1];
+   │                      ^^^^^^^^^^ Field element arithmetic here.
+   │
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-arithmetic.
+
+note: Field element arithmetic could overflow, which may produce unexpected results.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\common\merkleProof.circom:63:9
+   │
+63 │         pathIndices[i] * (pathIndices[i] - 1) === 0;
+   │         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Field element arithmetic here.
+   │
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-arithmetic.
+
+note: Field element arithmetic could overflow, which may produce unexpected results.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\common\merkleProof.circom:65:9
+   │
+65 │         indexAcc += pathIndices[i] * pow;
+   │         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Field element arithmetic here.
+   │
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-arithmetic.
+
+note: Field element arithmetic could overflow, which may produce unexpected results.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\common\merkleProof.circom:66:15
+   │
+66 │         pow = pow * 2;
+   │               ^^^^^^^ Field element arithmetic here.
+   │
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-arithmetic.
+
+note: Field element arithmetic could overflow, which may produce unexpected results.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\common\merkleProof.circom:79:19
+   │
+79 │         levelHash[i + 1] <== hashers[i].out;
+   │                   ^^^^^ Field element arithmetic here.
+   │
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-arithmetic.
+
+note: Field element arithmetic could overflow, which may produce unexpected results.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\common\merkleProof.circom:58:33
+   │
+58 │     for (var i = 0; i < levels; i++) {
+   │                                 ^^^ Field element arithmetic here.
+   │
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-arithmetic.
+
+note: Comparisons with field elements greater than `p/2` may produce unexpected results.
+   ┌─ \\?\D:\thesis\land-registry-zkp\blockchain\circuits\common\merkleProof.circom:58:21
+   │
+58 │     for (var i = 0; i < levels; i++) {
+   │                     ^^^^^^^^^^ Field element comparison here.
+   │
+   = Field elements are always normalized to the interval `(-p/2, p/2]` before they are compared.
+   = For more details, see https://github.com/trailofbits/circomspect/blob/main/doc/analysis_passes.md#field-element-comparison.
+
+circomspect: 21 issues found.

@@ -1,0 +1,19 @@
+{
+  "kind": "tree-check",
+  "at": "2026-12-26T14:05:03.230Z",
+  "network": "sepolia",
+  "latestRoot": "5896542183205498484625515264730723476454974659774767297921810807937398147108",
+  "checked": 3200,
+  "sampled": 3200,
+  "extraIds": 0,
+  "tally": {
+    "ISSUED:http200": 3197,
+    "recordLeafMatches": 12,
+    "verified": 3197,
+    "recordLeafNull": 3185,
+    "REVOKED:http410": 3,
+    "missingId:http404": 1
+  },
+  "failures": []
+}
+  report: C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T14-05-03-232Z\tree-check.json

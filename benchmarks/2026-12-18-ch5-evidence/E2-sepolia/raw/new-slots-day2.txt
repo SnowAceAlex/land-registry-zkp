@@ -1,0 +1,14 @@
+{
+ "readAt": "2026-12-18T16:57:34.182Z",
+ "tx": "0x4b919c6c8bd8b753238f7644b8608c3ddf50c4962c46c295be0223786f4cd997",
+ "block": 12119286,
+ "slotsRead": 954,
+ "tally": {
+  "bitmap: zero -> non-zero": 950,
+  "lastUpdatedAt: non-zero -> non-zero": 1,
+  "rootHistory: zero -> non-zero": 1,
+  "latestRoot: non-zero -> non-zero": 1,
+  "rootVersion: non-zero -> non-zero": 1
+ }
+}
+debug_traceTransaction: refused - server response 400 Bad Request

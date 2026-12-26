@@ -1,0 +1,22 @@
+rpc https://sepolia.drpc.org
+read at 2026-12-19T15:37:48.136Z, head 12370381
+
+== block before the measured round: 12119285, 2026-11-12T13:56:36.000Z
+open procedures n=  1  estimate 132,549  corrected 130,347  per plot 130,347
+open procedures n= 50  estimate 5,691,649  corrected 5,645,674  per plot 112,913
+open procedures n=100  estimate 11,363,086  corrected 11,272,454  per plot 112,725
+open procedures n=144  estimate 16,353,997  corrected 16,224,067  per plot 112,667
+open procedures n=200  estimate 22,706,093  corrected 22,526,146  per plot 112,631
+one working day, 19 x 200 + 1 x 144: 444,220,842  = 4.10 x the measured round
+one working day, one transaction each: 514,086,612  = 4.74 x the measured round
+control, one revocation: 113,979 against 113,991 in the real rounds, ratio 0.9999
+
+== today: 12370381, 2026-12-19T15:37:36.000Z
+open procedures n=  1  estimate 132,549  corrected 130,347  per plot 130,347
+open procedures n= 50  estimate 5,691,649  corrected 5,645,674  per plot 112,913
+open procedures n=100  estimate 11,363,086  corrected 11,272,454  per plot 112,725
+open procedures n=144  estimate 16,353,997  corrected 16,224,067  per plot 112,667
+open procedures n=200  estimate 22,706,093  corrected 22,526,146  per plot 112,631
+one working day, 19 x 200 + 1 x 144: 444,220,842  = 4.10 x the measured round
+one working day, one transaction each: 514,086,612  = 4.74 x the measured round
+control, one revocation: 113,979 against 113,991 in the real rounds, ratio 0.9999

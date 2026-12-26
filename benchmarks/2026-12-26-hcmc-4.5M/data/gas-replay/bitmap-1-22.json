@@ -1,0 +1,232 @@
+{
+ "design": "bitmap",
+ "cap": 591,
+ "days": "1-22",
+ "firstRootGas": "115651",
+ "revocations": 20890,
+ "rounds": 44,
+ "gas": "545406002",
+ "freezeGas": "0",
+ "perDay": [
+  {
+   "day": 1,
+   "revocations": 950,
+   "rounds": 2,
+   "gas": "24804536",
+   "roundGas": [
+    "15414862",
+    "9389674"
+   ]
+  },
+  {
+   "day": 2,
+   "revocations": 950,
+   "rounds": 2,
+   "gas": "24793148",
+   "roundGas": [
+    "15407782",
+    "9385366"
+   ]
+  },
+  {
+   "day": 3,
+   "revocations": 950,
+   "rounds": 2,
+   "gas": "24804548",
+   "roundGas": [
+    "15414862",
+    "9389686"
+   ]
+  },
+  {
+   "day": 4,
+   "revocations": 950,
+   "rounds": 2,
+   "gas": "24804524",
+   "roundGas": [
+    "15414874",
+    "9389650"
+   ]
+  },
+  {
+   "day": 5,
+   "revocations": 950,
+   "rounds": 2,
+   "gas": "24804512",
+   "roundGas": [
+    "15414850",
+    "9389662"
+   ]
+  },
+  {
+   "day": 6,
+   "revocations": 950,
+   "rounds": 2,
+   "gas": "24804524",
+   "roundGas": [
+    "15414838",
+    "9389686"
+   ]
+  },
+  {
+   "day": 7,
+   "revocations": 950,
+   "rounds": 2,
+   "gas": "24804548",
+   "roundGas": [
+    "15414862",
+    "9389686"
+   ]
+  },
+  {
+   "day": 8,
+   "revocations": 950,
+   "rounds": 2,
+   "gas": "24804536",
+   "roundGas": [
+    "15414874",
+    "9389662"
+   ]
+  },
+  {
+   "day": 9,
+   "revocations": 950,
+   "rounds": 2,
+   "gas": "24804536",
+   "roundGas": [
+    "15414874",
+    "9389662"
+   ]
+  },
+  {
+   "day": 10,
+   "revocations": 950,
+   "rounds": 2,
+   "gas": "24804560",
+   "roundGas": [
+    "15414874",
+    "9389686"
+   ]
+  },
+  {
+   "day": 11,
+   "revocations": 950,
+   "rounds": 2,
+   "gas": "24804548",
+   "roundGas": [
+    "15414874",
+    "9389674"
+   ]
+  },
+  {
+   "day": 12,
+   "revocations": 950,
+   "rounds": 2,
+   "gas": "24793136",
+   "roundGas": [
+    "15407770",
+    "9385366"
+   ]
+  },
+  {
+   "day": 13,
+   "revocations": 949,
+   "rounds": 2,
+   "gas": "24778565",
+   "roundGas": [
+    "15414850",
+    "9363715"
+   ]
+  },
+  {
+   "day": 14,
+   "revocations": 949,
+   "rounds": 2,
+   "gas": "24778565",
+   "roundGas": [
+    "15414850",
+    "9363715"
+   ]
+  },
+  {
+   "day": 15,
+   "revocations": 949,
+   "rounds": 2,
+   "gas": "24778565",
+   "roundGas": [
+    "15414862",
+    "9363703"
+   ]
+  },
+  {
+   "day": 16,
+   "revocations": 949,
+   "rounds": 2,
+   "gas": "24778589",
+   "roundGas": [
+    "15414886",
+    "9363703"
+   ]
+  },
+  {
+   "day": 17,
+   "revocations": 949,
+   "rounds": 2,
+   "gas": "24778565",
+   "roundGas": [
+    "15414862",
+    "9363703"
+   ]
+  },
+  {
+   "day": 18,
+   "revocations": 949,
+   "rounds": 2,
+   "gas": "24778601",
+   "roundGas": [
+    "15414886",
+    "9363715"
+   ]
+  },
+  {
+   "day": 19,
+   "revocations": 949,
+   "rounds": 2,
+   "gas": "24767189",
+   "roundGas": [
+    "15407782",
+    "9359407"
+   ]
+  },
+  {
+   "day": 20,
+   "revocations": 949,
+   "rounds": 2,
+   "gas": "24778541",
+   "roundGas": [
+    "15414838",
+    "9363703"
+   ]
+  },
+  {
+   "day": 21,
+   "revocations": 949,
+   "rounds": 2,
+   "gas": "24778589",
+   "roundGas": [
+    "15414874",
+    "9363715"
+   ]
+  },
+  {
+   "day": 22,
+   "revocations": 949,
+   "rounds": 2,
+   "gas": "24778577",
+   "roundGas": [
+    "15414874",
+    "9363703"
+   ]
+  }
+ ]
+}

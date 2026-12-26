@@ -1,0 +1,5 @@
+round v2 distinct detail hashes 1 = keccak256("bench replay, day 1"): true
+round v3 distinct detail hashes 1 = keccak256("bench replay, day 2"): true
+round v4 distinct detail hashes 1 = keccak256("bench replay, day 3"): true
+round v5 distinct detail hashes 1 = keccak256("bench replay, day 4"): true
+round v6 distinct detail hashes 1 = keccak256("bench replay, day 5"): true

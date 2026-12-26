@@ -1,0 +1,97 @@
+$ jest
+PASS src/land-law/land-use-code.map.spec.ts (19.452 s)
+[Nest] 24080  - 26/12/2026, 16:14:52    WARN [AdministrativeUnitsService] administrative_units is empty — ward existence cannot be verified. Seed it with: pnpm --filter backend run seed:admin-units <file>
+PASS src/import/import.service.spec.ts (20.022 s)
+[Nest] 24080  - 26/12/2026, 16:14:52    WARN [AdministrativeUnitsService] administrative_units is empty — ward existence cannot be verified. Seed it with: pnpm --filter backend run seed:admin-units <file>
+PASS src/government/government.service.spec.ts (20.672 s)
+PASS src/tree/node-store.service.spec.ts (20.807 s)
+PASS src/tree/tree.service.spec.ts (21.293 s)
+PASS src/proof/attestation.service.spec.ts (21.3 s)
+PASS src/operations/alerts.spec.ts
+[Nest] 24104  - 26/12/2026, 16:14:54    WARN [ProofService] proof for property 1 was built against root 10455948824479350757284135504977801746227343694364582373657937449424384623864, but the chain holds 999 (version 3) — the database has unpublished changes
+PASS src/government/revocation.service.spec.ts
+PASS src/proof/proof.service.spec.ts (22.249 s)
+[Nest] 24104  - 26/12/2026, 16:14:54    WARN [ProofService] proof for property 1 was built against root 10455948824479350757284135504977801746227343694364582373657937449424384623864, but the chain holds 999 (version 3) — the database has unpublished changes
+PASS src/government/round-archive.service.spec.ts
+PASS src/operations/queue.service.spec.ts
+PASS src/lineage/lineage.service.spec.ts
+PASS src/lineage/lineage-of.spec.ts
+[Nest] 24080  - 26/12/2026, 16:14:55   ERROR [IssuerService] issuer certificate does not chain to the pinned root CA: the issuer certificate was not issued by the pinned root. Issued bundles will FAIL the verifier's certificate check — re-run `FORCE=1 pnpm --filter backend run cert:generate`.
+PASS src/issuance/issuer.service.spec.ts
+[Nest] 24080  - 26/12/2026, 16:14:55     LOG [IssuerService] issuer certificate loaded — O="So Tai nguyen va Moi truong TP.HCM"
+[Nest] 24080  - 26/12/2026, 16:14:55     LOG [IssuerService] identity anchor verified on-chain for 0xc128Eb26F177BB6a3b4374A715be350887ED7726
+PASS src/common/ttl-cache.spec.ts
+PASS src/issuance/receipt.builder.spec.ts
+PASS src/offices/land-office-catalog.spec.ts
+PASS src/chain/chain.service.spec.ts
+[Nest] 22288  - 26/12/2026, 16:14:56     LOG [ChainService] connected read-only to sepolia (http://127.0.0.1:1); RootRegistry=0x173637ec906aF093C92e86C0E11d95849Fa77eb5
+[Nest] 19492  - 26/12/2026, 16:14:56     LOG [ChangeSetService] change set draft #4: 0 issuance(s), 0 transfer(s), 2 revocation(s), projected root 777
+[Nest] 22288  - 26/12/2026, 16:14:56     LOG [ChainService] connected read-only to sepolia (http://127.0.0.1:1); RootRegistry=0x173637ec906aF093C92e86C0E11d95849Fa77eb5
+PASS src/common/pagination.spec.ts
+PASS src/operations/operations.service.spec.ts (23.467 s)
+PASS src/issuance/issuance-request.service.spec.ts (23.531 s)
+PASS src/transfers/transfer-request.serializer.spec.ts
+PASS src/government/round-archive.builder.spec.ts (23.704 s)
+PASS src/common/actor-resolver.spec.ts
+PASS src/land-law/administrative-units.service.spec.ts
+PASS src/operations/queue-item.spec.ts
+[Nest] 4392  - 26/12/2026, 16:14:56    WARN [AdministrativeUnitsService] administrative_units is empty — ward existence cannot be verified. Seed it with: pnpm --filter backend run seed:admin-units <file>
+PASS src/common/api-key.guard.spec.ts
+PASS src/common/office-scope.spec.ts
+PASS src/issuance/issuance-request.serializer.spec.ts
+PASS src/public-config/public-config.service.spec.ts
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 19492  - 15/10/2026, 10:00:00     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:57    WARN [ChangeSetService] purging expired archives failed: db hiccup
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #9 confirmed at root version 9: 0 issuance(s), 1 transfer(s), 1 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #4 confirmed at root version 5: 0 issuance(s), 0 transfer(s), 1 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set draft #4: 0 issuance(s), 1 transfer(s), 2 revocation(s), projected root 777
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set draft #4: 0 issuance(s), 1 transfer(s), 591 revocation(s), projected root 777
+PASS src/history/property-event.serializer.spec.ts
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set draft #4: 0 issuance(s), 1 transfer(s), 2 revocation(s), projected root 777
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set draft #4: 0 issuance(s), 1 transfer(s), 2 revocation(s), projected root 777
+PASS src/government/revocation.serializer.spec.ts
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set draft #30: 1 issuance(s), 0 transfer(s), 0 revocation(s), projected root 555
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set draft #30: 1 issuance(s), 1 transfer(s), 1 revocation(s), projected root 555
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set draft #30: 1 issuance(s), 1 transfer(s), 1 revocation(s), projected root 555
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set draft #30: 1 issuance(s), 0 transfer(s), 0 revocation(s), projected root 555
+PASS src/issuance/archive.service.spec.ts
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #30 confirmed at root version 12: 1 issuance(s), 0 transfer(s), 0 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #30 confirmed at root version 12: 1 issuance(s), 0 transfer(s), 0 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #30 confirmed at root version 12: 1 issuance(s), 0 transfer(s), 0 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #30 confirmed at root version 12: 1 issuance(s), 0 transfer(s), 0 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:57     LOG [ChangeSetService] change set #30 confirmed at root version 12: 1 issuance(s), 1 transfer(s), 0 revocation(s)
+[Nest] 19492  - 26/12/2026, 16:14:58     LOG [ChangeSetService] change set #30 confirmed at root version 12: 1 issuance(s), 0 transfer(s), 0 revocation(s)
+PASS src/common/central-only.guard.spec.ts
+PASS src/offices/office-key.spec.ts
+PASS src/government/changeset.service.spec.ts (25.373 s)
+PASS src/common/draft-lock.service.spec.ts
+PASS src/government/open-draft.service.spec.ts
+PASS src/proof/proof-etag.spec.ts
+PASS src/history/property-event.service.spec.ts
+PASS src/issuance/metadata-integrity.spec.ts
+PASS src/records/record.mapper.spec.ts
+PASS src/transfers/transfers.service.spec.ts (26.153 s)
+PASS src/issuance/issuance.service.spec.ts
+PASS src/history/history.controller.spec.ts
+[Nest] 20476  - 26/12/2026, 16:14:58     LOG [TransfersService] transfer #1 approved for property 1001 — queued for the next change set
+[Nest] 20476  - 26/12/2026, 16:14:58     LOG [TransfersService] transfer #1 approved for property 1001 — queued for the next change set
+PASS src/operations/operations.controller.spec.ts (26.395 s)
+PASS src/government/government.controller.spec.ts (27.017 s)
+PASS src/public-config/public-config.module.spec.ts (27.559 s)
+PASS src/issuance/pdf.service.spec.ts (8.672 s)
+A worker process has failed to exit gracefully and has been force exited. This is likely caused by tests leaking due to improper teardown. Try running with --detectOpenHandles to find leaks. Active timers can also cause this, ensure that .unref() was called on them.
+
+Test Suites: 49 passed, 49 total
+Tests:       513 passed, 513 total
+Snapshots:   0 total
+Time:        31.5 s, estimated 137 s
+Ran all test suites.

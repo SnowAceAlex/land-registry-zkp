@@ -1,0 +1,122 @@
+--- a/blockchain/hardhat.config.ts
++++ b/blockchain/hardhat.config.ts
+@@ -1,4 +1,5 @@
+-import { HardhatUserConfig } from 'hardhat/config';
++import { extendProvider, HardhatUserConfig } from 'hardhat/config';
++import { ProviderWrapper } from 'hardhat/plugins';
+ import '@nomicfoundation/hardhat-toolbox';
+ // Explicit re-import on top of the toolbox: pnpm keeps two physical copies of
+ // chai on disk (hoisted root + .pnpm). The toolbox pulls hardhat-chai-matchers
+@@ -44,6 +45,7 @@
+       url: SEPOLIA_RPC_URL,
+       accounts: PRIVATE_KEY ? [PRIVATE_KEY] : [],
+       chainId: 11155111,
++      gasPrice: 100_000_000, // benchmark copy only: 0.1 gwei, saves test ether
+     },
+   },
+   // Source verification on Sepolia (`npx hardhat verify`). hardhat-verify 2.1.x
+@@ -77,4 +79,25 @@
+   },
+ };
+ 
++// Benchmark copy only. A connection that never opened sent nothing, and a read can always be repeated;
++// a transaction that may have reached the node is never sent again.
++const NETWORK_ERROR = /^(UND_ERR_|ECONNRESET$|ETIMEDOUT$|ENOTFOUND$|EAI_AGAIN$)/;
++extendProvider(async (provider) => {
++  class Retry extends ProviderWrapper {
++    async request(args: { method: string; params?: unknown[] }): Promise<unknown> {
++      for (let attempt = 1; ; attempt++) {
++        try {
++          return await this._wrappedProvider.request(args);
++        } catch (e: any) {
++          const code = String(e?.code ?? '');
++          const safe = code === 'UND_ERR_CONNECT_TIMEOUT' || (!args.method.startsWith('eth_send') && NETWORK_ERROR.test(code));
++          if (!safe || attempt >= 12) throw e;
++          console.error(`  [retry] ${args.method}: ${code}, attempt ${attempt + 1}`);
++        }
++      }
++    }
++  }
++  return new Retry(provider);
++});
++
+ export default config;
+--- a/blockchain/scripts/chain/deploy.ts
++++ b/blockchain/scripts/chain/deploy.ts
+@@ -166,7 +166,7 @@
+ }
+ 
+ main()
+-  .then(() => process.exit(0))
++  .then(() => setTimeout(() => process.exit(0), 300))
+   .catch((error) => {
+     console.error(error);
+     process.exit(1);
+--- a/blockchain/scripts/tools/signRoot.ts
++++ b/blockchain/scripts/tools/signRoot.ts
+@@ -84,7 +84,7 @@
+ }
+ 
+ main()
+-  .then(() => process.exit(0))
++  .then(() => setTimeout(() => process.exit(0), 300))
+   .catch((error) => {
+     console.error(error);
+     process.exit(1);
+--- a/web-app/backend/scripts/bench-replay-month.ts
++++ b/web-app/backend/scripts/bench-replay-month.ts
+@@ -116,6 +116,14 @@
+  * an answer and is never retried: a 409 means the queue is wrong and repeating
+  * it would only hide that.
+  */
++/** Benchmark copy only: milliseconds spent on answers "503, the chain is out of reach"; taken out of the step's time. */
++let lostMs = 0;
++const takeLost = (): number => {
++  const ms = lostMs;
++  lostMs = 0;
++  return ms;
++};
++
+ async function call<T>(
+   method: 'GET' | 'POST' | 'DELETE',
+   route: string,
+@@ -150,11 +158,18 @@
+     });
+ 
+   let res: { status: number; text: string };
++  const first = Date.now();
+   try {
+     res = await send();
+   } catch {
+     res = await send();
+   }
++  for (let i = 1; res.status === 503 && i <= 60; i++) {
++    await new Promise((r) => setTimeout(r, 5_000));
++    lostMs = Date.now() - first;
++    console.log(`  [retry] ${route}: 503, attempt ${i + 1}, ${lostMs}ms lost`);
++    res = await send();
++  }
+ 
+   if (res.status < 200 || res.status >= 300) {
+     throw new Error(`${method} ${route} → ${res.status} ${res.text.slice(0, 400)}`);
+@@ -462,9 +477,10 @@
+     let signed!: ReturnType<typeof signRoot>;
+     const txHashes: string[] = [];
+     do {
++      takeLost();
+       const draftStart = Date.now();
+       if (!draft || rounds > 0) draft = await api<Draft>('/government/changesets');
+-      draftMs += Date.now() - draftStart;
++      draftMs += Date.now() - draftStart - takeLost();
+ 
+       const calldata = draft.revocationCalldata.propertyIds.map((propertyId, i) => ({
+         propertyId,
+@@ -478,7 +494,7 @@
+ 
+       const confirmStart = Date.now();
+       await api(`/government/changesets/${draft.id}/confirm`, { txHash: signed.txHash });
+-      confirmMs += Date.now() - confirmStart;
++      confirmMs += Date.now() - confirmStart - takeLost();
+ 
+       revoked += calldata.length;
+       gas += BigInt(signed.gasUsed);

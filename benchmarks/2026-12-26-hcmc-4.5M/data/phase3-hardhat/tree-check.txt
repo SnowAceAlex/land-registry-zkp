@@ -1,0 +1,19 @@
+{
+  "kind": "tree-check",
+  "at": "2026-12-26T13:05:53.441Z",
+  "network": "localhost",
+  "latestRoot": "2109065046475324681412078202992658147149333014329665832714886918217842842592",
+  "checked": 3200,
+  "sampled": 3200,
+  "extraIds": 0,
+  "tally": {
+    "ISSUED:http200": 3185,
+    "recordLeafMatches": 48,
+    "verified": 3185,
+    "recordLeafNull": 3137,
+    "REVOKED:http410": 15,
+    "missingId:http404": 1
+  },
+  "failures": []
+}
+  report: C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T13-05-53-442Z\tree-check.json

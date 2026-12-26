@@ -1,0 +1,16 @@
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma\schema.prisma
+Datasource "db": PostgreSQL database "land_registry_ch5_e4_web", schema "public" at "localhost:5433"
+
+10 migrations found in prisma/migrations
+
+Applying migration `20261116090000_d92_archive_expiry_ack`
+
+The following migration(s) have been applied:
+
+migrations/
+  └─ 20261116090000_d92_archive_expiry_ack/
+    └─ migration.sql
+
+All migrations have been successfully applied.

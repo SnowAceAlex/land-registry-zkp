@@ -1,0 +1,3 @@
+$ pnpm --filter backend exec jest --clearCache
+Cleared C:\Users\Snow_Ace\AppData\Local\Temp\jest
+exit=0 seconds=3

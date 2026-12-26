@@ -1,0 +1,63 @@
+{
+  "kind": "month",
+  "at": "2026-12-26T09:57:36.946Z",
+  "assumptions": [
+    "every mutation modelled as a transfer (conservative upper bound)",
+    "transfer proofs measured separately by bench:prove, not generated here",
+    "no per-procedure transaction: the lock is the open request row, enforced by the status attestation (D82)",
+    "changed plots are every step-th plot of the register, so each day is spread over the whole id range",
+    "each revoked certificate is replaced the next day by a new one at id+1 with a lineage link (D83/D90)",
+    "follow-on rounds in the same day while the revocation cap defers some (max 10)"
+  ],
+  "transfers": 14970,
+  "revocations": 4750,
+  "days": 5,
+  "publishes": 2,
+  "totalGas": "216910378",
+  "peakRssMb": 297,
+  "perDay": [
+    {
+      "day": 1,
+      "transfers": 2994,
+      "revocations": 950,
+      "deferredRevocations": 0,
+      "issuances": 0,
+      "rounds": 1,
+      "queueMs": 14247,
+      "draftMs": 17946,
+      "signMs": 13608,
+      "confirmMs": 334630,
+      "gasUsed": "108460895",
+      "rootVersion": 2,
+      "txHash": "0xbb007648be6a812b2f66bfa29a24679533d4c9ea08a0df80bbc5eb30d8bf6500",
+      "txHashes": [
+        "0xbb007648be6a812b2f66bfa29a24679533d4c9ea08a0df80bbc5eb30d8bf6500"
+      ]
+    },
+    {
+      "day": 2,
+      "transfers": 2994,
+      "revocations": 950,
+      "deferredRevocations": 0,
+      "issuances": 950,
+      "rounds": 1,
+      "queueMs": 23899,
+      "draftMs": 17682,
+      "signMs": 18558,
+      "confirmMs": 433743,
+      "gasUsed": "108449483",
+      "rootVersion": 3,
+      "txHash": "0x3d332637e118f0de5c2289ec7b4ac24bfa9c4d0fa4f463a9d9ff763364c3a7dd",
+      "txHashes": [
+        "0x3d332637e118f0de5c2289ec7b4ac24bfa9c4d0fa4f463a9d9ff763364c3a7dd"
+      ]
+    }
+  ],
+  "machine": {
+    "platform": "win32",
+    "arch": "x64",
+    "cpus": 16,
+    "totalMemGb": 15,
+    "node": "v24.11.0"
+  }
+}

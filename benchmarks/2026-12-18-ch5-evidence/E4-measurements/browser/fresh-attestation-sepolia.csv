@@ -1,0 +1,11 @@
+proof,block,block_time_minus_signing_time_s,answer
+ownership,12366669,-14,InvalidAttestation
+ownership,12366670,-2,InvalidAttestation
+ownership,12366671,10,valid
+ownership,12366672,22,valid
+ownership,12366673,34,valid
+mortgage,12366670,-19,InvalidAttestation
+mortgage,12366671,-7,InvalidAttestation
+mortgage,12366672,5,valid
+mortgage,12366673,17,valid
+mortgage,12366674,29,valid

@@ -1,0 +1,95 @@
+$ nest start
+(node:24128) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [NestFactory] Starting Nest application...
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] PrismaModule dependencies initialized +18ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] ChainModule dependencies initialized +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] ThrottlerModule dependencies initialized +1ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] LandLawModule dependencies initialized +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] LineageModule dependencies initialized +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] RootModule dependencies initialized +1ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] DraftLockModule dependencies initialized +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] AppModule dependencies initialized +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] TreeModule dependencies initialized +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] RecordsModule dependencies initialized +1ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] PublicConfigModule dependencies initialized +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] ImportModule dependencies initialized +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] HistoryModule dependencies initialized +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] IssuanceModule dependencies initialized +1ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] ProofModule dependencies initialized +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] OperationsModule dependencies initialized +1ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] TransfersModule dependencies initialized +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [InstanceLoader] GovernmentModule dependencies initialized +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [Swagger] OpenAPI docs mounted at /api/docs
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RoutesResolver] GovernmentController {/api/government}: +4ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/me, GET} route +2ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/status, GET} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/properties, GET} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/properties/:propertyId, GET} route +1ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/import, POST} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/drafts/open, GET} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/issuance-requests, POST} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/issuance-requests, GET} route +1ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/revocations, POST} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/pending-changes, GET} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/changesets, POST} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/changesets/:id/confirm, POST} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/changesets/:id, DELETE} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/changesets, GET} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/changesets/:id/archives, GET} route +1ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/changesets/:id/archives/:officeCode, GET} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/changesets/:id/archives/acknowledge-expiry, POST} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/archives, GET} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RoutesResolver] HistoryController {/api/records}: +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/records/:propertyId/history, GET} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/records/:propertyId/lineage, GET} route +1ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RoutesResolver] TransfersController {/api/transfers}: +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/transfers/preview, POST} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/transfers, POST} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/transfers, GET} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/transfers/:id/approve, POST} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/transfers/:id/reject, POST} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RoutesResolver] RecordsController {/api/records}: +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/records, GET} route +1ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/records/:propertyId, GET} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/records, POST} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/records/:propertyId, PUT} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/records/:propertyId, DELETE} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RoutesResolver] ProofController {/api/proof}: +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/proof/:propertyId, GET} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/proof/:propertyId/attestation, GET} route +1ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/proof/verify, POST} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RoutesResolver] PublicConfigController {/api/public}: +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/public/config, GET} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RoutesResolver] OperationsController {/api/government}: +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/operations/overview, GET} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/operations/offices, GET} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/queue, GET} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/queue/:kind/:id/hold, POST} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/queue/:kind/:id/release, POST} route +1ms
+[Nest] 25864  - 26/12/2026, 20:17:38     LOG [RouterExplorer] Mapped {/api/government/queue/:kind/:id/withdraw, POST} route +0ms
+[Nest] 25864  - 26/12/2026, 20:17:39     LOG [ChainService] connected read-only to sepolia (<SEPOLIA_RPC_URL>); RootRegistry=0x1A98D9EF75fb28CdF617370888aeF832c67b21eC
+[Nest] 25864  - 26/12/2026, 20:17:39     LOG [IssuerService] issuer certificate loaded — O="So Nong nghiep va Moi truong TP.HCM"
+[Nest] 25864  - 26/12/2026, 20:17:39     LOG [IssuerService] issuer certificate chains to "Demo Government Root CA"
+[Nest] 25864  - 26/12/2026, 20:17:39     LOG [IssuerService] identity anchor verified on-chain for 0xc128Eb26F177BB6a3b4374A715be350887ED7726
+[Nest] 25864  - 26/12/2026, 20:17:39     LOG [NestApplication] Nest application successfully started +480ms
+[Bootstrap] Backend running at: http://localhost:3001/api
+[Bootstrap] API docs at:        http://localhost:3001/api/docs
+[Nest] 25864  - 26/12/2026, 20:18:26     LOG [ChangeSetService] change set draft #1: 0 issuance(s), 2994 transfer(s), 950 revocation(s), projected root 16835952113485290496038376831766693180999379598254161154226855107322416752051
+[Nest] 25864  - 26/12/2026, 20:24:34     LOG [ChangeSetService] change set #1 confirmed at root version 2: 0 issuance(s), 2994 transfer(s), 950 revocation(s)
+[Nest] 25864  - 26/12/2026, 20:25:05     LOG [ChangeSetService] change set draft #2: 950 issuance(s), 2994 transfer(s), 950 revocation(s), projected root 16597281666729347544780880689594569944749290930112288134750829233293215365205
+[Nest] 25864  - 26/12/2026, 20:32:44     LOG [ChangeSetService] change set #2 confirmed at root version 3: 950 issuance(s), 2994 transfer(s), 950 revocation(s)
+[Nest] 25864  - 26/12/2026, 20:33:16     LOG [ChangeSetService] change set draft #3: 950 issuance(s), 2994 transfer(s), 950 revocation(s), projected root 18482148495466436264364217571562151398251502051444328128148186424350434819583
+[Nest] 25864  - 26/12/2026, 20:41:06     LOG [ChangeSetService] change set #3 confirmed at root version 4: 950 issuance(s), 2994 transfer(s), 950 revocation(s)
+[Nest] 25864  - 26/12/2026, 20:41:39     LOG [ChangeSetService] change set draft #4: 950 issuance(s), 2994 transfer(s), 950 revocation(s), projected root 2016226170457747167034791340518845383034751873981684010157923798794143177781
+[Nest] 25864  - 26/12/2026, 20:49:28     LOG [ChangeSetService] change set #4 confirmed at root version 5: 950 issuance(s), 2994 transfer(s), 950 revocation(s)
+[Nest] 25864  - 26/12/2026, 20:50:02     LOG [ChangeSetService] change set draft #5: 950 issuance(s), 2994 transfer(s), 950 revocation(s), projected root 5896542183205498484625515264730723476454974659774767297921810807937398147108
+[Nest] 25864  - 26/12/2026, 20:57:40     LOG [ChangeSetService] change set #5 confirmed at root version 6: 950 issuance(s), 2994 transfer(s), 950 revocation(s)
+[Nest] 25864  - 26/12/2026, 21:00:37   ERROR [ChainService] chain read failed against sepolia: request timeout (code=TIMEOUT, version=6.17.0)
+[Nest] 25864  - 26/12/2026, 21:00:58   ERROR [ChainService] chain read failed against sepolia: request timeout (code=TIMEOUT, version=6.17.0)
+[Nest] 25864  - 26/12/2026, 21:02:34   ERROR [ChainService] chain read failed against sepolia: request timeout (code=TIMEOUT, version=6.17.0)
+[Nest] 25864  - 26/12/2026, 21:02:39   ERROR [ChainService] chain read failed against sepolia: request timeout (code=TIMEOUT, version=6.17.0)
+[Nest] 25864  - 26/12/2026, 21:05:03   ERROR [ChainService] chain read failed against sepolia: request timeout (code=TIMEOUT, version=6.17.0)
+C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\web-app\backend:
+[ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL] @land-registry/backend@0.1.0 start: `nest start`
+Exit status 1

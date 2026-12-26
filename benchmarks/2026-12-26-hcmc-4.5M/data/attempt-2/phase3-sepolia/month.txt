@@ -1,0 +1,37 @@
+$ ts-node scripts/bench-replay-month.ts
+  imported 4750 replacement plots (REISSUE)
+  replaying 14,970 transfers + 4,750 revocations over 5 working day(s), signing via sign:root:sepolia
+$ hardhat run scripts/tools/signRoot.ts --network sepolia
+(node:3936) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+  day 1/5: 2994 transfer, 950 revoke, 0 issue in 1 round(s) (0 deferred) — queue 14247ms, draft 17946ms, confirm 334630ms, gas 108460895
+$ hardhat run scripts/tools/signRoot.ts --network sepolia
+  day 2/5: 2994 transfer, 950 revoke, 950 issue in 1 round(s) (0 deferred) — queue 23899ms, draft 17682ms, confirm 433743ms, gas 108449483
+$ hardhat run scripts/tools/signRoot.ts --network sepolia
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 2
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 2
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 2
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 2
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 2
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 2
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 2
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 2
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 2
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 2
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 2
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 2
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 2
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 2
+  [retry] eth_call: UND_ERR_CONNECT_TIMEOUT, attempt 2
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 3
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 3
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 3
+  [retry] eth_blockNumber: UND_ERR_CONNECT_TIMEOUT, attempt 3
+  [retry] eth_call: UND_ERR_CONNECT_TIMEOUT, attempt 2
+Error: POST /government/changesets/3/confirm → 503 {"message":"The registry could not reach the blockchain (sepolia). This is usually transient — retry in a few seconds.","error":"Service Unavailable","statusCode":503}
+    at call (C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\web-app\backend\scripts\bench-replay-month.ts:160:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async main (C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\web-app\backend\scripts\bench-replay-month.ts:480:7)
+C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\web-app\backend:
+[ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL] @land-registry/backend@0.1.0 bench:month: `ts-node scripts/bench-replay-month.ts`
+Exit status 1

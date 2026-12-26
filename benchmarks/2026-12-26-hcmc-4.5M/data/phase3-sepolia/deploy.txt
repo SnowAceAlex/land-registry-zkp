@@ -1,0 +1,27 @@
+$ hardhat run scripts/chain/deploy.ts --network sepolia
+network:   sepolia
+deployer:  0xc128Eb26F177BB6a3b4374A715be350887ED7726
+balance:   6.615464481829820624 ETH
+authority: 0xc128Eb26F177BB6a3b4374A715be350887ED7726
+attester:  0x55636981fA9f7b2c357025691C9a26B066dD25c8
+org name:  "So Nong nghiep va Moi truong TP.HCM"
+           → 0x606a40d3014538b34e93802e4ab0fa5ed21658b1413955982487f3083cea0a6e
+
+RootRegistry             0x1A98D9EF75fb28CdF617370888aeF832c67b21eC
+Groth16VerifierOwnership 0xdA727FAA5333E912eC0e321B004fA02F82E92BD4
+Groth16VerifierMortgage  0x5589e6437E56B6f59a07943842B7d736B23e542B
+Groth16VerifierTransfer  0x1d0E5B7DfE6A6f74cE4fA5154D6296831C8398bF
+LandRegistryVerifier     0x412cc7b7eb169B581D9fda1291848A3cbBdF8367
+
+STATE_AUTHORITY_ROLE + authorityInstitute anchored for 0xc128Eb26F177BB6a3b4374A715be350887ED7726
+ATTESTER_ROLE granted to 0x55636981fA9f7b2c357025691C9a26B066dD25c8
+
+deployment record → deployments\sepolia.json
+set NEXT_PUBLIC_CONTRACT_ADDRESS=0x1A98D9EF75fb28CdF617370888aeF832c67b21eC (RootRegistry) in .env for the frontend
+
+Optional Etherscan verification:
+  npx hardhat verify --network sepolia 0x1A98D9EF75fb28CdF617370888aeF832c67b21eC 0xc128Eb26F177BB6a3b4374A715be350887ED7726
+  npx hardhat verify --network sepolia 0xdA727FAA5333E912eC0e321B004fA02F82E92BD4  # Groth16VerifierOwnership
+  npx hardhat verify --network sepolia 0x5589e6437E56B6f59a07943842B7d736B23e542B  # Groth16VerifierMortgage
+  npx hardhat verify --network sepolia 0x1d0E5B7DfE6A6f74cE4fA5154D6296831C8398bF  # Groth16VerifierTransfer
+  npx hardhat verify --network sepolia 0x412cc7b7eb169B581D9fda1291848A3cbBdF8367 0x1A98D9EF75fb28CdF617370888aeF832c67b21eC 0xdA727FAA5333E912eC0e321B004fA02F82E92BD4 0x5589e6437E56B6f59a07943842B7d736B23e542B 0x1d0E5B7DfE6A6f74cE4fA5154D6296831C8398bF

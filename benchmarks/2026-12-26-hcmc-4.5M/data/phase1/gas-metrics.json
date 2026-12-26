@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-12-26T09:13:43.552Z",
+  "metrics": [
+    {
+      "circuit": "ownership",
+      "publishRootGas": "115651",
+      "verifyGas": "255216"
+    },
+    {
+      "circuit": "mortgage",
+      "publishRootGas": "115651",
+      "verifyGas": "262017"
+    },
+    {
+      "circuit": "transfer",
+      "publishRootGas": "115639",
+      "verifyGas": "267089"
+    }
+  ]
+}

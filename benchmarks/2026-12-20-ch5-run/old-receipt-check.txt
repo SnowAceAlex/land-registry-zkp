@@ -1,0 +1,12 @@
+plot 301, receipt of round 1; registry 0x0129d59266Ee76d66a028725e2deC0D62e5Ab6bA, now at round 3
+record hashes to the leaf of the receipt: true
+leaf leads to the root of the receipt: true
+same receipt with the area changed by 100 m2 still matches: false
+root of the receipt = rootHistory of that round: true | = latestRoot: false
+
+plot 301, receipt of round 2; registry 0x0129d59266Ee76d66a028725e2deC0D62e5Ab6bA, now at round 3
+record hashes to the leaf of the receipt: true
+leaf leads to the root of the receipt: true
+same receipt with the area changed by 100 m2 still matches: false
+root of the receipt = rootHistory of that round: true | = latestRoot: false
+

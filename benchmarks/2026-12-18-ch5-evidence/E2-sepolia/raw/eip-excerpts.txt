@@ -1,0 +1,28 @@
+# Nguyên văn từ eips.ethereum.org, đọc 2026-12-18T16:55:23Z
+
+## https://eips.ethereum.org/EIPS/eip-8037
+140:GAS_STORAGE_SET
+163:At transaction level, the user pays for both execution-gas and state-gas. The total gas cost of a transaction is the sum of both dimensions. In addition, the transaction gas limit set in EIP-7825 only applies to execution-gas, while state-gas is capped by tx.gas, which this proposal in turn caps at TX_MAX_TOTAL_GAS_LIMIT.
+164:At the block level, only the gas used in the bottleneck resource is considered when checking if the block is full and when updating the base fee for the next block. This gives a new meaning to the block’s gas limit and the block’s gas target: each now bounds the bottleneck resource (the dimension with the highest cumulative gas used) rather than a single combined gas counter.
+178:execution_gas_budget = TX_MAX_GAS_LIMIT - intrinsic_gas
+179:gas_left = min(execution_gas_budget, evm_gas)
+180:state_gas_reservoir = evm_gas - gas_left
+189:State-gas charges deduct from state_gas_reservoir first. When the reservoir is exhausted, the remainder deducts from gas_left and increments state_gas_from_gas_left by that remainder. State-gas charges increment evm_state_gas_used.
+297:gas_used = max(block_output.block_execution_gas_used, block_output.block_state_gas_used)
+310:Receipt cumulative_gas_used tracks the cumulative sum of tx_gas_used (post-refund, post-floor) across transactions, instead of the block’s gas_used. This means receipt[i].cumulative_gas_used - receipt[i-1].cumulative_gas_used equals the gas paid by transaction i.
+427:To solve this issue, we only apply this gas limit to execution gas, not state gas. Doing so does not weaken the intended scaling effect of EIP-7825, because execution gas meters all resources that benefit from parallelization. In particular, state growth does not: growing the state always requires writing to disk, an operation that can be parallelized, but crucially this part of the cost of a state growth operation has to be metered in execution gas, not state gas. In other words, any operation that grows the state should consume both execution gas and state gas, and the execution gas should fully account for all costs other than the long term effect of growing the state.
+
+## https://eips.ethereum.org/EIPS/eip-7825
+74:This proposal introduces a protocol-level cap on the maximum gas usage per transaction to 16,777,216 (2^24) gas. By implementing this limit, Ethereum can enhance its resilience against certain DoS vectors, improve network stability, and provide more predictability to transaction processing costs, especially in the context of increasing the gas limit.
+86:Enforce a protocol-level maximum of 16,777,216 gas (2^24) for any single transaction.
+87:This cap applies regardless of the block gas limit set by miners or validators.
+
+## https://eips.ethereum.org/EIPS/eip-7773
+52:📢 Last Call
+60:Last Call Deadline
+95:EIP-8037: State Creation Gas Cost Increase
+117:Sepolia
+119:1791294816 (2026-10-06 13:53:36 UTC)
+120:Hoodi
+122:1797361944 (2026-12-15 19:12:24 UTC)
+123:Mainnet

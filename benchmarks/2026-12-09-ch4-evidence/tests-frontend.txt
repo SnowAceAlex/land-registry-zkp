@@ -1,0 +1,15 @@
+$ pnpm --filter frontend run test
+$ vitest run
+
+ RUN  v5.0.0 D:/thesis/land-registry-zkp/web-app/frontend
+
+
+ Test Files  43 passed (43)
+      Tests  411 passed (411)
+   Start at  21:00:30
+   Duration  8.14s (import 65%, tests 24%, transform 10%, worker 1%)
+
+    Isolate  43 workers spawned · ~425ms startup each (spawn + environment, per file)
+             at least ~793ms faster with isolate: false — reuses workers across files instead of one per file
+
+exit=0 seconds=11

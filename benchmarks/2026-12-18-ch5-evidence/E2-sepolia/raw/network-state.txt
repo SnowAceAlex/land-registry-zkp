@@ -1,0 +1,40 @@
+{
+ "readAt": "2026-12-18T16:57:38.773Z",
+ "net": "mainnet",
+ "url": "https://ethereum-rpc.publicnode.com",
+ "block": 26658575,
+ "blockTime": "2026-12-18T16:57:35.000Z",
+ "glamsterdam": false,
+ "headerFieldsNew": [],
+ "gasLimit": 60000000,
+ "gasUsed": 16201041,
+ "baseFeeGwei": "0.3936",
+ "last1024Blocks": {
+  "baseFeeP10": "0.1582",
+  "baseFeeP50": "0.3722",
+  "baseFeeP90": "0.7820",
+  "tipP50": "0.0647"
+ }
+}
+{"net":"mainnet","url":"https://eth.llamarpc.com","error":"server response 525 <none>"}
+{
+ "readAt": "2026-12-18T16:57:40.280Z",
+ "net": "sepolia",
+ "url": "https://ethereum-sepolia-rpc.publicnode.com",
+ "block": 12364045,
+ "blockTime": "2026-12-18T16:57:36.000Z",
+ "glamsterdam": true,
+ "headerFieldsNew": [
+  "blockAccessListHash",
+  "slotNumber"
+ ],
+ "gasLimit": 199414639,
+ "gasUsed": 99673380,
+ "baseFeeGwei": "0.0002",
+ "last1024Blocks": {
+  "baseFeeP10": "0.0000",
+  "baseFeeP50": "0.0000",
+  "baseFeeP90": "0.0001",
+  "tipP50": "0.0200"
+ }
+}

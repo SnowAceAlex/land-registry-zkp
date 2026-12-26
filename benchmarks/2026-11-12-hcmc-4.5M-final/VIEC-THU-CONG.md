@@ -357,8 +357,8 @@ trần một chút, hoặc cho contract một khoảng lệch nhỏ. Code chưa 
 
 ## 9. Phía thesis (M7)
 
-- Gửi link các bài báo cho hai ước tính TP.HCM (2,5 triệu thửa; 4,5 triệu giấy chứng nhận). Trong thesis luôn viết là
-  ước tính.
+- Số liệu TP.HCM đã chốt ngày 16/11 và có nguồn: xem [`GIA-DINH-SO-LIEU.md`](GIA-DINH-SO-LIEU.md) (số nào trích được như
+  số công bố, số nào là giả định mô hình). Việc còn lại là tuỳ chọn: hỏi Sở xem "đăng ký biến động" có gồm thế chấp không.
 - Câu "tested end to end" trong abstract chỉ giữ sau khi xong M1 và M2.
 - Mỗi số trích trong Ch5 cần `% src:` trỏ vào file trong `benchmarks/2026-11-12-hcmc-4.5M-final/data/` (đã commit được).
 

@@ -1,0 +1,445 @@
+{
+  "kind": "month",
+  "at": "2026-12-26T12:56:34.312Z",
+  "assumptions": [
+    "every mutation modelled as a transfer (conservative upper bound)",
+    "transfer proofs measured separately by bench:prove, not generated here",
+    "no per-procedure transaction: the lock is the open request row, enforced by the status attestation (D82)",
+    "changed plots are every step-th plot of the register, so each day is spread over the whole id range",
+    "each revoked certificate is replaced the next day by a new one at id+1 with a lineage link (D83/D90)",
+    "follow-on rounds in the same day while the revocation cap defers some (max 10)"
+  ],
+  "transfers": 65868,
+  "revocations": 20890,
+  "days": 22,
+  "publishes": 22,
+  "totalGas": "545406014",
+  "peakRssMb": 346,
+  "perDay": [
+    {
+      "day": 1,
+      "transfers": 2994,
+      "revocations": 950,
+      "deferredRevocations": 0,
+      "issuances": 0,
+      "rounds": 2,
+      "queueMs": 18088,
+      "draftMs": 22414,
+      "signMs": 13612,
+      "confirmMs": 335519,
+      "gasUsed": "24804536",
+      "rootVersion": 3,
+      "txHash": "0x2c92e952163635769844a4e918199fe9b3e9d2ba3a7e2c579be242daf947f07e",
+      "txHashes": [
+        "0xd67361a05559378af735380ccba12e6f3eccacc530380f4f23f0df3ae83b3af8",
+        "0x2c92e952163635769844a4e918199fe9b3e9d2ba3a7e2c579be242daf947f07e"
+      ]
+    },
+    {
+      "day": 2,
+      "transfers": 2994,
+      "revocations": 950,
+      "deferredRevocations": 0,
+      "issuances": 950,
+      "rounds": 2,
+      "queueMs": 16237,
+      "draftMs": 18989,
+      "signMs": 15421,
+      "confirmMs": 431020,
+      "gasUsed": "24793148",
+      "rootVersion": 5,
+      "txHash": "0xafb4ae660133eb05c9a4060dc9bfb4d9639c9e32d25c837e5dfa25dc9b5438a4",
+      "txHashes": [
+        "0xaee9912413ed0a76b7c59e7b44e2143cac8496f949550988624efb0ad6b5e584",
+        "0xafb4ae660133eb05c9a4060dc9bfb4d9639c9e32d25c837e5dfa25dc9b5438a4"
+      ]
+    },
+    {
+      "day": 3,
+      "transfers": 2994,
+      "revocations": 950,
+      "deferredRevocations": 0,
+      "issuances": 950,
+      "rounds": 2,
+      "queueMs": 19641,
+      "draftMs": 27698,
+      "signMs": 18576,
+      "confirmMs": 433186,
+      "gasUsed": "24804572",
+      "rootVersion": 7,
+      "txHash": "0x75a0c3b7395d322dca97c25affd9eee75efb18aa75625184c307f5388ab9d69a",
+      "txHashes": [
+        "0x7cb3d00d60d4bbffa7cb773b4dd47342617e533debc06ea9133f58a831d034f5",
+        "0x75a0c3b7395d322dca97c25affd9eee75efb18aa75625184c307f5388ab9d69a"
+      ]
+    },
+    {
+      "day": 4,
+      "transfers": 2994,
+      "revocations": 950,
+      "deferredRevocations": 0,
+      "issuances": 950,
+      "rounds": 2,
+      "queueMs": 15642,
+      "draftMs": 19263,
+      "signMs": 12558,
+      "confirmMs": 430366,
+      "gasUsed": "24804512",
+      "rootVersion": 9,
+      "txHash": "0x399e8b922c13100d6bbeb008df7b54f16b40d4632041f7a20f67ac0002358a9f",
+      "txHashes": [
+        "0x8c33d7c6dc1bf55492da263f1c48b8c35a123675acf52305a82da7f08aa77d8e",
+        "0x399e8b922c13100d6bbeb008df7b54f16b40d4632041f7a20f67ac0002358a9f"
+      ]
+    },
+    {
+      "day": 5,
+      "transfers": 2994,
+      "revocations": 950,
+      "deferredRevocations": 0,
+      "issuances": 950,
+      "rounds": 2,
+      "queueMs": 20976,
+      "draftMs": 15590,
+      "signMs": 10113,
+      "confirmMs": 430072,
+      "gasUsed": "24804524",
+      "rootVersion": 11,
+      "txHash": "0x358dd14e5db1453ff56faec1294705859194078960487a71ece48dd0621202b4",
+      "txHashes": [
+        "0x09996cefa67a47f3b4b1df9160cdd6f4ee5fa1941c1c79654f309d6d275869bd",
+        "0x358dd14e5db1453ff56faec1294705859194078960487a71ece48dd0621202b4"
+      ]
+    },
+    {
+      "day": 6,
+      "transfers": 2994,
+      "revocations": 950,
+      "deferredRevocations": 0,
+      "issuances": 950,
+      "rounds": 2,
+      "queueMs": 17450,
+      "draftMs": 20079,
+      "signMs": 21199,
+      "confirmMs": 441238,
+      "gasUsed": "24804524",
+      "rootVersion": 13,
+      "txHash": "0x8be28a6df062a0c32ea4ec73cc16df471398aeb852fb57ce97fddfc792cecd37",
+      "txHashes": [
+        "0x7bd14d31b48c526947e9fb717b2d6cd7b09e2bd3a0d896fe5b495e1a7d158582",
+        "0x8be28a6df062a0c32ea4ec73cc16df471398aeb852fb57ce97fddfc792cecd37"
+      ]
+    },
+    {
+      "day": 7,
+      "transfers": 2994,
+      "revocations": 950,
+      "deferredRevocations": 0,
+      "issuances": 950,
+      "rounds": 2,
+      "queueMs": 20967,
+      "draftMs": 20042,
+      "signMs": 13337,
+      "confirmMs": 435295,
+      "gasUsed": "24804548",
+      "rootVersion": 15,
+      "txHash": "0x866c34e392d2c17304fad359d3722eebfd09be0068d2b62617e545e93b12f3b9",
+      "txHashes": [
+        "0xd11c52a100437c2f4c4fcef8e1fef9407620908777f3b1326b08ff6711342bd4",
+        "0x866c34e392d2c17304fad359d3722eebfd09be0068d2b62617e545e93b12f3b9"
+      ]
+    },
+    {
+      "day": 8,
+      "transfers": 2994,
+      "revocations": 950,
+      "deferredRevocations": 0,
+      "issuances": 950,
+      "rounds": 2,
+      "queueMs": 18339,
+      "draftMs": 15404,
+      "signMs": 17310,
+      "confirmMs": 429515,
+      "gasUsed": "24804536",
+      "rootVersion": 17,
+      "txHash": "0x1a9af4e02f8153b1d3303b11f71a59ba1055b4800a9226eb9ee55b3b6d728106",
+      "txHashes": [
+        "0x0267f07ffb51c816ebc80ec3800c2bf859e36487e0f6f0796700a901a2a22eef",
+        "0x1a9af4e02f8153b1d3303b11f71a59ba1055b4800a9226eb9ee55b3b6d728106"
+      ]
+    },
+    {
+      "day": 9,
+      "transfers": 2994,
+      "revocations": 950,
+      "deferredRevocations": 0,
+      "issuances": 950,
+      "rounds": 2,
+      "queueMs": 18367,
+      "draftMs": 19453,
+      "signMs": 18618,
+      "confirmMs": 430168,
+      "gasUsed": "24804548",
+      "rootVersion": 19,
+      "txHash": "0x2ba9b3a6dca20f254289716942291b13b3f603e28c0c167743bfd5d4cc308fdc",
+      "txHashes": [
+        "0xa9772661ec4be974665f230253b369636dd0667e9275f7384f5b7b8bfb52a40f",
+        "0x2ba9b3a6dca20f254289716942291b13b3f603e28c0c167743bfd5d4cc308fdc"
+      ]
+    },
+    {
+      "day": 10,
+      "transfers": 2994,
+      "revocations": 950,
+      "deferredRevocations": 0,
+      "issuances": 950,
+      "rounds": 2,
+      "queueMs": 19704,
+      "draftMs": 15880,
+      "signMs": 10446,
+      "confirmMs": 431498,
+      "gasUsed": "24804560",
+      "rootVersion": 21,
+      "txHash": "0x9d80e35481d868cd77375ffe5540e1eef66aa8109a65dd06cae426e352055067",
+      "txHashes": [
+        "0xe4c362a9dedb3008a80cc7e59b748e2b3eed0a2f66f2c4886f8f8f51ebcb9c3f",
+        "0x9d80e35481d868cd77375ffe5540e1eef66aa8109a65dd06cae426e352055067"
+      ]
+    },
+    {
+      "day": 11,
+      "transfers": 2994,
+      "revocations": 950,
+      "deferredRevocations": 0,
+      "issuances": 950,
+      "rounds": 2,
+      "queueMs": 16843,
+      "draftMs": 16140,
+      "signMs": 12826,
+      "confirmMs": 432013,
+      "gasUsed": "24804548",
+      "rootVersion": 23,
+      "txHash": "0xbf3614507232c13a0cd887f4aa6d4a2f41dac589ff47b3ddee051ad7ae2b1ff5",
+      "txHashes": [
+        "0xe41b5b96f7261a03edf15ee3a10c9c60775be2aaa4bafccd5d4fae4351431504",
+        "0xbf3614507232c13a0cd887f4aa6d4a2f41dac589ff47b3ddee051ad7ae2b1ff5"
+      ]
+    },
+    {
+      "day": 12,
+      "transfers": 2994,
+      "revocations": 950,
+      "deferredRevocations": 0,
+      "issuances": 950,
+      "rounds": 2,
+      "queueMs": 21022,
+      "draftMs": 15724,
+      "signMs": 10624,
+      "confirmMs": 434582,
+      "gasUsed": "24793136",
+      "rootVersion": 25,
+      "txHash": "0x860df2b6f950af144251f699d44eca5b3a22a79d09eab8622d7fd403478220f3",
+      "txHashes": [
+        "0x9f947e8357d31b037201d1c216b853974a18fadc949aea02891e564dd2a5485a",
+        "0x860df2b6f950af144251f699d44eca5b3a22a79d09eab8622d7fd403478220f3"
+      ]
+    },
+    {
+      "day": 13,
+      "transfers": 2994,
+      "revocations": 949,
+      "deferredRevocations": 0,
+      "issuances": 950,
+      "rounds": 2,
+      "queueMs": 21146,
+      "draftMs": 15786,
+      "signMs": 10217,
+      "confirmMs": 433566,
+      "gasUsed": "24778565",
+      "rootVersion": 27,
+      "txHash": "0x5d97801848002fb0b15c7e495a1e4fcee2c0a9967b24501ad60ec1ab648bd604",
+      "txHashes": [
+        "0x769f60d89150c19ce587e8fd4cddbaf6c02eeb089faa0023a5b482cd63f8b27f",
+        "0x5d97801848002fb0b15c7e495a1e4fcee2c0a9967b24501ad60ec1ab648bd604"
+      ]
+    },
+    {
+      "day": 14,
+      "transfers": 2994,
+      "revocations": 949,
+      "deferredRevocations": 0,
+      "issuances": 949,
+      "rounds": 2,
+      "queueMs": 25483,
+      "draftMs": 15920,
+      "signMs": 14582,
+      "confirmMs": 433227,
+      "gasUsed": "24778553",
+      "rootVersion": 29,
+      "txHash": "0xf6022454589bf39d22ffdc8fc78d6b2fd79ec73c87bdd7e94301eb17cf35384d",
+      "txHashes": [
+        "0xae5d208baf6de1205c6a90d6c432018b8d263011d82b0e3803382db7d3399978",
+        "0xf6022454589bf39d22ffdc8fc78d6b2fd79ec73c87bdd7e94301eb17cf35384d"
+      ]
+    },
+    {
+      "day": 15,
+      "transfers": 2994,
+      "revocations": 949,
+      "deferredRevocations": 0,
+      "issuances": 949,
+      "rounds": 2,
+      "queueMs": 15758,
+      "draftMs": 15817,
+      "signMs": 10967,
+      "confirmMs": 441197,
+      "gasUsed": "24778577",
+      "rootVersion": 31,
+      "txHash": "0x163ebb564815f48ba58afc014cc688d4e8ef987a96efb6b8afe061b1fa29b8c2",
+      "txHashes": [
+        "0x0c96e109a850e812083d9c59b4f7bd8b1519bb2622e0878381a65da9e0d2a707",
+        "0x163ebb564815f48ba58afc014cc688d4e8ef987a96efb6b8afe061b1fa29b8c2"
+      ]
+    },
+    {
+      "day": 16,
+      "transfers": 2994,
+      "revocations": 949,
+      "deferredRevocations": 0,
+      "issuances": 949,
+      "rounds": 2,
+      "queueMs": 16241,
+      "draftMs": 15957,
+      "signMs": 14184,
+      "confirmMs": 431605,
+      "gasUsed": "24778589",
+      "rootVersion": 33,
+      "txHash": "0x4a1df0fabca90d2f49e57fb4dff4aec5bb22af38fa459e6c993b555f1cbd604c",
+      "txHashes": [
+        "0x8f2c1f2da5483ba214f06859a246ff754b9b222850a1427e1824614ea0463bd1",
+        "0x4a1df0fabca90d2f49e57fb4dff4aec5bb22af38fa459e6c993b555f1cbd604c"
+      ]
+    },
+    {
+      "day": 17,
+      "transfers": 2994,
+      "revocations": 949,
+      "deferredRevocations": 0,
+      "issuances": 949,
+      "rounds": 2,
+      "queueMs": 28162,
+      "draftMs": 15677,
+      "signMs": 17836,
+      "confirmMs": 434536,
+      "gasUsed": "24778565",
+      "rootVersion": 35,
+      "txHash": "0x185b71d0585b398d763a0f33c6ae8719d53552cf120b8fe51a9d99a6c243192d",
+      "txHashes": [
+        "0xfe13270a69c4360a49bcac9fa72ebc9753f12ac25452836aca69557befd96e03",
+        "0x185b71d0585b398d763a0f33c6ae8719d53552cf120b8fe51a9d99a6c243192d"
+      ]
+    },
+    {
+      "day": 18,
+      "transfers": 2994,
+      "revocations": 949,
+      "deferredRevocations": 0,
+      "issuances": 949,
+      "rounds": 2,
+      "queueMs": 23114,
+      "draftMs": 15588,
+      "signMs": 12154,
+      "confirmMs": 437360,
+      "gasUsed": "24778601",
+      "rootVersion": 37,
+      "txHash": "0xfc5b2a8c02e20b921fc3c6035312408e1fd82ec15d68d1da18b2a78f23c5f251",
+      "txHashes": [
+        "0x09c15ec5ac4a608dd9b1d788ae56fd801432116abcf7326ef6029932a9caa985",
+        "0xfc5b2a8c02e20b921fc3c6035312408e1fd82ec15d68d1da18b2a78f23c5f251"
+      ]
+    },
+    {
+      "day": 19,
+      "transfers": 2994,
+      "revocations": 949,
+      "deferredRevocations": 0,
+      "issuances": 949,
+      "rounds": 2,
+      "queueMs": 24283,
+      "draftMs": 20851,
+      "signMs": 18608,
+      "confirmMs": 434178,
+      "gasUsed": "24767189",
+      "rootVersion": 39,
+      "txHash": "0x63d08f569b0c8a9125fc0276df2dd7f76b6baa2ee27b8b96cd4149e83a8ff696",
+      "txHashes": [
+        "0x05b35d5697ea8b70b124224d084587e84c5b297420fb84947cee6b9abaa94758",
+        "0x63d08f569b0c8a9125fc0276df2dd7f76b6baa2ee27b8b96cd4149e83a8ff696"
+      ]
+    },
+    {
+      "day": 20,
+      "transfers": 2994,
+      "revocations": 949,
+      "deferredRevocations": 0,
+      "issuances": 949,
+      "rounds": 2,
+      "queueMs": 24232,
+      "draftMs": 15932,
+      "signMs": 22299,
+      "confirmMs": 433389,
+      "gasUsed": "24778541",
+      "rootVersion": 41,
+      "txHash": "0x1bdcca52840988b6a7e56fd3cd623945b982014ccf1cd40bfac642777195bf1a",
+      "txHashes": [
+        "0xad81bc2d0c2908759e871d90def27d9403ac8f7189b28dcd227579d766502004",
+        "0x1bdcca52840988b6a7e56fd3cd623945b982014ccf1cd40bfac642777195bf1a"
+      ]
+    },
+    {
+      "day": 21,
+      "transfers": 2994,
+      "revocations": 949,
+      "deferredRevocations": 0,
+      "issuances": 949,
+      "rounds": 2,
+      "queueMs": 23776,
+      "draftMs": 15994,
+      "signMs": 16772,
+      "confirmMs": 435271,
+      "gasUsed": "24778589",
+      "rootVersion": 43,
+      "txHash": "0x3efb02fdcac232f176032768eca89da0a731af7fae169f7d79b16540892ce150",
+      "txHashes": [
+        "0xee72cae3fbf373e92eb30b219dc0108c8fea0d313725b434d42907b0fc4d6383",
+        "0x3efb02fdcac232f176032768eca89da0a731af7fae169f7d79b16540892ce150"
+      ]
+    },
+    {
+      "day": 22,
+      "transfers": 2994,
+      "revocations": 949,
+      "deferredRevocations": 0,
+      "issuances": 949,
+      "rounds": 2,
+      "queueMs": 15905,
+      "draftMs": 16100,
+      "signMs": 10192,
+      "confirmMs": 434839,
+      "gasUsed": "24778553",
+      "rootVersion": 45,
+      "txHash": "0x7df05038e966630520bd37dd5b707e68d05d680049c612391bf7c83ba439e3d5",
+      "txHashes": [
+        "0x06080578d7a72635ddb5cb47cd928dc9270d483233f522096f625c60eedf14ac",
+        "0x7df05038e966630520bd37dd5b707e68d05d680049c612391bf7c83ba439e3d5"
+      ]
+    }
+  ],
+  "machine": {
+    "platform": "win32",
+    "arch": "x64",
+    "cpus": 16,
+    "totalMemGb": 15,
+    "node": "v24.11.0"
+  }
+}

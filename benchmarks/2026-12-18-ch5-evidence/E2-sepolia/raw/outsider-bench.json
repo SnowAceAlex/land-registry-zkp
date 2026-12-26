@@ -1,0 +1,161 @@
+{
+ "address": "0xC7848D47591055d4FE93468b0e2Fb0590F8C91aa",
+ "rpc": "https://sepolia.gateway.tenderly.co",
+ "readAt": "2026-12-18T17:03:15.811Z",
+ "perEvent": {
+  "RoleGranted": 3,
+  "AuthorityRegistered": 1,
+  "RootPublished": 6,
+  "PropertyRevoked": 4750
+ },
+ "table": [
+  {
+   "version": 1,
+   "root": "0x03c5e3e0d6a1d6aaf4f62929ad1e913757c43c19835e97821a5761c5ebf45b01",
+   "publisher": "0xc128Eb26F177BB6a3b4374A715be350887ED7726",
+   "time": "2026-11-12T13:48:00Z",
+   "block": 12119243,
+   "revocations": 0,
+   "reasonCodes": {},
+   "tx": "0x3a09b5cb42d62572eb5146c0254b902be09acd5c7ecbe3e5d94e146e4a62c785"
+  },
+  {
+   "version": 2,
+   "root": "0x2538cfab51f7aa1a02ab1b4d3394594c4f235c9556790a24e4efeb85e90465b3",
+   "publisher": "0xc128Eb26F177BB6a3b4374A715be350887ED7726",
+   "time": "2026-11-12T13:49:48Z",
+   "block": 12119252,
+   "revocations": 950,
+   "reasonCodes": {
+    "2": 950
+   },
+   "tx": "0xedc28857112c0cd69205b12778592f21e0ee6df22e767f2f1dc39187bb272568"
+  },
+  {
+   "version": 3,
+   "root": "0x2438ec129006cb1a30493e85f6f2557dfe0295c2728803d305e71c6b99d98656",
+   "publisher": "0xc128Eb26F177BB6a3b4374A715be350887ED7726",
+   "time": "2026-11-12T13:56:48Z",
+   "block": 12119286,
+   "revocations": 950,
+   "reasonCodes": {
+    "2": 950
+   },
+   "tx": "0x4b919c6c8bd8b753238f7644b8608c3ddf50c4962c46c295be0223786f4cd997"
+  },
+  {
+   "version": 4,
+   "root": "0x137e7eaeaa465730cc32f85070d2612a72c9fd00f6c9a7f0f0198e56ffd96376",
+   "publisher": "0xc128Eb26F177BB6a3b4374A715be350887ED7726",
+   "time": "2026-11-12T14:06:00Z",
+   "block": 12119331,
+   "revocations": 950,
+   "reasonCodes": {
+    "2": 950
+   },
+   "tx": "0xa09198eca07271e84512b0d47f8da91b614f64d395833ad3d3b41ff40c935fd9"
+  },
+  {
+   "version": 5,
+   "root": "0x2bd1b628f27f7eed2610615d68a973f2400bc4dc51e009b779984d13ad046de2",
+   "publisher": "0xc128Eb26F177BB6a3b4374A715be350887ED7726",
+   "time": "2026-11-12T14:15:00Z",
+   "block": 12119376,
+   "revocations": 950,
+   "reasonCodes": {
+    "2": 950
+   },
+   "tx": "0xd15945c70a9c91d7a0ccb1ca236b35f3c3899566b5d65f5844ec7e0491c5d529"
+  },
+  {
+   "version": 6,
+   "root": "0x26e498024450c06c7d2c3bd259105441e681623d0793d93f40b31bf99d3db412",
+   "publisher": "0xc128Eb26F177BB6a3b4374A715be350887ED7726",
+   "time": "2026-11-12T14:23:48Z",
+   "block": 12119420,
+   "revocations": 950,
+   "reasonCodes": {
+    "2": 950
+   },
+   "tx": "0xd49ffd472d56b712c8774facafc052754b0a20c1ea1256518eb871d07a40a2cb"
+  }
+ ],
+ "checks": [
+  {
+   "ok": true,
+   "text": "RootPublished covers every version 1..6"
+  },
+  {
+   "ok": true,
+   "text": "each event names the root of the version before it"
+  },
+  {
+   "ok": true,
+   "text": "rootHistory(v) = root in the event, for all 6 versions"
+  },
+  {
+   "ok": true,
+   "text": "latestRoot = root of the last event"
+  },
+  {
+   "ok": true,
+   "text": "each PropertyRevoked is in the transaction that published its version"
+  },
+  {
+   "ok": true,
+   "text": "no plot is revoked twice (4750 events, 4750 plots)"
+  },
+  {
+   "ok": true,
+   "text": "isRevoked(id) = true for all 4750 revoked plots"
+  },
+  {
+   "ok": true,
+   "text": "isRevoked(id) = false for 4750 neighbouring ids with no event"
+  },
+  {
+   "ok": true,
+   "text": "authorityInstitute = hash in AuthorityRegistered"
+  },
+  {
+   "ok": true,
+   "text": "authorityInstitute = keccak256(\"So Tai nguyen va Moi truong TP.HCM\")"
+  },
+  {
+   "ok": true,
+   "text": "every publisher is a registered authority"
+  },
+  {
+   "ok": true,
+   "text": "merkle_roots (5 rows) = version, root and transaction on the chain"
+  },
+  {
+   "ok": true,
+   "text": "published revocations in the database (4750) = PropertyRevoked events (id, version, reason code, detail hash)"
+  },
+  {
+   "ok": true,
+   "text": "plot 298225: every event has the version and transaction of a root on the chain"
+  },
+  {
+   "ok": true,
+   "text": "plot 298225: no revocation on either side"
+  },
+  {
+   "ok": true,
+   "text": "plot 5473: every event has the version and transaction of a root on the chain"
+  },
+  {
+   "ok": true,
+   "text": "plot 5473: the chain shows the same revocation"
+  },
+  {
+   "ok": true,
+   "text": "plot 2738: every event has the version and transaction of a root on the chain"
+  },
+  {
+   "ok": true,
+   "text": "plot 2738: no revocation on either side"
+  }
+ ]
+}

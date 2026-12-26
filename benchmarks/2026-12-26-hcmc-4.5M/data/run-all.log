@@ -1,0 +1,18 @@
+[16:40:30] deploy the contracts (sepolia)
+[16:42:10] publish the genesis root
+[16:42:24] start the back end
+[16:42:49] replay 5 working days
+[16:59:11] FAILED: bench:month
+STAGE sepolia FAILED
+[16:59:13] start node
+[16:59:17] deploy the contracts (hardhat)
+[16:59:22] publish the genesis root
+[16:59:27] start the back end
+[16:59:41] replay 22 working days
+[19:56:34] gas of every round, from the receipts
+{"rounds":44,"totalGas":545406014,"minRound":9359407,"maxRound":15414898,"allOk":true,"feeEth":0.06389229239770207,"deployContractsGas":3030641,"deployed":5}
+[19:56:40] confirm breakdown
+[19:57:34] proof load
+[20:04:43] check sampled paths against the root on the chain
+[20:05:55] STAGE hardhat DONE
+ALL STAGES FINISHED 20:05:55

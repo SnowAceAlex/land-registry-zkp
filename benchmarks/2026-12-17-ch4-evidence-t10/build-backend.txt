@@ -1,0 +1,3 @@
+$ pnpm --filter backend run build
+$ nest build
+exit=0 seconds=16

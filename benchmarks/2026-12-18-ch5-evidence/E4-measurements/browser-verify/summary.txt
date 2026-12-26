@@ -1,0 +1,3 @@
+ownership [["cold",1746,1962]]
+mortgage [["cold",1221,1383]]
+transfer [["cold",1867,2904]]

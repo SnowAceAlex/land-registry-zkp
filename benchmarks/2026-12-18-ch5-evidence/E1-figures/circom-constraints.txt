@@ -1,0 +1,28 @@
+== mp24.circom
+non-linear constraints: 5880
+linear constraints: 6625
+public inputs: 0
+private inputs: 50
+wires: 12531
+labels: 18629
+== mp25.circom
+non-linear constraints: 6125
+linear constraints: 6901
+public inputs: 0
+private inputs: 52
+wires: 13053
+labels: 19405
+== pos.circom
+non-linear constraints: 243
+linear constraints: 274
+public inputs: 0
+private inputs: 2
+wires: 520
+labels: 768
+== sha.circom
+non-linear constraints: 59313
+linear constraints: 3215
+public inputs: 0
+private inputs: 512
+wires: 62417
+labels: 408529

@@ -1,0 +1,148 @@
+{
+ "summary": {
+  "rounds": 5,
+  "totalGas": 542293051,
+  "minRound": 108449483,
+  "maxRound": 108460907,
+  "allOk": true,
+  "feeEth": 0.0542293051,
+  "deployContractsGas": 20614779,
+  "deployed": 5
+ },
+ "rows": [
+  {
+   "day": 0,
+   "tx": "0xffc125f388f52538870446c6cf3004470b0a230bd69492037bab179e5f1dc85c",
+   "block": 12416620,
+   "gasUsed": 461531,
+   "logs": 1,
+   "status": "0x1",
+   "selector": "0xc56786d8",
+   "inputBytes": 36,
+   "effectiveGasPriceWei": "100000000",
+   "baseFeeWei": "37",
+   "feeEth": "0.0000461531",
+   "blockGasUsed": 85873583,
+   "blockGasLimit": 200000000
+  },
+  {
+   "day": 1,
+   "tx": "0x2c67cd9ef86894a69235efa789b92305d6ff0dc8d09cd8e3a1ba6f4ba8f105bb",
+   "block": 12416627,
+   "gasUsed": 108460895,
+   "logs": 951,
+   "status": "0x1",
+   "selector": "0x6bdf6762",
+   "inputBytes": 91428,
+   "effectiveGasPriceWei": "100000000",
+   "baseFeeWei": "38",
+   "feeEth": "0.0108460895",
+   "blockGasUsed": 180962280,
+   "blockGasLimit": 200000000
+  },
+  {
+   "day": 2,
+   "tx": "0xd30130a01a2248870e66e2f99da3f1f3ce225c78e3fc26b86f9a0a6cdc02f875",
+   "block": 12416656,
+   "gasUsed": 108449483,
+   "logs": 951,
+   "status": "0x1",
+   "selector": "0x6bdf6762",
+   "inputBytes": 91428,
+   "effectiveGasPriceWei": "100000000",
+   "baseFeeWei": "39",
+   "feeEth": "0.0108449483",
+   "blockGasUsed": 166687380,
+   "blockGasLimit": 200000000
+  },
+  {
+   "day": 3,
+   "tx": "0x9a0eacf787c0487a395e9b156b9a370b14f90b0215fb48ea6cd38e3b084c017c",
+   "block": 12416696,
+   "gasUsed": 108460883,
+   "logs": 951,
+   "status": "0x1",
+   "selector": "0x6bdf6762",
+   "inputBytes": 91428,
+   "effectiveGasPriceWei": "100000000",
+   "baseFeeWei": "40",
+   "feeEth": "0.0108460883",
+   "blockGasUsed": 151442460,
+   "blockGasLimit": 200000000
+  },
+  {
+   "day": 4,
+   "tx": "0xf778354c172b547133b4051d770a049996ad36de0b3a84e8d3252b2d64db4f31",
+   "block": 12416738,
+   "gasUsed": 108460907,
+   "logs": 951,
+   "status": "0x1",
+   "selector": "0x6bdf6762",
+   "inputBytes": 91428,
+   "effectiveGasPriceWei": "100000000",
+   "baseFeeWei": "52",
+   "feeEth": "0.0108460907",
+   "blockGasUsed": 150582600,
+   "blockGasLimit": 199999428
+  },
+  {
+   "day": 5,
+   "tx": "0x360fb4a37fa9207e9b774e84939c123b4fdba6ece64b06f80f83b74f166d5284",
+   "block": 12416780,
+   "gasUsed": 108460883,
+   "logs": 951,
+   "status": "0x1",
+   "selector": "0x6bdf6762",
+   "inputBytes": 91428,
+   "effectiveGasPriceWei": "100000000",
+   "baseFeeWei": "52",
+   "feeEth": "0.0108460883",
+   "blockGasUsed": 124289550,
+   "blockGasLimit": 199803927
+  }
+ ],
+ "deploy": [
+  {
+   "block": 12416612,
+   "tx": "0x69b2a380a9455a4600de4f30b38feca5a6333ab9f67215d249971434ed15eb4e",
+   "gasUsed": 4860941,
+   "contract": "0x1a98d9ef75fb28cdf617370888aef832c67b21ec"
+  },
+  {
+   "block": 12416613,
+   "tx": "0x4b14690530da7ff4599c895a951c3e98f19d4ec298b5ff2e00791e2dcfdd6126",
+   "gasUsed": 2737714,
+   "contract": "0xda727faa5333e912ec0e321b004fa02f82e92bd4"
+  },
+  {
+   "block": 12416614,
+   "tx": "0xa7a18b32da5bf8aa39cecd36f7d1aee7ae17c9bfe86fe26f21a2647c07a87ab5",
+   "gasUsed": 2873768,
+   "contract": "0x5589e6437e56b6f59a07943842b7d736b23e542b"
+  },
+  {
+   "block": 12416615,
+   "tx": "0xb9eff4971c695bdd51f45f2d8f0c4688c48a81b3a40f822767bc981863f8b277",
+   "gasUsed": 3161338,
+   "contract": "0x1d0e5b7dfe6a6f74ce4fa5154d6296831c8398bf"
+  },
+  {
+   "block": 12416616,
+   "tx": "0xbeabc0ce100ccbe033c4d10eb5308620b0049f829798d969c960acca8e748138",
+   "gasUsed": 6981018,
+   "contract": "0x412cc7b7eb169b581d9fda1291848a3cbbdf8367"
+  },
+  {
+   "block": 12416617,
+   "tx": "0x6ff02aeb3ef0365f5fb0dd0b728e454e2bf476e2defbe703120db47f56172c9c",
+   "gasUsed": 243017,
+   "contract": null
+  },
+  {
+   "block": 12416618,
+   "tx": "0x79d3e6e81931fa576986fad3534ecca0dab0c5abd0aac93b2228893be213a53d",
+   "gasUsed": 133527,
+   "contract": null
+  }
+ ]
+}

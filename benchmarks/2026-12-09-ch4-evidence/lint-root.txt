@@ -1,0 +1,13 @@
+$ pnpm run lint
+$ eslint blockchain web-app/backend
+
+D:\thesis\land-registry-zkp\blockchain\scripts\bench\treeCheck.ts
+  34:72  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\thesis\land-registry-zkp\web-app\backend\scripts\bench-draft-breakdown.ts
+  27:26  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  42:51  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+✖ 3 problems (0 errors, 3 warnings)
+
+exit=0 seconds=13

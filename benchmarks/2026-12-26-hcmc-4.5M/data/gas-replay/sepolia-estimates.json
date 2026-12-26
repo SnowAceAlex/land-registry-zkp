@@ -1,0 +1,52 @@
+{
+ "block": 12415437,
+ "at": "2026-12-26T09:07:35.933Z",
+ "rows": [
+  {
+   "design": "struct (18/10)",
+   "revocations": 0,
+   "gas": 170248
+  },
+  {
+   "design": "struct (18/10)",
+   "revocations": 1,
+   "gas": 619906
+  },
+  {
+   "design": "struct (18/10)",
+   "revocations": 50,
+   "gas": 22568735
+  },
+  {
+   "design": "struct (18/10)",
+   "revocations": 150,
+   "gas": 67362735
+  },
+  {
+   "design": "bitmap (D91, 20/12)",
+   "revocations": 0,
+   "gas": 170270
+  },
+  {
+   "design": "bitmap (D91, 20/12)",
+   "revocations": 1,
+   "gas": 286889
+  },
+  {
+   "design": "bitmap (D91, 20/12)",
+   "revocations": 50,
+   "gas": 5916705
+  },
+  {
+   "design": "bitmap (D91, 20/12)",
+   "revocations": 150,
+   "gas": 17406129
+  }
+ ],
+ "struct (18/10)": {
+  "perRevocation": 447940
+ },
+ "bitmap (D91, 20/12)": {
+  "perRevocation": 114894
+ }
+}

@@ -1,0 +1,77 @@
+$ ts-node scripts/bench-replay-month.ts
+  imported 20890 replacement plots (REISSUE)
+  replaying 65,868 transfers + 20,890 revocations over 22 working day(s), signing via sign:root
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+(node:26656) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 1/22: 2994 transfer, 950 revoke, 0 issue in 2 round(s) (0 deferred) — queue 18088ms, draft 22414ms, confirm 335519ms, gas 24804536
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 2/22: 2994 transfer, 950 revoke, 950 issue in 2 round(s) (0 deferred) — queue 16237ms, draft 18989ms, confirm 431020ms, gas 24793148
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 3/22: 2994 transfer, 950 revoke, 950 issue in 2 round(s) (0 deferred) — queue 19641ms, draft 27698ms, confirm 433186ms, gas 24804572
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 4/22: 2994 transfer, 950 revoke, 950 issue in 2 round(s) (0 deferred) — queue 15642ms, draft 19263ms, confirm 430366ms, gas 24804512
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 5/22: 2994 transfer, 950 revoke, 950 issue in 2 round(s) (0 deferred) — queue 20976ms, draft 15590ms, confirm 430072ms, gas 24804524
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 6/22: 2994 transfer, 950 revoke, 950 issue in 2 round(s) (0 deferred) — queue 17450ms, draft 20079ms, confirm 441238ms, gas 24804524
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 7/22: 2994 transfer, 950 revoke, 950 issue in 2 round(s) (0 deferred) — queue 20967ms, draft 20042ms, confirm 435295ms, gas 24804548
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 8/22: 2994 transfer, 950 revoke, 950 issue in 2 round(s) (0 deferred) — queue 18339ms, draft 15404ms, confirm 429515ms, gas 24804536
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 9/22: 2994 transfer, 950 revoke, 950 issue in 2 round(s) (0 deferred) — queue 18367ms, draft 19453ms, confirm 430168ms, gas 24804548
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 10/22: 2994 transfer, 950 revoke, 950 issue in 2 round(s) (0 deferred) — queue 19704ms, draft 15880ms, confirm 431498ms, gas 24804560
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 11/22: 2994 transfer, 950 revoke, 950 issue in 2 round(s) (0 deferred) — queue 16843ms, draft 16140ms, confirm 432013ms, gas 24804548
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 12/22: 2994 transfer, 950 revoke, 950 issue in 2 round(s) (0 deferred) — queue 21022ms, draft 15724ms, confirm 434582ms, gas 24793136
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 13/22: 2994 transfer, 949 revoke, 950 issue in 2 round(s) (0 deferred) — queue 21146ms, draft 15786ms, confirm 433566ms, gas 24778565
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 14/22: 2994 transfer, 949 revoke, 949 issue in 2 round(s) (0 deferred) — queue 25483ms, draft 15920ms, confirm 433227ms, gas 24778553
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 15/22: 2994 transfer, 949 revoke, 949 issue in 2 round(s) (0 deferred) — queue 15758ms, draft 15817ms, confirm 441197ms, gas 24778577
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 16/22: 2994 transfer, 949 revoke, 949 issue in 2 round(s) (0 deferred) — queue 16241ms, draft 15957ms, confirm 431605ms, gas 24778589
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 17/22: 2994 transfer, 949 revoke, 949 issue in 2 round(s) (0 deferred) — queue 28162ms, draft 15677ms, confirm 434536ms, gas 24778565
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 18/22: 2994 transfer, 949 revoke, 949 issue in 2 round(s) (0 deferred) — queue 23114ms, draft 15588ms, confirm 437360ms, gas 24778601
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 19/22: 2994 transfer, 949 revoke, 949 issue in 2 round(s) (0 deferred) — queue 24283ms, draft 20851ms, confirm 434178ms, gas 24767189
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 20/22: 2994 transfer, 949 revoke, 949 issue in 2 round(s) (0 deferred) — queue 24232ms, draft 15932ms, confirm 433389ms, gas 24778541
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 21/22: 2994 transfer, 949 revoke, 949 issue in 2 round(s) (0 deferred) — queue 23776ms, draft 15994ms, confirm 435271ms, gas 24778589
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+$ hardhat run scripts/tools/signRoot.ts --network localhost
+  day 22/22: 2994 transfer, 949 revoke, 949 issue in 2 round(s) (0 deferred) — queue 15905ms, draft 16100ms, confirm 434839ms, gas 24778553
+
+  publishes : 22
+  total gas : 545,406,014
+  confirm   : p50 433389ms, max 441238ms
+  peak RSS  : 346 MB
+  report    : C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\blockchain\bench\results\2026-12-26T09-59-56-211Z

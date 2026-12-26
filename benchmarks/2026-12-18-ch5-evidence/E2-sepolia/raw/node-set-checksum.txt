@@ -1,0 +1,3 @@
+# 2026-12-19T01:03:47Z select count(*), sum(hashtextextended(height||':'||index||':'||hash, 0)::numeric), sum(hashtextextended(height||':'||index||':'||hash, 1)::numeric) from merkle_nodes
+land_registry_bench_final_sepolia|15747155|31849418002797343566673|4796672512230541584545
+land_registry_ch5_e2|15747155|31849418002797343566673|4796672512230541584545

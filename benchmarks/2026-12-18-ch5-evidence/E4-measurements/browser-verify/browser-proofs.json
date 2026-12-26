@@ -1,0 +1,578 @@
+{
+  "at": "2026-12-19T02:25:28.302Z",
+  "browser": "Chrome 159.0.8154.110",
+  "machine": {
+    "cpu": "AMD Ryzen 7 6800HS with Radeon Graphics",
+    "threads": 16,
+    "ramGb": 15
+  },
+  "note": "cold = new browser profile, artifacts fetched from localhost; warm = same page again, HTTP cache filled",
+  "ownership": {
+    "type": "ownership",
+    "propertyId": "10946",
+    "runs": [
+      {
+        "run": "cold",
+        "proveMs": 1746,
+        "clickToResultMs": 1962
+      }
+    ],
+    "requests": {
+      "GET http://localhost:3000 (page and static files)": 58,
+      "GET http://localhost:3001/api/proof/10946": 1,
+      "GET http://localhost:3001/api/proof/10946/attestation": 2,
+      "POST https://ethereum-sepolia-rpc.publicnode.com/ eth_call": 3
+    },
+    "external": [
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/proof/10946",
+        "query": "",
+        "fields": [],
+        "bytes": 412
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/proof/10946/attestation",
+        "query": "",
+        "fields": [],
+        "bytes": 424
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 555
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 555
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 555
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/proof/10946/attestation",
+        "query": "",
+        "fields": [],
+        "bytes": 424
+      }
+    ],
+    "secretInRequests": 0,
+    "hiddenFieldsSearched": [
+      "address",
+      "certificateSerial",
+      "bookEntryNumber"
+    ],
+    "hiddenInRequests": []
+  },
+  "verifyOwnership": {
+    "totalMs": 2440,
+    "verifyWorkerMs": [
+      406
+    ],
+    "verdict": [
+      "Verdict: Valid (Accepted)",
+      "Passed",
+      "Passed",
+      "Passed",
+      "Passed",
+      "Passed"
+    ],
+    "requests": {
+      "GET http://localhost:3000 (page and static files)": 48,
+      "POST https://ethereum-sepolia-rpc.publicnode.com/ eth_call": 7
+    },
+    "external": [
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 555
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 555
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 555
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 619
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 555
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 683
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 1707
+      }
+    ],
+    "toRegistryServer": 0,
+    "transactions": 0
+  },
+  "mortgage": {
+    "type": "mortgage",
+    "propertyId": "10946",
+    "runs": [
+      {
+        "run": "cold",
+        "proveMs": 1221,
+        "clickToResultMs": 1383
+      }
+    ],
+    "requests": {
+      "GET http://localhost:3000 (page and static files)": 58,
+      "GET http://localhost:3001/api/proof/10946": 1,
+      "GET http://localhost:3001/api/proof/10946/attestation": 2,
+      "POST https://ethereum-sepolia-rpc.publicnode.com/ eth_call": 3
+    },
+    "external": [
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/proof/10946",
+        "query": "",
+        "fields": [],
+        "bytes": 412
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/proof/10946/attestation",
+        "query": "",
+        "fields": [],
+        "bytes": 424
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 555
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 555
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 555
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/proof/10946/attestation",
+        "query": "",
+        "fields": [],
+        "bytes": 424
+      }
+    ],
+    "secretInRequests": 0,
+    "hiddenFieldsSearched": [
+      "address",
+      "certificateSerial",
+      "bookEntryNumber"
+    ],
+    "hiddenInRequests": []
+  },
+  "verifyMortgage": {
+    "totalMs": 2404,
+    "verifyWorkerMs": [
+      326
+    ],
+    "verdict": [
+      "Verdict: Valid (Accepted)",
+      "Passed",
+      "Passed",
+      "Passed",
+      "Passed",
+      "Passed"
+    ],
+    "requests": {
+      "GET http://localhost:3000 (page and static files)": 48,
+      "POST https://ethereum-sepolia-rpc.publicnode.com/ eth_call": 7
+    },
+    "external": [
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 555
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 555
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 555
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 619
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 555
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 683
+      },
+      {
+        "method": "POST",
+        "origin": "https://ethereum-sepolia-rpc.publicnode.com",
+        "path": "/",
+        "query": "",
+        "rpc": [
+          "eth_call"
+        ],
+        "fields": [],
+        "bytes": 1771
+      }
+    ],
+    "toRegistryServer": 0,
+    "transactions": 0
+  },
+  "transfer": {
+    "type": "transfer",
+    "runs": [
+      {
+        "run": "cold",
+        "proveMs": 1867,
+        "clickToResultMs": 2904
+      }
+    ],
+    "requests": {
+      "GET http://localhost:3000 (page and static files)": 148,
+      "HEAD http://localhost:3000 (page and static files)": 2,
+      "POST https://pulse.walletconnect.org/e": 2,
+      "GET https://api.web3modal.org/appkit/v1/config": 2,
+      "GET http://localhost:3001/api/government/me": 4,
+      "GET http://localhost:3001/api/government/status": 2,
+      "GET http://localhost:3001/api/government/drafts/open": 2,
+      "GET http://localhost:3001/api/government/operations/overview": 1,
+      "GET http://localhost:3001/api/government/operations/offices": 1,
+      "GET http://localhost:3001/api/transfers": 2,
+      "GET http://localhost:3001/api/government/properties/25310": 1,
+      "POST http://localhost:3001/api/transfers/preview": 1,
+      "POST http://localhost:3001/api/transfers": 1
+    },
+    "external": [
+      {
+        "method": "POST",
+        "origin": "https://pulse.walletconnect.org",
+        "path": "/e",
+        "query": "?projectId=<removed>&st=appkit&sv=html-core-1.7.8",
+        "fields": [
+          "eventId",
+          "url",
+          "domain",
+          "timestamp",
+          "props"
+        ],
+        "bytes": 1180
+      },
+      {
+        "method": "GET",
+        "origin": "https://api.web3modal.org",
+        "path": "/appkit/v1/config",
+        "query": "?projectId=<removed>&st=appkit&sv=html-core-1.7.8",
+        "fields": [],
+        "bytes": 455
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/government/me",
+        "query": "",
+        "fields": [],
+        "bytes": 410
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/government/me",
+        "query": "",
+        "fields": [],
+        "bytes": 444
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/government/status",
+        "query": "",
+        "fields": [],
+        "bytes": 448
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/government/drafts/open",
+        "query": "",
+        "fields": [],
+        "bytes": 453
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/government/operations/overview",
+        "query": "",
+        "fields": [],
+        "bytes": 461
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/government/operations/offices",
+        "query": "",
+        "fields": [],
+        "bytes": 460
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/government/me",
+        "query": "",
+        "fields": [],
+        "bytes": 410
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/government/me",
+        "query": "",
+        "fields": [],
+        "bytes": 444
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/government/status",
+        "query": "",
+        "fields": [],
+        "bytes": 448
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/government/drafts/open",
+        "query": "",
+        "fields": [],
+        "bytes": 453
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/transfers",
+        "query": "?status=PENDING",
+        "fields": [],
+        "bytes": 455
+      },
+      {
+        "method": "POST",
+        "origin": "https://pulse.walletconnect.org",
+        "path": "/e",
+        "query": "?projectId=<removed>&st=appkit&sv=html-core-1.7.8",
+        "fields": [
+          "eventId",
+          "url",
+          "domain",
+          "timestamp",
+          "props"
+        ],
+        "bytes": 1190
+      },
+      {
+        "method": "GET",
+        "origin": "https://api.web3modal.org",
+        "path": "/appkit/v1/config",
+        "query": "?projectId=<removed>&st=appkit&sv=html-core-1.7.8",
+        "fields": [],
+        "bytes": 455
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/government/properties/25310",
+        "query": "",
+        "fields": [],
+        "bytes": 458
+      },
+      {
+        "method": "POST",
+        "origin": "http://localhost:3001",
+        "path": "/api/transfers/preview",
+        "query": "",
+        "fields": [
+          "propertyId"
+        ],
+        "bytes": 470
+      },
+      {
+        "method": "POST",
+        "origin": "http://localhost:3001",
+        "path": "/api/transfers",
+        "query": "",
+        "fields": [
+          "propertyId",
+          "newOwnerCommitment",
+          "newOwnerSecret",
+          "proof",
+          "publicSignals"
+        ],
+        "bytes": 1752
+      },
+      {
+        "method": "GET",
+        "origin": "http://localhost:3001",
+        "path": "/api/transfers",
+        "query": "?status=PENDING",
+        "fields": [],
+        "bytes": 455
+      }
+    ],
+    "sellerSecretInRequests": [],
+    "buyerSecretInRequests": [
+      "POST /api/transfers [propertyId, newOwnerCommitment, newOwnerSecret, proof, publicSignals]"
+    ],
+    "buyerSecretsIssued": 1
+  }
+}

@@ -1,0 +1,168 @@
+$ nest start
+(node:15352) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [NestFactory] Starting Nest application...
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] PrismaModule dependencies initialized +16ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] ChainModule dependencies initialized +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] ThrottlerModule dependencies initialized +1ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] LandLawModule dependencies initialized +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] LineageModule dependencies initialized +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] RootModule dependencies initialized +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] DraftLockModule dependencies initialized +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] AppModule dependencies initialized +1ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] TreeModule dependencies initialized +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] RecordsModule dependencies initialized +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] PublicConfigModule dependencies initialized +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] ImportModule dependencies initialized +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] HistoryModule dependencies initialized +1ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] IssuanceModule dependencies initialized +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] ProofModule dependencies initialized +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] OperationsModule dependencies initialized +1ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] TransfersModule dependencies initialized +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [InstanceLoader] GovernmentModule dependencies initialized +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [Swagger] OpenAPI docs mounted at /api/docs
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RoutesResolver] GovernmentController {/api/government}: +4ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/me, GET} route +2ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/status, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/properties, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/properties/:propertyId, GET} route +1ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/import, POST} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/drafts/open, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/issuance-requests, POST} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/issuance-requests, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/revocations, POST} route +1ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/pending-changes, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/changesets, POST} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/changesets/:id/confirm, POST} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/changesets/:id, DELETE} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/changesets, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/changesets/:id/archives, GET} route +1ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/changesets/:id/archives/:officeCode, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/changesets/:id/archives/acknowledge-expiry, POST} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/archives, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RoutesResolver] HistoryController {/api/records}: +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/records/:propertyId/history, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/records/:propertyId/lineage, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RoutesResolver] TransfersController {/api/transfers}: +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/transfers/preview, POST} route +1ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/transfers, POST} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/transfers, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/transfers/:id/approve, POST} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/transfers/:id/reject, POST} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RoutesResolver] RecordsController {/api/records}: +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/records, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/records/:propertyId, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/records, POST} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/records/:propertyId, PUT} route +1ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/records/:propertyId, DELETE} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RoutesResolver] ProofController {/api/proof}: +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/proof/:propertyId, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/proof/:propertyId/attestation, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/proof/verify, POST} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RoutesResolver] PublicConfigController {/api/public}: +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/public/config, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RoutesResolver] OperationsController {/api/government}: +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/operations/overview, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/operations/offices, GET} route +1ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/queue, GET} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/queue/:kind/:id/hold, POST} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/queue/:kind/:id/release, POST} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [RouterExplorer] Mapped {/api/government/queue/:kind/:id/withdraw, POST} route +0ms
+[Nest] 21288  - 26/12/2026, 16:59:40     LOG [ChainService] connected read-only to localhost (http://127.0.0.1:8545); RootRegistry=0x5FbDB2315678afecb367f032d93F642f64180aa3
+[Nest] 21288  - 26/12/2026, 16:59:41     LOG [IssuerService] issuer certificate loaded — O="So Nong nghiep va Moi truong TP.HCM"
+[Nest] 21288  - 26/12/2026, 16:59:41     LOG [IssuerService] issuer certificate chains to "Demo Government Root CA"
+[Nest] 21288  - 26/12/2026, 16:59:41     LOG [IssuerService] identity anchor verified on-chain for 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+[Nest] 21288  - 26/12/2026, 16:59:41     LOG [NestApplication] Nest application successfully started +55ms
+[Bootstrap] Backend running at: http://localhost:3001/api
+[Bootstrap] API docs at:        http://localhost:3001/api/docs
+[Nest] 21288  - 26/12/2026, 17:00:34     LOG [ChangeSetService] change set draft #1: 0 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 14872393223085032649769516946749751504264129172049076955754920920290625788154
+[Nest] 21288  - 26/12/2026, 17:06:14     LOG [ChangeSetService] change set #1 confirmed at root version 2: 0 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 17:06:16     LOG [ChangeSetService] change set draft #2: 0 issuance(s), 0 transfer(s), 359 revocation(s), projected root 14318997920821363016198717024403740219522167629288470616036747776575451974861
+[Nest] 21288  - 26/12/2026, 17:06:25     LOG [ChangeSetService] change set #2 confirmed at root version 3: 0 issuance(s), 0 transfer(s), 359 revocation(s)
+[Nest] 21288  - 26/12/2026, 17:06:55     LOG [ChangeSetService] change set draft #3: 950 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 9120220538156590785505456779451474237348037566332312732852324962712808074205
+[Nest] 21288  - 26/12/2026, 17:14:12     LOG [ChangeSetService] change set #3 confirmed at root version 4: 950 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 17:14:17     LOG [ChangeSetService] change set draft #4: 0 issuance(s), 0 transfer(s), 359 revocation(s), projected root 2885862310925909004195373882308661332712667932361727396512946221513335520459
+[Nest] 21288  - 26/12/2026, 17:14:27     LOG [ChangeSetService] change set #4 confirmed at root version 5: 0 issuance(s), 0 transfer(s), 359 revocation(s)
+[Nest] 21288  - 26/12/2026, 17:15:13     LOG [ChangeSetService] change set draft #5: 950 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 7065055048659756258934204983515944487261230970274090070841372186976889292629
+[Nest] 21288  - 26/12/2026, 17:22:36     LOG [ChangeSetService] change set #5 confirmed at root version 6: 950 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 17:22:37     LOG [ChangeSetService] change set draft #6: 0 issuance(s), 0 transfer(s), 359 revocation(s), projected root 8518098289656524067902889224430334293765406537157697901728097014438128530083
+[Nest] 21288  - 26/12/2026, 17:22:46     LOG [ChangeSetService] change set #6 confirmed at root version 7: 0 issuance(s), 0 transfer(s), 359 revocation(s)
+[Nest] 21288  - 26/12/2026, 17:23:16     LOG [ChangeSetService] change set draft #7: 950 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 2115584650179609722418638506830541058925143793564777407819125677348200184105
+[Nest] 21288  - 26/12/2026, 17:30:28     LOG [ChangeSetService] change set #7 confirmed at root version 8: 950 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 17:30:32     LOG [ChangeSetService] change set draft #8: 0 issuance(s), 0 transfer(s), 359 revocation(s), projected root 9194519067839782168960739447603880103813019693585040563190713822195873719707
+[Nest] 21288  - 26/12/2026, 17:30:44     LOG [ChangeSetService] change set #8 confirmed at root version 9: 0 issuance(s), 0 transfer(s), 359 revocation(s)
+[Nest] 21288  - 26/12/2026, 17:31:19     LOG [ChangeSetService] change set draft #9: 950 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 9746884439908021786506275212274604294641453317263064641174722090314437014046
+[Nest] 21288  - 26/12/2026, 17:38:31     LOG [ChangeSetService] change set #9 confirmed at root version 10: 950 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 17:38:33     LOG [ChangeSetService] change set draft #10: 0 issuance(s), 0 transfer(s), 359 revocation(s), projected root 7432130683611809335581471765122883375346394125196412410746061373117689402199
+[Nest] 21288  - 26/12/2026, 17:38:41     LOG [ChangeSetService] change set #10 confirmed at root version 11: 0 issuance(s), 0 transfer(s), 359 revocation(s)
+[Nest] 21288  - 26/12/2026, 17:39:12     LOG [ChangeSetService] change set draft #11: 950 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 9481871563562848917991493732209849193409486966554219441050822355953723073459
+[Nest] 21288  - 26/12/2026, 17:46:42     LOG [ChangeSetService] change set #11 confirmed at root version 12: 950 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 17:46:48     LOG [ChangeSetService] change set draft #12: 0 issuance(s), 0 transfer(s), 359 revocation(s), projected root 19505152716612662663660829056075700219219396837178954971488503701434602436293
+[Nest] 21288  - 26/12/2026, 17:47:01     LOG [ChangeSetService] change set #12 confirmed at root version 13: 0 issuance(s), 0 transfer(s), 359 revocation(s)
+[Nest] 21288  - 26/12/2026, 17:47:40     LOG [ChangeSetService] change set draft #13: 950 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 16988381418928249227343568323614011385459881702672670176515174127495543536649
+[Nest] 21288  - 26/12/2026, 17:55:00     LOG [ChangeSetService] change set #13 confirmed at root version 14: 950 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 17:55:02     LOG [ChangeSetService] change set draft #14: 0 issuance(s), 0 transfer(s), 359 revocation(s), projected root 19420161202445497055816047356482303955964705040705865196573094123633081493587
+[Nest] 21288  - 26/12/2026, 17:55:10     LOG [ChangeSetService] change set #14 confirmed at root version 15: 0 issuance(s), 0 transfer(s), 359 revocation(s)
+[Nest] 21288  - 26/12/2026, 17:55:43     LOG [ChangeSetService] change set draft #15: 950 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 2996744594028851065333559106287368142492945562787432525065475027322939226935
+[Nest] 21288  - 26/12/2026, 18:02:56     LOG [ChangeSetService] change set #15 confirmed at root version 16: 950 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:02:57     LOG [ChangeSetService] change set draft #16: 0 issuance(s), 0 transfer(s), 359 revocation(s), projected root 8932803607820563844757470537892689981021369535112432157022554798979545609515
+[Nest] 21288  - 26/12/2026, 18:03:11     LOG [ChangeSetService] change set #16 confirmed at root version 17: 0 issuance(s), 0 transfer(s), 359 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:03:43     LOG [ChangeSetService] change set draft #17: 950 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 18945600077963707400067376369238603866351601234244426818028873418005920746637
+[Nest] 21288  - 26/12/2026, 18:11:03     LOG [ChangeSetService] change set #17 confirmed at root version 18: 950 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:11:08     LOG [ChangeSetService] change set draft #18: 0 issuance(s), 0 transfer(s), 359 revocation(s), projected root 5268072565229378480557608177537334420184879732671469067466175211102469850431
+[Nest] 21288  - 26/12/2026, 18:11:18     LOG [ChangeSetService] change set #18 confirmed at root version 19: 0 issuance(s), 0 transfer(s), 359 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:11:52     LOG [ChangeSetService] change set draft #19: 950 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 15415586733677819174451844552220190813901965686088555195447454639471861536165
+[Nest] 21288  - 26/12/2026, 18:19:05     LOG [ChangeSetService] change set #19 confirmed at root version 20: 950 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:19:07     LOG [ChangeSetService] change set draft #20: 0 issuance(s), 0 transfer(s), 359 revocation(s), projected root 12880149841931781840552954671088842141424586107843024993423231349590899243335
+[Nest] 21288  - 26/12/2026, 18:19:15     LOG [ChangeSetService] change set #20 confirmed at root version 21: 0 issuance(s), 0 transfer(s), 359 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:19:47     LOG [ChangeSetService] change set draft #21: 950 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 10576301296862170432485456067451215647795729702925136903982500977259871876210
+[Nest] 21288  - 26/12/2026, 18:27:03     LOG [ChangeSetService] change set #21 confirmed at root version 22: 950 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:27:04     LOG [ChangeSetService] change set draft #22: 0 issuance(s), 0 transfer(s), 359 revocation(s), projected root 17974357535357631095634699263159241927049227893637702193720973964386495224344
+[Nest] 21288  - 26/12/2026, 18:27:13     LOG [ChangeSetService] change set #22 confirmed at root version 23: 0 issuance(s), 0 transfer(s), 359 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:27:48     LOG [ChangeSetService] change set draft #23: 950 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 15931441828114768093140592395149876456751879022214324007850006418584671453982
+[Nest] 21288  - 26/12/2026, 18:35:05     LOG [ChangeSetService] change set #23 confirmed at root version 24: 950 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:35:07     LOG [ChangeSetService] change set draft #24: 0 issuance(s), 0 transfer(s), 359 revocation(s), projected root 320704043853447084913153494116323330047206244490205275799828523023346749363
+[Nest] 21288  - 26/12/2026, 18:35:15     LOG [ChangeSetService] change set #24 confirmed at root version 25: 0 issuance(s), 0 transfer(s), 359 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:35:50     LOG [ChangeSetService] change set draft #25: 950 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 7297227540376004098217384935749419152657329582767320824988588426347808690395
+[Nest] 21288  - 26/12/2026, 18:43:06     LOG [ChangeSetService] change set #25 confirmed at root version 26: 950 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:43:08     LOG [ChangeSetService] change set draft #26: 0 issuance(s), 0 transfer(s), 358 revocation(s), projected root 18775983805760985455307629293292093104342759913684031961721708977656579856291
+[Nest] 21288  - 26/12/2026, 18:43:16     LOG [ChangeSetService] change set #26 confirmed at root version 27: 0 issuance(s), 0 transfer(s), 358 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:43:55     LOG [ChangeSetService] change set draft #27: 949 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 2616879206386896501813042750951975604014302053892149299461360680731322215105
+[Nest] 21288  - 26/12/2026, 18:51:12     LOG [ChangeSetService] change set #27 confirmed at root version 28: 949 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:51:13     LOG [ChangeSetService] change set draft #28: 0 issuance(s), 0 transfer(s), 358 revocation(s), projected root 224109621437018036868698649359538816575160487956050694631142880936735838986
+[Nest] 21288  - 26/12/2026, 18:51:25     LOG [ChangeSetService] change set #28 confirmed at root version 29: 0 issuance(s), 0 transfer(s), 358 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:51:55     LOG [ChangeSetService] change set draft #29: 949 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 1981193595290445941364476973669002889233696593981637144821420694901433269866
+[Nest] 21288  - 26/12/2026, 18:59:19     LOG [ChangeSetService] change set #29 confirmed at root version 30: 949 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:59:21     LOG [ChangeSetService] change set draft #30: 0 issuance(s), 0 transfer(s), 358 revocation(s), projected root 2477903784811839280174903944594295035633076003480958445577056229189983205842
+[Nest] 21288  - 26/12/2026, 18:59:29     LOG [ChangeSetService] change set #30 confirmed at root version 31: 0 issuance(s), 0 transfer(s), 358 revocation(s)
+[Nest] 21288  - 26/12/2026, 18:59:59     LOG [ChangeSetService] change set draft #31: 949 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 12864056729884206795213752921555951708439046500125607040899676526857886716962
+[Nest] 21288  - 26/12/2026, 19:07:15     LOG [ChangeSetService] change set #31 confirmed at root version 32: 949 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 19:07:17     LOG [ChangeSetService] change set draft #32: 0 issuance(s), 0 transfer(s), 358 revocation(s), projected root 9862702564312584410981245843240211017694760685139303136824717968688318037927
+[Nest] 21288  - 26/12/2026, 19:07:27     LOG [ChangeSetService] change set #32 confirmed at root version 33: 0 issuance(s), 0 transfer(s), 358 revocation(s)
+[Nest] 21288  - 26/12/2026, 19:08:09     LOG [ChangeSetService] change set draft #33: 949 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 960535610744433271047325128717397525503740841818255725629717231689322051179
+[Nest] 21288  - 26/12/2026, 19:15:25     LOG [ChangeSetService] change set #33 confirmed at root version 34: 949 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 19:15:27     LOG [ChangeSetService] change set draft #34: 0 issuance(s), 0 transfer(s), 358 revocation(s), projected root 14689911245195262897037638158373813458934377753222286309112944468399104599541
+[Nest] 21288  - 26/12/2026, 19:15:43     LOG [ChangeSetService] change set #34 confirmed at root version 35: 0 issuance(s), 0 transfer(s), 358 revocation(s)
+[Nest] 21288  - 26/12/2026, 19:16:20     LOG [ChangeSetService] change set draft #35: 949 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 13492514496340611465278873738331531080508779092797353642397234625170559522529
+[Nest] 21288  - 26/12/2026, 19:23:40     LOG [ChangeSetService] change set #35 confirmed at root version 36: 949 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 19:23:42     LOG [ChangeSetService] change set draft #36: 0 issuance(s), 0 transfer(s), 358 revocation(s), projected root 10867397775272774431491334421899533404117707331842814098301859486819672625980
+[Nest] 21288  - 26/12/2026, 19:23:51     LOG [ChangeSetService] change set #36 confirmed at root version 37: 0 issuance(s), 0 transfer(s), 358 revocation(s)
+[Nest] 21288  - 26/12/2026, 19:24:30     LOG [ChangeSetService] change set draft #37: 949 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 13454874446848091054207823452352661356068064415051377274110897198064181912010
+[Nest] 21288  - 26/12/2026, 19:31:46     LOG [ChangeSetService] change set #37 confirmed at root version 38: 949 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 19:31:52     LOG [ChangeSetService] change set draft #38: 0 issuance(s), 0 transfer(s), 358 revocation(s), projected root 10303539574833316893294552323061409825342288486210543655880887700507993395092
+[Nest] 21288  - 26/12/2026, 19:32:09     LOG [ChangeSetService] change set #38 confirmed at root version 39: 0 issuance(s), 0 transfer(s), 358 revocation(s)
+[Nest] 21288  - 26/12/2026, 19:32:48     LOG [ChangeSetService] change set draft #39: 949 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 18719971801686901011391695565117030011239171810628098811541432580060487585105
+[Nest] 21288  - 26/12/2026, 19:40:10     LOG [ChangeSetService] change set #39 confirmed at root version 40: 949 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 19:40:12     LOG [ChangeSetService] change set draft #40: 0 issuance(s), 0 transfer(s), 358 revocation(s), projected root 12666289263025459846236232784494318896654676359919556899048246850415518360800
+[Nest] 21288  - 26/12/2026, 19:40:25     LOG [ChangeSetService] change set #40 confirmed at root version 41: 0 issuance(s), 0 transfer(s), 358 revocation(s)
+[Nest] 21288  - 26/12/2026, 19:41:03     LOG [ChangeSetService] change set draft #41: 949 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 2397428282503207799328405864223029312829010602475253686379632199791935880215
+[Nest] 21288  - 26/12/2026, 19:48:21     LOG [ChangeSetService] change set #41 confirmed at root version 42: 949 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 19:48:23     LOG [ChangeSetService] change set draft #42: 0 issuance(s), 0 transfer(s), 358 revocation(s), projected root 9692748678302524158168251212528111764545962983910914818229723395020869504666
+[Nest] 21288  - 26/12/2026, 19:48:37     LOG [ChangeSetService] change set #42 confirmed at root version 43: 0 issuance(s), 0 transfer(s), 358 revocation(s)
+[Nest] 21288  - 26/12/2026, 19:49:07     LOG [ChangeSetService] change set draft #43: 949 issuance(s), 2994 transfer(s), 591 revocation(s), projected root 20445983113195132177836291909892570504378049201933965584964251587748433274584
+[Nest] 21288  - 26/12/2026, 19:56:24     LOG [ChangeSetService] change set #43 confirmed at root version 44: 949 issuance(s), 2994 transfer(s), 591 revocation(s)
+[Nest] 21288  - 26/12/2026, 19:56:26     LOG [ChangeSetService] change set draft #44: 0 issuance(s), 0 transfer(s), 358 revocation(s), projected root 2109065046475324681412078202992658147149333014329665832714886918217842842592
+[Nest] 21288  - 26/12/2026, 19:56:34     LOG [ChangeSetService] change set #44 confirmed at root version 45: 0 issuance(s), 0 transfer(s), 358 revocation(s)
+C:\Users\Snow_Ace\AppData\Local\Temp\claude\s\590643896822\scratchpad\lr\web-app\backend:
+[ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL] @land-registry/backend@0.1.0 start: `nest start`
+Exit status 1

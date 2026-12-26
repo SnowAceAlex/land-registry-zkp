@@ -1,0 +1,74 @@
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [NestFactory] Starting Nest application...
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] PrismaModule dependencies initialized +22ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] ChainModule dependencies initialized +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] ThrottlerModule dependencies initialized +1ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] LandLawModule dependencies initialized +1ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] LineageModule dependencies initialized +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] RootModule dependencies initialized +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] DraftLockModule dependencies initialized +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] AppModule dependencies initialized +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] TreeModule dependencies initialized +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] RecordsModule dependencies initialized +1ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] PublicConfigModule dependencies initialized +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] ImportModule dependencies initialized +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] HistoryModule dependencies initialized +1ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] IssuanceModule dependencies initialized +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] ProofModule dependencies initialized +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] OperationsModule dependencies initialized +1ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] TransfersModule dependencies initialized +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [InstanceLoader] GovernmentModule dependencies initialized +1ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [Swagger] OpenAPI docs mounted at /api/docs
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RoutesResolver] GovernmentController {/api/government}: +4ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/me, GET} route +4ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/status, GET} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/properties, GET} route +1ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/properties/:propertyId, GET} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/import, POST} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/drafts/open, GET} route +1ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/issuance-requests, POST} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/issuance-requests, GET} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/revocations, POST} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/pending-changes, GET} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/changesets, POST} route +1ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/changesets/:id/confirm, POST} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/changesets/:id, DELETE} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/changesets, GET} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/changesets/:id/archives, GET} route +1ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/changesets/:id/archives/:officeCode, GET} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/changesets/:id/archives/acknowledge-expiry, POST} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/archives, GET} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RoutesResolver] HistoryController {/api/records}: +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/records/:propertyId/history, GET} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/records/:propertyId/lineage, GET} route +1ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RoutesResolver] TransfersController {/api/transfers}: +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/transfers/preview, POST} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/transfers, POST} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/transfers, GET} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/transfers/:id/approve, POST} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/transfers/:id/reject, POST} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RoutesResolver] RecordsController {/api/records}: +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/records, GET} route +1ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/records/:propertyId, GET} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/records, POST} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/records/:propertyId, PUT} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/records/:propertyId, DELETE} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RoutesResolver] ProofController {/api/proof}: +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/proof/:propertyId, GET} route +1ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/proof/:propertyId/attestation, GET} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/proof/verify, POST} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RoutesResolver] PublicConfigController {/api/public}: +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/public/config, GET} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RoutesResolver] OperationsController {/api/government}: +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/operations/overview, GET} route +1ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/operations/offices, GET} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/queue, GET} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/queue/:kind/:id/hold, POST} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/queue/:kind/:id/release, POST} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [RouterExplorer] Mapped {/api/government/queue/:kind/:id/withdraw, POST} route +0ms
+[Nest] 33376  - 18/12/2026, 23:52:24     LOG [ChainService] connected read-only to sepolia-bench (<SEPOLIA_RPC_URL>); RootRegistry=0xC7848D47591055d4FE93468b0e2Fb0590F8C91aa
+[Nest] 33376  - 18/12/2026, 23:52:25     LOG [IssuerService] issuer certificate loaded — O="So Tai nguyen va Moi truong TP.HCM"
+[Nest] 33376  - 18/12/2026, 23:52:25     LOG [IssuerService] issuer certificate chains to "Demo Government Root CA"
+[Nest] 33376  - 18/12/2026, 23:52:25     LOG [IssuerService] identity anchor verified on-chain for 0xc128Eb26F177BB6a3b4374A715be350887ED7726
+[Nest] 33376  - 18/12/2026, 23:52:25     LOG [NestApplication] Nest application successfully started +143ms
+[Bootstrap] Backend running at: http://localhost:3002/api
+[Bootstrap] API docs at:        http://localhost:3002/api/docs
